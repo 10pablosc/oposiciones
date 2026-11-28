@@ -6221,6 +6221,52 @@
   "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839",
   "v": 10
  },
+ "BOE-A-2026-25048": {
+  "categoria": "local",
+  "denominacion": "Auxiliar Administrativo/a",
+  "fecha_boe": "2026-11-28",
+  "fecha_publicacion": "2026-11-28",
+  "fuente": "BOE",
+  "grupo": "C1",
+  "id": "BOE-A-2026-25048",
+  "localidad": "Constantina",
+  "lugares_texto": null,
+  "organismo": "Ayuntamiento de Constantina (Sevilla)",
+  "orig": {
+   "departamento": "ADMINISTRACIÓN LOCAL",
+   "epigrafe": "Personal funcionario y laboral",
+   "fecha": "2026-11-28",
+   "id": "BOE-A-2026-25048",
+   "titulo": "Resolución de 23 de noviembre de 2026, del Ayuntamiento de Constantina (Sevilla), referente a la convocatoria para proveer varias plazas.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25048"
+  },
+  "personal": "Funcionario / Laboral",
+  "plazas": 2,
+  "plazo": {
+   "boletin": "BOE",
+   "frase": "plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
+   "n": 20,
+   "tipo": "habiles"
+  },
+  "refs_bop": [
+   {
+    "fecha": "2026-10-20",
+    "num": 203
+   }
+  ],
+  "requisitos": null,
+  "sevilla_en_texto": true,
+  "sistema": "Oposición",
+  "tipo": "Acceso libre",
+  "titulacion": null,
+  "titulo_oficial": "Resolución de 23 de noviembre de 2026, del Ayuntamiento de Constantina (Sevilla), referente a la convocatoria para proveer varias plazas.",
+  "unido_a": [
+   "BOP-SE-2026-203012"
+  ],
+  "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25048",
+  "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25048",
+  "v": 10
+ },
  "BOE-A-2026-2507": {
   "categoria": "local",
   "denominacion": "Oficial de Primera intendente",
@@ -10166,6 +10212,17 @@
  },
  "BOP-SE-2026-203012": {
   "ambito": "Provincia de Sevilla",
+  "boe": {
+   "fecha": "2026-11-28",
+   "id": "BOE-A-2026-25048",
+   "plazo": {
+    "boletin": "BOE",
+    "frase": "plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
+    "n": 20,
+    "tipo": "habiles"
+   },
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25048"
+  },
   "bop_num": 203,
   "categoria": "ayuntamiento",
   "denominacion": "Auxiliar Administrativo",

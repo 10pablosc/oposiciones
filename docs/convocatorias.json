@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T02:09+00:00",
+ "actualizado": "2026-11-28T16:23+00:00",
  "comprobacion": {
   "coinciden": 28,
   "excluidas": [
@@ -922,7 +922,7 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223424&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-11-28T02:09+00:00",
+  "fecha": "2026-11-28T16:23+00:00",
   "ok": true,
   "por_ambito": {
    "Estado (ámbito nacional)": 74,
@@ -2856,13 +2856,13 @@
    "ambito": "Provincia de Sevilla",
    "denominacion": "Auxiliar Administrativo",
    "departamento": "",
-   "en_boe": false,
-   "estado": "pendiente",
-   "fecha_boe": null,
+   "en_boe": true,
+   "estado": "abierto",
+   "fecha_boe": "2026-11-28",
    "fecha_publicacion": "2026-10-20",
-   "fin_estimado": false,
+   "fin_estimado": true,
    "fin_oficial": null,
-   "fin_plazo": null,
+   "fin_plazo": "2026-12-30",
    "fin_plazo_max": null,
    "fuente": "BOP",
    "grupo": "C2",
@@ -2873,7 +2873,7 @@
    "organismo": "Ayuntamiento de Constantina",
    "personal": "Funcionario",
    "plazas": 2,
-   "plazo_texto": "plazo de presentación de instancias será de veinte días hábiles contados a partir del siguiente al de la publicación del extracto de este anuncio en el BOLETÍN OFICIAL DEL ESTADO.",
+   "plazo_texto": "plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
    "requisitos": "3.- REQUISITOS DE LAS PERSONAS ASPIRANTES.\n3.1.- Para poder tomar parte en el proceso selectivo, los aspirantes deberán reunir, en la fecha en que concluya el plazo de presentación de instancias, de acuerdo con lo establecido en el art.\n56 del TREBEP, los siguientes requisitos:\na) Tener la nacionalidad española sin perjuicio de lo dispuesto en el artículo 57 del Texto Refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por Real Decreto Legislativo 5/2015, de 30 de octubre.\nb) Poseer la capacidad funcional para el desempeño de las funciones que se deriven del puesto a desempeñar.\nc) Tener cumplidos dieciséis años y no exceder, en su caso, de la edad máxima de jubilación forzosa. Sólo por ley podrá establecerse otra edad máxima, distinta de la edad de jubilación forzosa, para el acceso al empleo público.\nd) No haber sido separado mediante expediente disciplinario del servicio de cualquiera de las Administraciones Públicas o de los órganos constitucionales o estatutarios de las Comunidades Autónomas, ni hallarse en inhabilitación absoluta o especial para empleos o cargos públicos por resolución judicial, para el acceso al cuerpo o escala de funcionario, o para ejercer funciones similares a las que desempeñaban en el caso del personal laboral, en el que hubiese sido separado o inhabilitado. En el caso de ser nacional de otro Estado, no hallarse inhabilitado o en situación equivalente ni haber sido sometido a sanción disciplinaria o equivalente que impida, en su Estado, en los mismos términos el acceso al empleado público.\ne) Estar en posesión de la titulación exigida: Educación Secundaria Obligatoria (ESO), Graduado Escolar o formación profesional de primer grado o equivalente, en la fecha de finalización del plazo de presentación de instancias.\nEn el caso de titulaciones obtenidas en el extranjero se deberá estar en posesión de la correspondiente convalidación o de la credencial que acredite, en su caso, la homologación del correspondiente certificado de equivalencia conforme a la normativa que resulte de aplicación a tal efecto.\nf) Haber abonado las tasas por derechos de examen en vigor en el momento de solicitar la participación en la convocatoria.\n3.2.- Los requisitos establecidos en las normas anteriores deberán poseerse en el momento de finalizar el plazo de presentación de instancias y mantenerse durante todo el proceso, así como en su caso, en el momento de la toma de posesión como funcionario de carrera.",
    "requisitos_generales": null,
    "sistema": "Oposición",
@@ -2882,7 +2882,7 @@
    "titulacion": "Educación Secundaria Obligatoria (ESO),",
    "titulo_oficial": "Bases de la convocatoria para la provisión, en turno libre, de dos plazas de Auxiliar Administrativo, vacantes en la plantilla de personal funcionario (OEP 2023)",
    "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-provision-en-turno-libre-de-dos-plazas-de-Auxiliar-Administrativo-vacantes-en-la-plantilla-de-personal-funcionario-OEP-2023/",
-   "url_boe": null,
+   "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25048",
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1792450833854-final-54b007b.pdf"
   },
   {
@@ -4706,22 +4706,22 @@
  "fecha_referencia": "2026-11-28",
  "fuentes": {
   "BOE": {
-   "fecha": "2026-11-28T02:09+00:00",
+   "fecha": "2026-11-28T16:23+00:00",
+   "nuevos": 1,
+   "ok": true,
+   "segundos": 4
+  },
+  "BOJA": {
+   "fecha": "2026-11-28T16:23+00:00",
+   "nuevos": 0,
+   "ok": true,
+   "segundos": 7
+  },
+  "BOP": {
+   "fecha": "2026-11-28T16:23+00:00",
    "nuevos": 0,
    "ok": true,
    "segundos": 5
-  },
-  "BOJA": {
-   "fecha": "2026-11-28T02:09+00:00",
-   "nuevos": 0,
-   "ok": true,
-   "segundos": 21
-  },
-  "BOP": {
-   "fecha": "2026-11-28T02:09+00:00",
-   "nuevos": 0,
-   "ok": true,
-   "segundos": 8
   }
  },
  "total": 88
