@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T00:50+00:00",
+ "actualizado": "2026-11-29T16:30+00:00",
  "comprobacion": {
   "coinciden": 28,
   "excluidas": [
@@ -922,7 +922,7 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223424&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-11-29T00:50+00:00",
+  "fecha": "2026-11-29T16:30+00:00",
   "ok": true,
   "por_ambito": {
    "Estado (ámbito nacional)": 74,
@@ -4678,22 +4678,22 @@
  "fecha_referencia": "2026-11-29",
  "fuentes": {
   "BOE": {
-   "fecha": "2026-11-29T00:49+00:00",
+   "fecha": "2026-11-29T16:29+00:00",
    "nuevos": 0,
    "ok": true,
    "segundos": 3
   },
   "BOJA": {
-   "fecha": "2026-11-29T00:49+00:00",
+   "fecha": "2026-11-29T16:30+00:00",
    "nuevos": 0,
    "ok": true,
    "segundos": 8
   },
   "BOP": {
-   "fecha": "2026-11-29T00:50+00:00",
+   "fecha": "2026-11-29T16:30+00:00",
    "nuevos": 0,
    "ok": true,
-   "segundos": 5
+   "segundos": 4
   }
  },
  "total": 88
