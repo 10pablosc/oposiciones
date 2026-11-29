@@ -39,7 +39,6 @@
  },
  "boe": {
   "procesados": [
-   "2025-11-28",
    "2025-11-29",
    "2025-11-30",
    "2025-12-01",
@@ -404,7 +403,8 @@
    "2026-11-25",
    "2026-11-26",
    "2026-11-27",
-   "2026-11-28"
+   "2026-11-28",
+   "2026-11-29"
   ]
  },
  "boe_scan": 2,
@@ -525,7 +525,8 @@
     223,
     224,
     225,
-    226
+    226,
+    227
    ]
   }
  },
@@ -541,7 +542,6 @@
  },
  "bop": {
   "procesados": [
-   "2025-11-28",
    "2025-11-29",
    "2025-11-30",
    "2025-12-01",
@@ -906,38 +906,11 @@
    "2026-11-25",
    "2026-11-26",
    "2026-11-27",
-   "2026-11-28"
+   "2026-11-28",
+   "2026-11-29"
   ]
  },
  "bop_descartes": {
-  "BOP-SE-2026-210004": {
-   "anunciante": "Alcalá de Guadaira",
-   "fecha": "2026-10-29",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Bases de la convocatoria para la provisión del puesto de trabajo de Jefatura de Sección de Mantenimiento de Edificios",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-provision-del-puesto-de-trabajo-de-Jefatura-de-Seccion-de-Mantenimiento-de-Edificios/"
-  },
-  "BOP-SE-2026-210007": {
-   "anunciante": "Alcolea del Rio",
-   "fecha": "2026-10-29",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Bases de la convocatoria para la provisión, en comisión de servicios, de un puesto de Policía Local",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-provision-en-comision-de-servicios-de-un-puesto-de-Policia-Local-00002/"
-  },
-  "BOP-SE-2026-210024": {
-   "anunciante": "Paradas",
-   "fecha": "2026-10-29",
-   "motivo": "Oferta de empleo público (todavía no es la convocatoria)",
-   "titulo": "Oferta de empleo público 2026",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Oferta-de-empleo-publico-2026-00039/"
-  },
-  "BOP-SE-2026-210025": {
-   "anunciante": "Paradas",
-   "fecha": "2026-10-29",
-   "motivo": "Nombramiento o contratación de las personas aprobadas",
-   "titulo": "Contratación como personal laboral fijo de las personas que se citan en la categoría de Auxiliar de Jardín de Infancia",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Contratacion-como-personal-laboral-fijo-de-las-personas-que-se-citan-en-la-categoria-de-Auxiliar-de-Jardin-de-Infancia/"
-  },
   "BOP-SE-2026-211013": {
    "anunciante": "Mairena del Alcor",
    "fecha": "2026-10-30",
@@ -2268,7 +2241,7 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223424&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-11-28T16:23+00:00",
+  "fecha": "2026-11-29T00:50+00:00",
   "ok": true,
   "por_ambito": {
    "Estado (ámbito nacional)": 74,
@@ -2312,14 +2285,6 @@
   "total": 81
  },
  "descartes": {
-  "BOE-A-2026-16692": {
-   "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
-   "fecha": "2026-07-31",
-   "id": "BOE-A-2026-16692",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Orden PJC/797/2026, de 29 de julio, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-16692"
-  },
   "BOE-A-2026-16771": {
    "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
    "fecha": "2026-08-01",
@@ -5272,7 +5237,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 23 de noviembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puestos de trabajo por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24840",
-   "visto": "2026-11-28"
+   "visto": "2026-11-29"
   },
   "BOE-A-2026-25039": {
    "departamento": "COMISIÓN NACIONAL DE LOS MERCADOS Y LA COMPETENCIA",
@@ -5282,7 +5247,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 17 de noviembre de 2026, de la Comisión Nacional de los Mercados y la Competencia, por la que se convoca concurso específico para la provisión de puestos de trabajo.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25039",
-   "visto": "2026-11-28"
+   "visto": "2026-11-29"
   },
   "BOJA-2026-127-27": {
    "departamento": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
@@ -5687,19 +5652,19 @@
  },
  "fuentes": {
   "BOE": {
-   "fecha": "2026-11-28T16:23+00:00",
-   "nuevos": 1,
-   "ok": true,
-   "segundos": 4
-  },
-  "BOJA": {
-   "fecha": "2026-11-28T16:23+00:00",
+   "fecha": "2026-11-29T00:49+00:00",
    "nuevos": 0,
    "ok": true,
-   "segundos": 7
+   "segundos": 3
+  },
+  "BOJA": {
+   "fecha": "2026-11-29T00:49+00:00",
+   "nuevos": 0,
+   "ok": true,
+   "segundos": 8
   },
   "BOP": {
-   "fecha": "2026-11-28T16:23+00:00",
+   "fecha": "2026-11-29T00:50+00:00",
    "nuevos": 0,
    "ok": true,
    "segundos": 5
