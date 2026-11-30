@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T01:40+00:00",
+ "actualizado": "2026-11-30T12:07+00:00",
  "comprobacion": {
   "coinciden": 28,
   "excluidas": [
@@ -922,7 +922,7 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223424&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-11-30T01:40+00:00",
+  "fecha": "2026-11-30T12:07+00:00",
   "ok": true,
   "por_ambito": {
    "Estado (ámbito nacional)": 74,
@@ -967,6 +967,8 @@
  },
  "convocatorias": [
   {
+   "abre_plazo": null,
+   "alta": "2026-11-30T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Categoría de Inspector Urbanístico",
    "departamento": "",
@@ -1000,6 +1002,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795996858502-final-4506038b.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-30T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Bases de la convocatoria para la contratación laboral temporal dentro del Programa de Prevención de la Exclusión Social 2026, incluido en el Plan Provincial de ",
    "departamento": "",
@@ -1033,6 +1037,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795996836091-final-66cf5955.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-30T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Categoría de Técnico Especialista en Educación Infantil para la guardería municipal",
    "departamento": "",
@@ -1066,6 +1072,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795996814017-final-2754cdef.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-30T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Bases de la convocatoria para la contratación laboral temporal dentro del Programa de Prevención de la Exclusión Social 2026, incluido en el Plan Provincial de ",
    "departamento": "",
@@ -1099,6 +1107,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795996810945-final-47d4d67e.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-30T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Un/a Técnico/a en el Departamento de Ingeniería y Soluciones",
    "departamento": "Consejería de Inteligencia Artificial, Desarrollo Digital y Administración Pública",
@@ -1132,6 +1142,43 @@
    "url_pdf": null
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-30T00:00+00:00",
+   "ambito": "Provincia de Sevilla",
+   "denominacion": "Técnico/a Administración General",
+   "departamento": "Administración Local",
+   "en_boe": true,
+   "estado": "abierto",
+   "fecha_boe": "2026-11-30",
+   "fecha_publicacion": "2026-11-30",
+   "fin_estimado": true,
+   "fin_oficial": null,
+   "fin_plazo": "2026-12-31",
+   "fin_plazo_max": null,
+   "fuente": "BOE",
+   "grupo": "A1",
+   "id": "BOE-A-2026-25148",
+   "localidad": "El Viso del Alcor",
+   "lugares_texto": null,
+   "ocr": false,
+   "organismo": "Ayuntamiento de El Viso del Alcor (Sevilla)",
+   "personal": "Funcionario / Laboral",
+   "plazas": 2,
+   "plazo_texto": "plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
+   "requisitos": null,
+   "requisitos_generales": null,
+   "sistema": "Oposición",
+   "tipo": "Acceso libre",
+   "tipo_organismo": "Ayuntamiento",
+   "titulacion": null,
+   "titulo_oficial": "Resolución de 24 de noviembre de 2026, del Ayuntamiento de El Viso del Alcor (Sevilla), referente a la convocatoria para proveer varias plazas.",
+   "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25148",
+   "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25148",
+   "url_pdf": null
+  },
+  {
+   "abre_plazo": null,
+   "alta": "2026-11-27T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Bolsa de la contratación laboral temporal de servicios de limpieza extraordinarios de Feria",
    "departamento": "",
@@ -1165,6 +1212,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795737643760-final-57445e23.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-27T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Categoría de Auxiliar de Ayuda a Domicilio (expte. 2026/TAB_01/000141)",
    "departamento": "",
@@ -1198,6 +1247,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795737620675-final-580ead4f.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-26T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Técnico de Gestión Cultural y Museística",
    "departamento": "",
@@ -1231,6 +1282,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795651259071-final-603d05b5.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-26T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Administrativo",
    "departamento": "",
@@ -1264,6 +1317,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795651227277-final-5d87fb4b.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-26T00:00+00:00",
    "ambito": "Andalucía (posible destino en Sevilla)",
    "denominacion": "Convoca concurso de méritos para la selección de Directores y Directoras de centros docentes públicos no universitarios de titularidad de la Junta de Andalucía",
    "departamento": "Consejería de Educación",
@@ -1297,6 +1352,8 @@
    "url_pdf": null
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-26T00:00+00:00",
    "ambito": "Toda España (posible destino en Sevilla)",
    "denominacion": "Cuerpos de la Administración General del Estado",
    "departamento": "Ministerio para la Transformación Digital y de la Función Pública",
@@ -1330,6 +1387,8 @@
    "url_pdf": null
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-24T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Un contrato de actividades científico-técnicas",
    "departamento": "Universidades",
@@ -1363,6 +1422,8 @@
    "url_pdf": null
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-24T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Monitora o Monitor Sociosanitario fijos discontinuos",
    "departamento": "Consejería de Servicios Sociales, Familias e Igualdad",
@@ -1396,6 +1457,8 @@
    "url_pdf": null
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-24T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Efectúa convocatoria para la cobertura por promoción interna",
    "departamento": "Consejería de Presidencia, Sanidad y Emergencias",
@@ -1429,6 +1492,8 @@
    "url_pdf": null
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-24T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Efectúa convocatoria para cobertura por promoción interna",
    "departamento": "Consejería de Presidencia, Sanidad y Emergencias",
@@ -1462,6 +1527,8 @@
    "url_pdf": null
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-23T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Bases de la convocatoria para la contratación laboral temporal dentro del Programa de Prevención de la Exclusión Social 2026, incluido en el Plan Provincial de ",
    "departamento": "",
@@ -1495,6 +1562,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795392039306-final-6325b88.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-23T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Peón de Limpieza",
    "departamento": "",
@@ -1528,6 +1597,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795392031874-final-6c2a157c.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-23T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Auxiliar de Ayuda a Domicilio",
    "departamento": "",
@@ -1561,6 +1632,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795392030164-final-3b265f26.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-23T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Oficial 1.ª Conductor Maquinista",
    "departamento": "",
@@ -1594,6 +1667,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795392028555-final-77ea8b66.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-23T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Encargado de Obras y Servicios",
    "departamento": "",
@@ -1627,6 +1702,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795392026390-final-46f0bc02.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-23T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Encargado de Biblioteca",
    "departamento": "",
@@ -1660,6 +1737,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795392024248-final-6287e67d.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-23T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Auxiliar Administrativo",
    "departamento": "",
@@ -1693,6 +1772,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795392015995-final-194fc2f7.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-23T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Contratos formativos",
    "departamento": "Universidades",
@@ -1726,6 +1807,8 @@
    "url_pdf": null
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-23T00:00+00:00",
    "ambito": "Toda España (posible destino en Sevilla)",
    "denominacion": "Escala Auxiliar de Archivos, Bibliotecas y Museos de Organismos Autónomos del Ministerio de Cultura",
    "departamento": "",
@@ -1759,6 +1842,8 @@
    "url_pdf": null
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-23T00:00+00:00",
    "ambito": "Toda España (posible destino en Sevilla)",
    "denominacion": "Grupo profesional I1, sujeto al V Convenio Colectivo del personal laboral de la Agencia Estatal de Administración Tributaria",
    "departamento": "",
@@ -1792,6 +1877,8 @@
    "url_pdf": null
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-20T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Auxiliar Administrativo (Intervención)",
    "departamento": "",
@@ -1825,6 +1912,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795132844312-final-3349869.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-20T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Bases de la convocatoria para la contratación laboral temporal dentro del Programa de Prevención de la Exclusión Social, incluido en el Plan Provincial de Cohes",
    "departamento": "",
@@ -1858,6 +1947,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795132839711-final-df45f22.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-20T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Categorías profesionales del Grupo V",
    "departamento": "Consejería de Inteligencia Artificial, Desarrollo Digital y Administración Pública",
@@ -1891,6 +1982,8 @@
    "url_pdf": null
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-20T00:00+00:00",
    "ambito": "Toda España (posible destino en Sevilla)",
    "denominacion": "Escala Superior de Especialistas en Transporte",
    "departamento": "",
@@ -1924,6 +2017,8 @@
    "url_pdf": null
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-19T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Categoría de Monitor de Ocio y Tiempo Libre Juvenil para el proyecto municipal «El Sótano» (Centro Juvenil) y creación de bolsa de trabajo",
    "departamento": "",
@@ -1957,6 +2052,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795046442788-final-41fbd68d.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-19T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Categoría de Auxiliar del Servicio de Ayuda a Domicilio",
    "departamento": "",
@@ -1990,6 +2087,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795046436467-final-747bb4ce.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-19T00:00+00:00",
    "ambito": "Toda España (posible destino en Sevilla)",
    "denominacion": "Cuerpo de Ingenieros Técnicos en Especialidades Agrícolas",
    "departamento": "",
@@ -2023,6 +2122,8 @@
    "url_pdf": null
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-18T00:00+00:00",
    "ambito": "Toda España (posible destino en Sevilla)",
    "denominacion": "Cuerpo de Ingenieros Técnicos en Topografía",
    "departamento": "",
@@ -2056,6 +2157,8 @@
    "url_pdf": null
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-17T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Categoría de Administrativo",
    "departamento": "",
@@ -2089,6 +2192,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1794873622481-final-396f4dd0.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-17T00:00+00:00",
    "ambito": "Toda España (posible destino en Sevilla)",
    "denominacion": "Cuerpo de Ingenieros Geógrafos",
    "departamento": "",
@@ -2122,6 +2227,8 @@
    "url_pdf": null
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-16T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Categoría de Auxiliar Técnico Informático",
    "departamento": "",
@@ -2155,6 +2262,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1794787224591-final-465e34f2.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-13T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Peón de Mantenimiento",
    "departamento": "",
@@ -2188,6 +2297,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1794528037724-final-51b9b618.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-12T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Categoría de Arquitecto",
    "departamento": "",
@@ -2221,6 +2332,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1794441634370-final-1589bb0d.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-12T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Bases de la convocatoria para la contratación laboral temporal dentro del Programa de Prevención de la Exclusión Social 2026, incluido en el Plan Provincial de ",
    "departamento": "",
@@ -2254,6 +2367,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1794441629632-final-34688f04.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-11T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Arquitecto",
    "departamento": "",
@@ -2287,6 +2402,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1794355239032-final-107af467.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-11T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Auxiliar Administrativo",
    "departamento": "",
@@ -2320,6 +2437,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1794355236454-final-58ea11d7.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-11T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Categoría de Peón de Cabalgata de Reyes Magos",
    "departamento": "",
@@ -2353,6 +2472,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1794355228442-final-3f352d81.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-10T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Categoría de Profesor de Música, especialidad Guitarra",
    "departamento": "",
@@ -2386,6 +2507,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1794268849884-final-63588a.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-10T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Auxiliar de Biblioteca",
    "departamento": "",
@@ -2419,6 +2542,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1794268823776-final-250f0fb9.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-10T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Arquitecto",
    "departamento": "",
@@ -2452,6 +2577,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1794268821960-final-5c30ec7e.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-09T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Categoría de Arquitecto Técnico",
    "departamento": "",
@@ -2485,6 +2612,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1794182452299-final-7158d0ef.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-09T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Encargado de Obra",
    "departamento": "",
@@ -2518,6 +2647,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1794182443128-final-3e52aedd.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-06T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Bases de la convocatoria para la contratación laboral temporal dentro del Programa de Prevención de la Exclusión Social 2026, incluido en el Plan Provincial de ",
    "departamento": "",
@@ -2551,6 +2682,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1793923277340-final-384e14ff.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-06T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Peón de Limpieza Viaria",
    "departamento": "",
@@ -2584,6 +2717,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1793923252879-final-4075fcd.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-03T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Logopeda",
    "departamento": "",
@@ -2617,6 +2752,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1793664032064-final-3cb95435.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-03T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Policía Local",
    "departamento": "",
@@ -2650,6 +2787,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1793664025504-final-796d5029.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-03T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Categorías que se citan",
    "departamento": "",
@@ -2683,6 +2822,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1793664018656-final-1c542019.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-11-02T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "varias categorías varias plazas",
    "departamento": "Administración Local",
@@ -2716,6 +2857,8 @@
    "url_pdf": null
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-10-30T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Responsable del Servicio Local",
    "departamento": "",
@@ -2749,6 +2892,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1793318443219-final-55e3023f.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-10-30T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Administrativo",
    "departamento": "",
@@ -2782,6 +2927,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1793318425340-final-5e1147da.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-10-30T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Bases de la convocatoria para la contratación laboral temporal dentro del Programa de Prevención de la Exclusión Social 2026, incluido en el Plan Provincial de ",
    "departamento": "",
@@ -2815,6 +2962,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1793318420146-final-19614783.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-10-28T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Oficial de 2.ª Albañilería",
    "departamento": "",
@@ -2848,6 +2997,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1793145674395-final-73e31602.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-10-27T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Personal de Guarda, Vigilancia y Portería",
    "departamento": "",
@@ -2886,6 +3037,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1793059215643-final-72314d5d.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-10-23T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Oficial 1.ª de Mantenimiento",
    "departamento": "",
@@ -2919,6 +3072,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1792710020438-final-45d54382.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-10-23T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Asesor Jurídico del Centro Municipal de Información a la Mujer",
    "departamento": "",
@@ -2952,6 +3107,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1792710018422-final-66ca74fb.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-10-20T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Operario de Recogida de Residuos",
    "departamento": "",
@@ -2985,6 +3142,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1792450888175-final-4850dfde.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-10-20T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Conductor de Recogida de Residuos",
    "departamento": "",
@@ -3018,6 +3177,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1792450879732-final-77ce2e34.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-10-20T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Auxiliar Administrativo",
    "departamento": "",
@@ -3051,6 +3212,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1792450833854-final-54b007b.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-10-13T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Administrativo",
    "departamento": "",
@@ -3084,6 +3247,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1791846021508-final-362c3b65.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-10-06T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Conductor-Mantenimiento de los servicios de recogida de residuos",
    "departamento": "",
@@ -3117,6 +3282,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1791241303744-final-3fecf359.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-10-02T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Cuerpos docentes universitarios",
    "departamento": "Universidades",
@@ -3150,6 +3317,8 @@
    "url_pdf": null
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-09-22T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Técnico de Administración General",
    "departamento": "",
@@ -3183,6 +3352,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1790031656267-final-27097e8d.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-09-10T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Oficial de Jardinería",
    "departamento": "",
@@ -3216,6 +3387,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1788994824234-final-2931f2d2.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-09-10T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Oficial de Albañilería",
    "departamento": "",
@@ -3249,6 +3422,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1788994822319-final-8bd359d.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-09-03T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Policía Local",
    "departamento": "",
@@ -3282,6 +3457,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1788390053004-final-47291483.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-09-02T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Jefatura de Sección de Proyectos Urbanos y Medio Ambiente",
    "departamento": "",
@@ -3315,6 +3492,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1788303606697-final-3820ad7.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-08-17T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "«Oficial de 1ª Maquinista Offset»",
    "departamento": "",
@@ -3353,6 +3532,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1786921205473-final-121a59db.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-08-05T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Personal de Actividades Domésticas",
    "departamento": "",
@@ -3391,6 +3572,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1785884413119-final-5bd81bcc.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-07-31T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Cuerpos docentes universitarios",
    "departamento": "Universidades",
@@ -3424,6 +3607,8 @@
    "url_pdf": null
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-07-24T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Personal de Oficios",
    "departamento": "",
@@ -3457,6 +3642,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1784847629573-final-197d5cc5.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-07-22T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Policía Local",
    "departamento": "",
@@ -3490,6 +3677,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1784674840078-final-31aa4cf8.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-07-15T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Policía Local",
    "departamento": "",
@@ -3523,6 +3712,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1784070027785-final-e3f2beb.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-07-10T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Policía local",
    "departamento": "",
@@ -3556,6 +3747,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1783638040503-final-14472310.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-07-10T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Cocinero",
    "departamento": "",
@@ -3594,6 +3787,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1783638013277-final-507348.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-07-10T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Capataz",
    "departamento": "",
@@ -3632,6 +3827,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1783638011201-final-58a7891b.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-07-09T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Categoría de Graduado Social",
    "departamento": "",
@@ -3665,6 +3862,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1783551610774-final-2d09c47c.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-07-08T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Técnico Superior en Educación, a tiempo parcial",
    "departamento": "",
@@ -3698,6 +3897,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1783465252504-final-44b65027.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-07-08T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Oficial 2ª Mecánico",
    "departamento": "",
@@ -3731,6 +3932,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1783465212257-final-57d6731b.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-07-07T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Gestor Sanitario",
    "departamento": "",
@@ -3764,6 +3967,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1783378884840-final-4f4acb8b.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-07-07T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Oficial de Mantenimiento",
    "departamento": "",
@@ -3797,6 +4002,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1783378861179-final-22081d2f.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-07-03T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Cuerpos docentes universitarios",
    "departamento": "Universidades",
@@ -3830,6 +4037,8 @@
    "url_pdf": null
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-06-23T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Técnico de Administración General",
    "departamento": "",
@@ -3863,6 +4072,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1782169287893-final-452def2b.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-04-27T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Bombero",
    "departamento": "",
@@ -3896,6 +4107,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1777244417557-final-6158f784.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-04-16T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Oficial de Albañilería",
    "departamento": "",
@@ -3929,6 +4142,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1776294051603-final-53abf3c7.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-04-09T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Auxiliar de Ayuda a Domicilio a jornada parcial",
    "departamento": "",
@@ -3962,6 +4177,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1775689227509-final-250b4198.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-03-31T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Peón",
    "departamento": "",
@@ -3995,6 +4212,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1774911643408-final-2c79a841.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2026-02-04T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Asesor Jurídico",
    "departamento": "",
@@ -4028,6 +4247,8 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1770163247706-final-5723ec4e.pdf"
   },
   {
+   "abre_plazo": null,
+   "alta": "2025-12-17T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Categoría de Limpiadora-Lavandera en la residencia municipal asistida San Pedro",
    "departamento": "",
@@ -4857,23 +5078,23 @@
  "fecha_referencia": "2026-11-30",
  "fuentes": {
   "BOE": {
-   "fecha": "2026-11-30T01:38+00:00",
-   "nuevos": 0,
-   "ok": true,
-   "segundos": 3
-  },
-  "BOJA": {
-   "fecha": "2026-11-30T01:40+00:00",
+   "fecha": "2026-11-30T12:07+00:00",
    "nuevos": 1,
    "ok": true,
-   "segundos": 101
+   "segundos": 5
+  },
+  "BOJA": {
+   "fecha": "2026-11-30T12:07+00:00",
+   "nuevos": 0,
+   "ok": true,
+   "segundos": 9
   },
   "BOP": {
-   "fecha": "2026-11-30T01:40+00:00",
-   "nuevos": 4,
+   "fecha": "2026-11-30T12:07+00:00",
+   "nuevos": 1,
    "ok": true,
-   "segundos": 11
+   "segundos": 9
   }
  },
- "total": 93
+ "total": 94
 }
