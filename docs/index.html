@@ -50,6 +50,20 @@
   .lista { display: grid; gap: 12px; }
   .conv { background: var(--tarjeta); border: 1px solid var(--linea); border-radius: 10px; padding: 14px 16px; }
   .conv h2 { margin: 0 0 3px; font-size: 1.08rem; line-height: 1.35; }
+  .cabeza { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+  .acciones { display: flex; gap: 6px; flex-shrink: 0; }
+  .acciones button { padding: 4px 9px; font-size: .82rem; white-space: nowrap; }
+  .acciones .guardada { color: #8a5a00; border-color: #e9c46a; background: #fff6dc; font-weight: 600; }
+  .chip.nueva { background: #e2eaff; color: #1d4ed8; font-weight: 600; }
+  .chip.abre { background: var(--verde-suave); color: var(--verde); font-weight: 600; }
+  .conv.cerrada { opacity: .7; background: #f4f3ef; }
+  .revision { background: var(--tarjeta); border: 1px solid var(--linea); border-radius: 10px; padding: 10px 14px; margin: 0 0 12px;
+    display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; justify-content: space-between; font-size: .92rem; }
+  .revision .botones { display: flex; flex-wrap: wrap; gap: 6px; }
+  .revision .principal { background: var(--acento); border-color: var(--acento); color: #fff; font-weight: 600; }
+  .revision .principal:hover { background: #163f63; }
+  .mensaje { color: var(--verde); font-weight: 600; }
+  @media (max-width: 560px) { .cabeza { flex-direction: column; } }
   .conv h2 a { text-decoration: none; }
   .conv h2 a:hover { text-decoration: underline; }
   .org { color: var(--suave); font-size: .93rem; margin-bottom: 8px; }
@@ -98,7 +112,7 @@
   @media (max-width: 640px) {
     h1 { font-size: 1.2rem; }
     #mostrarFiltros { display: inline-block; }
-    .pestanas { gap: 0; } .pestanas button { padding: 8px 4px; font-size: .78rem; white-space: nowrap; flex: 1 1 auto; }
+    .pestanas { gap: 0; } .pestanas button { padding: 6px 3px; font-size: .76rem; line-height: 1.2; white-space: normal; flex: 1 1 0; min-width: 0; }
     .pestanas .num { display: none; }
     .filtros.plegado .fila .extra { display: none; }
   }
@@ -114,6 +128,7 @@
 <main>
   <nav class="pestanas" role="tablist" aria-label="Secciones">
     <button type="button" role="tab" id="tab-lista" aria-controls="vista-lista" aria-selected="true">Convocatorias <span class="num" id="n-lista"></span></button>
+    <button type="button" role="tab" id="tab-desc" aria-controls="vista-desc" aria-selected="false">Descartadas <span class="num" id="n-desc"></span></button>
     <button type="button" role="tab" id="tab-comp" aria-controls="vista-comp" aria-selected="false">Comprobación<span class="insignia" id="n-comp" hidden></span></button>
     <button type="button" role="tab" id="tab-ayuda" aria-controls="vista-ayuda" aria-selected="false">Cómo funciona</button>
   </nav>
@@ -122,6 +137,16 @@
     <div class="fila">
       <div class="busca"><label for="f-texto">Buscar</label>
         <input id="f-texto" type="search" placeholder="Plaza, organismo, localidad… (ej.: administrativo, Dos Hermanas)"></div>
+      <div><label for="f-nuevas">Novedades</label><select id="f-nuevas">
+        <option value="">Todas</option>
+        <option value="revision">Nuevas desde mi última revisión</option>
+        <option value="hoy">Nuevas hoy</option>
+        <option value="7">Nuevas en los últimos 7 días</option>
+      </select></div>
+      <div><label for="f-mias">Mis convocatorias</label><select id="f-mias">
+        <option value="">Todas</option>
+        <option value="guardadas">Solo guardadas</option>
+      </select></div>
       <div><span class="etiqueta" id="l-grupo">Nivel (grupo)</span><div id="f-grupo"></div></div>
       <div><span class="etiqueta" id="l-localidad">Lugar de la plaza</span><div id="f-localidad"></div></div>
       <div><span class="etiqueta" id="l-estado">Estado del plazo</span><div id="f-estado"></div></div>
@@ -147,7 +172,12 @@
     </div>
   </section>
 
+  <div class="revision" id="revision"></div>
   <section class="lista" id="lista" aria-live="polite"></section>
+  </div>
+  <div id="vista-desc" role="tabpanel" aria-labelledby="tab-desc" hidden>
+    <p class="intro">Las convocatorias que has descartado no salen en la lista. Pulsa «Recuperar» para devolver una a la lista.</p>
+    <section class="lista" id="lista-desc"></section>
   </div>
   <div id="vista-comp" role="tabpanel" aria-labelledby="tab-comp" hidden>
     <p class="intro">Qué ha revisado la aplicación y qué ha dejado fuera, para que puedas comprobar que no se pierde ninguna convocatoria.</p>
@@ -203,6 +233,16 @@
       Dentro de un mismo filtro las opciones se suman y entre filtros distintos se cruzan. «Cierra en» muestra las que tienen el plazo abierto y terminan en esos días.
       «Quitar filtros» vuelve a mostrar todo.</p>
 
+      <h2>Guardar, descartar y ver solo las novedades</h2>
+      <ul>
+        <li><strong>☆ Guardar</strong>: marca las convocatorias que te interesan. Con el filtro «Mis convocatorias → Solo guardadas» ves solo esas; las que terminan su plazo siguen ahí, en gris.</li>
+        <li><strong>Descartar</strong>: quita de la lista las que no te interesan. Pasan a la pestaña «Descartadas», desde donde puedes recuperarlas.</li>
+        <li><strong>Ya lo he revisado todo</strong>: cuando termines de revisar, púlsalo. Después, el filtro «Novedades → Nuevas desde mi última revisión» enseña solo las convocatorias
+        que han aparecido desde entonces (con la etiqueta «Nueva») y las que estaban pendientes y han abierto plazo («Abre plazo»). También puedes ver las nuevas de hoy o de los últimos 7 días.</li>
+        <li>Todo esto se guarda <strong>en el navegador</strong> donde lo marcas: no se ve en otros dispositivos ni lo ven otras personas, y se pierde si borras los datos de navegación o usas una ventana privada.
+        Para llevarlo al móvil, pulsa «Pasar mis marcas a otro dispositivo», envíate el enlace y ábrelo allí.</li>
+      </ul>
+
       <h2>La pestaña Comprobación</h2>
       <ul>
         <li>Cada día se compara la lista con el <a href="https://administracion.gob.es/empleopublico/resultados-empleo" target="_blank" rel="noopener">buscador oficial de empleo público del Estado</a> y se avisa si tiene alguna convocatoria que aquí no aparece.</li>
@@ -233,7 +273,35 @@
   var HOY = new Date();
   HOY.setHours(0, 0, 0, 0);
   var $ = function (id) { return document.getElementById(id); };
-  var F = { texto: $("f-texto"), cierra: $("f-cierra"), boe: $("f-boe") };
+  var F = { texto: $("f-texto"), cierra: $("f-cierra"), boe: $("f-boe"), nuevas: $("f-nuevas"), mias: $("f-mias") };
+  var ACTUALIZADO = null;
+
+  // ---- Mis convocatorias: guardadas, descartadas y última revisión (se guardan en este navegador)
+  var CLAVE = "convocatorias-sevilla-v1";
+  var MIS = { g: {}, d: {}, r: null };
+  var HAY_ALMACEN = true;
+  function cargaMis() {
+    try {
+      var x = JSON.parse(localStorage.getItem(CLAVE) || "null");
+      if (x) MIS = { g: x.g || {}, d: x.d || {}, r: x.r || null };
+    } catch (e) { HAY_ALMACEN = false; }
+  }
+  function guardaMis() {
+    try { localStorage.setItem(CLAVE, JSON.stringify(MIS)); } catch (e) { HAY_ALMACEN = false; }
+  }
+  function resumen(c) { return { n: c.denominacion, o: c.organismo, u: c.url_bases, f: c.fin_plazo }; }
+  function base() { return DATOS.filter(function (c) { return !MIS.d[c.id]; }); }
+  function esNueva(c) { return !!(MIS.r && c.alta && c.alta > MIS.r); }
+  function abrePlazo(c) { return !!(MIS.r && c.abre_plazo && c.abre_plazo > MIS.r); }
+  function mismoDia(iso) { return iso && new Date(iso).toDateString() === new Date().toDateString(); }
+  function enDias(iso, n) { return iso && Date.now() - new Date(iso).getTime() <= n * 864e5; }
+  function pasaNovedad(c) {
+    var v = F.nuevas.value;
+    if (!v) return true;
+    if (v === "revision") return !MIS.r || esNueva(c) || abrePlazo(c);
+    if (v === "hoy") return mismoDia(c.alta) || mismoDia(c.abre_plazo);
+    return enDias(c.alta, +v) || enDias(c.abre_plazo, +v);
+  }
   var M = {};   // filtros de varias opciones
   var ORDEN_GRUPO = ["A1", "A2", "B", "C1", "C2", "AP", "Sin determinar"];
 
@@ -331,24 +399,27 @@
   function estadoDe(c) { return c.estado.indexOf("pendiente") === 0 ? "pendiente" : c.estado; }
 
   function preparaFiltros() {
-    M.grupo.poner(cuenta(DATOS.map(function (c) { return c.grupo; })), function (a, b) {
+    M.grupo.poner(cuenta(base().map(function (c) { return c.grupo; })), function (a, b) {
       var ia = ORDEN_GRUPO.indexOf(a), ib = ORDEN_GRUPO.indexOf(b);
       return (ia < 0 ? 50 : ia) - (ib < 0 ? 50 : ib) || a.localeCompare(b, "es");
     });
-    M.localidad.poner(cuenta(DATOS.map(lugarDe)), function (a, b) {
+    M.localidad.poner(cuenta(base().map(lugarDe)), function (a, b) {
       var pa = /^(Toda|Andalucía)/.test(a) ? 0 : 1, pb = /^(Toda|Andalucía)/.test(b) ? 0 : 1;
       return pa - pb || a.localeCompare(b, "es");
     });
     var ORDEN_ESTADO = ["abierto", "pendiente", "sin_determinar"];
-    M.estado.poner(cuenta(DATOS.map(estadoDe)), function (a, b) { return ORDEN_ESTADO.indexOf(a) - ORDEN_ESTADO.indexOf(b); },
+    M.estado.poner(cuenta(base().map(estadoDe)), function (a, b) { return ORDEN_ESTADO.indexOf(a) - ORDEN_ESTADO.indexOf(b); },
       { abierto: "Plazo abierto ahora", pendiente: "Pendiente de apertura", sin_determinar: "Sin determinar" });
-    M.org.poner(cuenta(DATOS.map(function (c) { return c.tipo_organismo; })));
-    M.tipo.poner(cuenta(DATOS.map(function (c) { return c.tipo; })));
-    M.personal.poner(cuenta(DATOS.map(function (c) { return c.personal; })));
-    M.sistema.poner(cuenta(DATOS.map(function (c) { return c.sistema; })));
+    M.org.poner(cuenta(base().map(function (c) { return c.tipo_organismo; })));
+    M.tipo.poner(cuenta(base().map(function (c) { return c.tipo; })));
+    M.personal.poner(cuenta(base().map(function (c) { return c.personal; })));
+    M.sistema.poner(cuenta(base().map(function (c) { return c.sistema; })));
   }
 
   function pasa(c) {
+    if (MIS.d[c.id]) return false;
+    if (F.mias.value === "guardadas" && !MIS.g[c.id]) return false;
+    if (!pasaNovedad(c)) return false;
     if (!M.grupo.pasa(c.grupo) || !M.localidad.pasa(lugarDe(c)) || !M.estado.pasa(estadoDe(c)) || !M.org.pasa(c.tipo_organismo) ||
         !M.tipo.pasa(c.tipo) || !M.personal.pasa(c.personal) || !M.sistema.pasa(c.sistema)) return false;
     if (F.boe.value === "si" && !c.en_boe) return false;
@@ -397,8 +468,19 @@
     return '<div class="plazo dudoso">Plazo <strong>sin determinar</strong>: revisa las bases para conocerlo.</div>';
   }
 
-  function tarjeta(c) {
+  function botones(c, enDescartadas) {
+    var g = !!MIS.g[c.id];
+    return '<div class="acciones">' +
+      (enDescartadas ? "" : '<button type="button" data-accion="guardar" data-id="' + esc(c.id) + '" class="' + (g ? "guardada" : "") +
+        '" aria-pressed="' + g + '">' + (g ? "★ Guardada" : "☆ Guardar") + "</button>") +
+      '<button type="button" data-accion="' + (enDescartadas ? "recuperar" : "descartar") + '" data-id="' + esc(c.id) + '">' +
+      (enDescartadas ? "Recuperar" : "Descartar") + "</button></div>";
+  }
+
+  function tarjeta(c, enDescartadas) {
     var chips = [];
+    if (esNueva(c)) chips.push('<span class="chip nueva">Nueva</span>');
+    else if (abrePlazo(c)) chips.push('<span class="chip abre">Abre plazo</span>');
     chips.push('<span class="chip grupo">' + (c.grupo === "Sin determinar" ? "Grupo sin determinar" : "Grupo " + esc(c.grupo)) + "</span>");
     if (c.plazas) chips.push('<span class="chip">' + c.plazas + (c.plazas === 1 ? " plaza" : " plazas") + "</span>");
     if (c.sistema !== "Sin determinar") chips.push('<span class="chip">' + esc(c.sistema) + "</span>");
@@ -428,7 +510,8 @@
     if (c.plazo_texto) req += '<p class="nota"><strong>Plazo según el texto oficial:</strong> ' + esc(c.plazo_texto) + "</p>";
 
     return '<article class="conv">' +
-      '<h2><a href="' + (url(c.url_bases) || "#") + '" target="_blank" rel="noopener">' + esc(c.denominacion) + "</a></h2>" +
+      '<div class="cabeza"><h2><a href="' + (url(c.url_bases) || "#") + '" target="_blank" rel="noopener">' + esc(c.denominacion) + "</a></h2>" +
+      botones(c, enDescartadas) + "</div>" +
       '<div class="org">' + esc(c.organismo) + " · " + esc(c.lugares_texto || (c.ambito === "Provincia de Sevilla" ? c.localidad : c.ambito)) + "</div>" +
       '<div class="chips">' + chips.join("") + "</div>" +
       bloquePlazo(c) +
@@ -439,12 +522,106 @@
       "</article>";
   }
 
+  function cerrada(id, info, tipo) {
+    info = info || {};
+    return '<article class="conv cerrada"><div class="cabeza"><h2>' +
+      (url(info.u) ? '<a href="' + url(info.u) + '" target="_blank" rel="noopener">' + esc(info.n || id) + "</a>" : esc(info.n || id)) + "</h2>" +
+      '<div class="acciones"><button type="button" data-accion="' + (tipo === "g" ? "quitar-guardada" : "recuperar") + '" data-id="' + esc(id) + '">' +
+      (tipo === "g" ? "Quitar de guardadas" : "Olvidar") + "</button></div></div>" +
+      (info.o ? '<div class="org">' + esc(info.o) + "</div>" : "") +
+      '<div class="plazo dudoso">Ya no está en la lista: el plazo ha terminado' + (info.f ? " (fin de plazo: " + fecha(info.f) + ")" : "") +
+      " o la convocatoria se ha retirado.</div></article>";
+  }
+
+  function pintaRevision() {
+    var fh = function (x) { var d = new Date(x); return d.toLocaleDateString("es-ES") + " a las " + d.toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit" }); };
+    var nuevas = base().filter(function (c) { return esNueva(c) || abrePlazo(c); }).length;
+    var txt = !HAY_ALMACEN ? "Este navegador no permite guardar datos (¿ventana privada?): las marcas no se conservarán al cerrar la página." :
+      (MIS.r ? "<strong>Última revisión:</strong> " + fh(MIS.r) + " · " + (nuevas ? "<strong>" + nuevas + (nuevas === 1 ? " novedad" : " novedades") + "</strong> desde entonces" : "ninguna novedad desde entonces")
+        : "Cuando termines de revisar la lista, pulsa «Ya lo he revisado todo». A partir de ahí, el filtro «Novedades» te enseñará solo lo nuevo.");
+    $("revision").innerHTML = "<span>" + txt + ' <span class="mensaje" id="mensaje"></span></span><span class="botones">' +
+      (MIS.r && nuevas ? '<button type="button" data-accion="ver-novedades">Ver novedades</button>' : "") +
+      '<button type="button" class="principal" data-accion="revisado">Ya lo he revisado todo</button>' +
+      '<button type="button" data-accion="exportar">Pasar mis marcas a otro dispositivo</button></span>';
+  }
+
   function pinta() {
-    var visibles = DATOS.filter(pasa);
+    var todas = base();
+    var visibles = todas.filter(pasa);
     $("cuenta").textContent = visibles.length + (visibles.length === 1 ? " convocatoria" : " convocatorias") +
-      (visibles.length !== DATOS.length ? " de " + DATOS.length : "");
-    $("lista").innerHTML = visibles.length ? visibles.map(tarjeta).join("") :
-      '<p class="vacio">No hay convocatorias con estos filtros.</p>';
+      (visibles.length !== todas.length ? " de " + todas.length : "");
+    var html = visibles.map(function (c) { return tarjeta(c, false); }).join("");
+    if (F.mias.value === "guardadas") {
+      var ids = {};
+      DATOS.forEach(function (c) { ids[c.id] = true; });
+      html += Object.keys(MIS.g).filter(function (id) { return !ids[id]; }).map(function (id) { return cerrada(id, MIS.g[id], "g"); }).join("");
+    }
+    $("lista").innerHTML = html || '<p class="vacio">' + (F.nuevas.value === "revision" ? "No hay novedades desde tu última revisión." :
+      (F.mias.value === "guardadas" && !Object.keys(MIS.g).length ? "Aún no has guardado ninguna convocatoria: pulsa «☆ Guardar» en las que te interesen." :
+        "No hay convocatorias con estos filtros.")) + "</p>";
+    var desc = DATOS.filter(function (c) { return MIS.d[c.id]; });
+    $("lista-desc").innerHTML = desc.length ? desc.map(function (c) { return tarjeta(c, true); }).join("") :
+      '<p class="vacio">No has descartado ninguna convocatoria. Pulsa «Descartar» en las que no te interesen y dejarán de salir en la lista.</p>';
+    $("n-lista").textContent = "(" + todas.length + ")";
+    $("n-desc").textContent = desc.length ? "(" + desc.length + ")" : "";
+    pintaRevision();
+  }
+
+  function enlaceMarcas() {
+    var datos = { g: Object.keys(MIS.g), d: Object.keys(MIS.d), r: MIS.r };
+    var b64 = btoa(JSON.stringify(datos)).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+    return location.origin + location.pathname + "#marcas=" + b64;
+  }
+
+  function importaMarcas() {
+    var m = location.hash.match(/^#marcas=([\w-]+)/);
+    if (!m) return;
+    try {
+      var b64 = m[1].replace(/-/g, "+").replace(/_/g, "/");
+      var x = JSON.parse(atob(b64 + "===".slice((b64.length + 3) % 4)));
+      var ng = (x.g || []).length, nd = (x.d || []).length;
+      if (confirm("¿Cargar en este navegador " + ng + (ng === 1 ? " convocatoria guardada" : " convocatorias guardadas") + " y " + nd +
+          (nd === 1 ? " descartada" : " descartadas") + "? Se añaden a las que ya tengas aquí.")) {
+        (x.g || []).forEach(function (id) { if (!MIS.g[id]) MIS.g[id] = {}; delete MIS.d[id]; });
+        (x.d || []).forEach(function (id) { if (!MIS.g[id]) MIS.d[id] = {}; });
+        if (x.r && (!MIS.r || x.r > MIS.r)) MIS.r = x.r;
+        guardaMis();
+      }
+    } catch (e) { alert("El enlace de marcas no es válido."); }
+    try { history.replaceState(null, "", location.pathname + location.search); } catch (e) { /* sin historial */ }
+  }
+
+  function accion(ev) {
+    var b = ev.target.closest && ev.target.closest("[data-accion]");
+    if (!b) return;
+    var id = b.getAttribute("data-id"), a = b.getAttribute("data-accion");
+    var c = DATOS.filter(function (x) { return x.id === id; })[0];
+    if (a === "guardar") {
+      if (MIS.g[id]) delete MIS.g[id]; else { MIS.g[id] = c ? resumen(c) : {}; delete MIS.d[id]; }
+    } else if (a === "quitar-guardada") {
+      delete MIS.g[id];
+    } else if (a === "descartar") {
+      MIS.d[id] = c ? resumen(c) : {};
+      delete MIS.g[id];
+    } else if (a === "recuperar") {
+      delete MIS.d[id];
+    } else if (a === "revisado") {
+      MIS.r = ACTUALIZADO || new Date().toISOString();
+      if (F.nuevas.value === "revision") F.nuevas.value = "";
+    } else if (a === "ver-novedades") {
+      F.nuevas.value = "revision";
+    } else if (a === "exportar") {
+      var enlace = enlaceMarcas();
+      var hecho = function () { var m = $("mensaje"); if (m) m.textContent = "Enlace copiado: ábrelo en el otro dispositivo (por ejemplo, envíatelo por WhatsApp o por correo)."; };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(enlace).then(hecho, function () { prompt("Copia este enlace y ábrelo en el otro dispositivo:", enlace); });
+      else prompt("Copia este enlace y ábrelo en el otro dispositivo:", enlace);
+      return;
+    } else {
+      return;
+    }
+    guardaMis();
+    preparaFiltros();
+    pinta();
   }
 
   function pintaComprobacion(c) {
@@ -510,7 +687,8 @@
       }).join("") : '<p class="det">Ninguno.</p>') + "</div>";
   }
 
-  var VISTAS = { lista: ["vista-lista", "tab-lista", ""], comp: ["vista-comp", "tab-comp", "#comprobacion"], ayuda: ["vista-ayuda", "tab-ayuda", "#como-funciona"] };
+  var VISTAS = { lista: ["vista-lista", "tab-lista", ""], desc: ["vista-desc", "tab-desc", "#descartadas"],
+    comp: ["vista-comp", "tab-comp", "#comprobacion"], ayuda: ["vista-ayuda", "tab-ayuda", "#como-funciona"] };
   function muestra(cual) {
     Object.keys(VISTAS).forEach(function (k) {
       var v = VISTAS[k];
@@ -524,6 +702,14 @@
   function carga() {
     fetch("convocatorias.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (j) {
       DATOS = j.convocatorias || [];
+      ACTUALIZADO = j.actualizado || null;
+      DATOS.forEach(function (c) { if (MIS.g[c.id]) MIS.g[c.id] = resumen(c); if (MIS.d[c.id]) MIS.d[c.id] = resumen(c); });
+      if (DATOS.length > 20) {   // las descartadas que ya no están en la lista no hace falta guardarlas
+        var ids = {};
+        DATOS.forEach(function (c) { ids[c.id] = true; });
+        Object.keys(MIS.d).forEach(function (id) { if (!ids[id]) delete MIS.d[id]; });
+      }
+      guardaMis();
       var act = j.actualizado ? new Date(j.actualizado) : null;
       $("sub").textContent = DATOS.length + " convocatorias vigentes · Actualizado el " +
         (act ? act.toLocaleDateString("es-ES") + " a las " + act.toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit" }) : "—");
@@ -541,7 +727,6 @@
       }).join("");
       pintaComprobacion(j.comprobacion);
       pintaDescartes(j);
-      $("n-lista").textContent = "(" + DATOS.length + ")";
       preparaFiltros();
       pinta();
     }).catch(function () {
@@ -577,11 +762,18 @@
   $("tab-lista").addEventListener("click", function () { muestra("lista"); });
   $("tab-comp").addEventListener("click", function () { muestra("comp"); });
   $("tab-ayuda").addEventListener("click", function () { muestra("ayuda"); });
+  $("tab-desc").addEventListener("click", function () { muestra("desc"); });
+  $("lista").addEventListener("click", accion);
+  $("lista-desc").addEventListener("click", accion);
+  $("revision").addEventListener("click", accion);
   Array.prototype.forEach.call(document.querySelectorAll("[data-ir]"), function (a) {
     a.addEventListener("click", function (ev) { ev.preventDefault(); muestra(a.getAttribute("data-ir")); });
   });
   if (location.hash === "#comprobacion") muestra("comp");
   if (location.hash === "#como-funciona") muestra("ayuda");
+  if (location.hash === "#descartadas") muestra("desc");
+  cargaMis();
+  importaMarcas();
   carga();
 })();
 </script>

@@ -1336,8 +1336,10 @@ def genera_salida(registros, hoy, estado):
         if f["estado"] in VIGENTES:
             fichas.append(f)
     fichas.sort(key=lambda f: (f["fecha_publicacion"], f["id"]), reverse=True)
+    ahora = datetime.now(timezone.utc).isoformat(timespec="minutes")
+    marca_novedades(fichas, registros, estado, ahora)
     salida = {
-        "actualizado": datetime.now(timezone.utc).isoformat(timespec="minutes"),
+        "actualizado": ahora,
         "fecha_referencia": hoy.isoformat(),
         "fuentes": estado.get("fuentes", {}),
         "total": len(fichas),
@@ -1349,6 +1351,29 @@ def genera_salida(registros, hoy, estado):
     }
     guarda(F_OUT, salida)
     return salida
+
+
+def marca_novedades(fichas, registros, estado, ahora):
+    """Apunta en cada ficha cuándo apareció por primera vez en la lista ("alta") y, si estaba pendiente,
+    cuándo se abrió su plazo ("abre_plazo"). La página usa estas fechas para el filtro de novedades."""
+    altas = estado.setdefault("altas", {})
+    previos = estado.setdefault("estado_previo", {})
+    aperturas = estado.setdefault("aperturas", {})
+    iniciadas = estado.get("altas_iniciadas", False)
+    for f in fichas:
+        if f["id"] not in altas:
+            # la primera vez, las que ya estaban cuentan desde su publicación (si no, "nuevas hoy" serían todas)
+            altas[f["id"]] = ahora if iniciadas else f"{f['fecha_publicacion']}T00:00+00:00"
+        previo = previos.get(f["id"])
+        if previo and previo.startswith("pendiente") and f["estado"] == "abierto":
+            aperturas[f["id"]] = ahora
+        previos[f["id"]] = f["estado"]
+        f["alta"] = altas[f["id"]]
+        f["abre_plazo"] = aperturas.get(f["id"])
+    estado["altas_iniciadas"] = True
+    for d in (altas, previos, aperturas):   # solo se guardan las que siguen en registros
+        for k in [k for k in d if k not in registros]:
+            del d[k]
 
 
 def descartes_lugar(hoy):
