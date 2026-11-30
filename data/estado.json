@@ -39,7 +39,6 @@
  },
  "boe": {
   "procesados": [
-   "2025-11-29",
    "2025-11-30",
    "2025-12-01",
    "2025-12-02",
@@ -526,7 +525,8 @@
     224,
     225,
     226,
-    227
+    227,
+    228
    ]
   }
  },
@@ -538,11 +538,11 @@
   "https://www.juntadeandalucia.es/boja/2026/227/25": "2026-11-24",
   "https://www.juntadeandalucia.es/boja/2026/227/31": "2026-11-24",
   "https://www.juntadeandalucia.es/boja/2026/227/37": "2026-11-24",
-  "https://www.juntadeandalucia.es/boja/2026/229/31": "2026-11-26"
+  "https://www.juntadeandalucia.es/boja/2026/229/31": "2026-11-26",
+  "https://www.juntadeandalucia.es/boja/2026/231/35": "2026-11-30"
  },
  "bop": {
   "procesados": [
-   "2025-11-29",
    "2025-11-30",
    "2025-12-01",
    "2025-12-02",
@@ -907,17 +907,11 @@
    "2026-11-26",
    "2026-11-27",
    "2026-11-28",
-   "2026-11-29"
+   "2026-11-29",
+   "2026-11-30"
   ]
  },
  "bop_descartes": {
-  "BOP-SE-2026-211013": {
-   "anunciante": "Mairena del Alcor",
-   "fecha": "2026-10-30",
-   "motivo": "Nombramiento o contratación de las personas aprobadas",
-   "titulo": "Nombramiento de representantes del ayuntamiento en diversos órganos colegiados",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-representantes-del-ayuntamiento-en-diversos-organos-colegiados/"
-  },
   "BOP-SE-2026-212001": {
    "anunciante": "Área del Empleado Público",
    "fecha": "2026-11-03",
@@ -1309,15 +1303,39 @@
    "motivo": "Lista de admitidos, excluidos o aprobados",
    "titulo": "Lista provisional de personas admitidas y excluidas de la convocatoria para la contratación temporal de un Agente de Inserción e Innovación Local (AIL) y creación de bolsa de trabajo",
    "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Lista-provisional-de-personas-admitidas-y-excluidas-de-la-convocatoria-para-la-contratacion-temporal-de-un-Agente-de-Insercion-e-Innovacion-Local-AIL-y-creacion-de-bolsa-de-trabajo/"
+  },
+  "BOP-SE-2026-231006": {
+   "anunciante": "Castilleja de la Cuesta",
+   "fecha": "2026-11-30",
+   "motivo": "No es una convocatoria con plazo de solicitud",
+   "titulo": "Aprobación de la masa salarial del personal laboral para 2027",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Aprobacion-de-la-masa-salarial-del-personal-laboral-para-2027/"
+  },
+  "BOP-SE-2026-231009": {
+   "anunciante": "Coria del Rio",
+   "fecha": "2026-11-30",
+   "motivo": "Nombramiento o contratación de las personas aprobadas",
+   "titulo": "Nombramiento de funcionaria de carrera en la categoría de Arquitecto Superior",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-funcionaria-de-carrera-en-la-categoria-de-Arquitecto-Superior-00003/"
+  },
+  "BOP-SE-2026-231011": {
+   "anunciante": "Ecija",
+   "fecha": "2026-11-30",
+   "motivo": "Nombramiento o contratación de las personas aprobadas",
+   "titulo": "Nombramiento de funcionaria de carrera en la categoría de Técnico de Administración Especial Asesor Jurídico (Centro de Información a la Mujer)",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-funcionaria-de-carrera-en-la-categoria-de-Tecnico-de-Administracion-Especial-Asesor-Juridico-Centro-de-Informacion-a-la-Mujer/"
   }
  },
  "bop_descartes_v": 3,
  "bop_vistos": {
-  "BOP-SE-2026-224015": "2026-11-19",
   "BOP-SE-2026-229008": "2026-11-26",
   "BOP-SE-2026-229023": "2026-11-26",
   "BOP-SE-2026-230005": "2026-11-27",
-  "BOP-SE-2026-230019": "2026-11-27"
+  "BOP-SE-2026-230019": "2026-11-27",
+  "BOP-SE-2026-231001": "2026-11-30",
+  "BOP-SE-2026-231003": "2026-11-30",
+  "BOP-SE-2026-231016": "2026-11-30",
+  "BOP-SE-2026-231031": "2026-11-30"
  },
  "comprobacion": {
   "coinciden": 28,
@@ -2241,7 +2259,7 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223424&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-11-29T16:30+00:00",
+  "fecha": "2026-11-30T01:40+00:00",
   "ok": true,
   "por_ambito": {
    "Estado (ámbito nacional)": 74,
@@ -2285,22 +2303,6 @@
   "total": 81
  },
  "descartes": {
-  "BOE-A-2026-16771": {
-   "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
-   "fecha": "2026-08-01",
-   "id": "BOE-A-2026-16771",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Resolución de 28 de julio de 2026, de la Subsecretaría, por la que se convoca la provisión de puestos de trabajo por el sistema de libre designación.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-16771"
-  },
-  "BOE-A-2026-16775": {
-   "departamento": "COMISIÓN NACIONAL DE LOS MERCADOS Y LA COMPETENCIA",
-   "fecha": "2026-08-01",
-   "id": "BOE-A-2026-16775",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Resolución de 27 de julio de 2026, de la Comisión Nacional de los Mercados y la Competencia, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-16775"
-  },
   "BOE-A-2026-16853": {
    "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
    "fecha": "2026-08-03",
@@ -5247,7 +5249,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 17 de noviembre de 2026, de la Comisión Nacional de los Mercados y la Competencia, por la que se convoca concurso específico para la provisión de puestos de trabajo.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25039",
-   "visto": "2026-11-29"
+   "visto": "2026-11-30"
   },
   "BOJA-2026-127-27": {
    "departamento": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
@@ -5652,22 +5654,22 @@
  },
  "fuentes": {
   "BOE": {
-   "fecha": "2026-11-29T16:29+00:00",
+   "fecha": "2026-11-30T01:38+00:00",
    "nuevos": 0,
    "ok": true,
    "segundos": 3
   },
   "BOJA": {
-   "fecha": "2026-11-29T16:30+00:00",
-   "nuevos": 0,
+   "fecha": "2026-11-30T01:40+00:00",
+   "nuevos": 1,
    "ok": true,
-   "segundos": 8
+   "segundos": 101
   },
   "BOP": {
-   "fecha": "2026-11-29T16:30+00:00",
-   "nuevos": 0,
+   "fecha": "2026-11-30T01:40+00:00",
+   "nuevos": 4,
    "ok": true,
-   "segundos": 4
+   "segundos": 11
   }
  },
  "pag_detalles": {

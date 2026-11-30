@@ -1,48 +1,4 @@
 {
- "BOE-A-2025-23757": {
-  "categoria": "local",
-  "denominacion": "Auxiliar Administrativo/a",
-  "fecha_boe": "2025-11-24",
-  "fecha_publicacion": "2025-11-24",
-  "fuente": "BOE",
-  "grupo": "C2",
-  "id": "BOE-A-2025-23757",
-  "localidad": "Lora del Río",
-  "lugares_texto": null,
-  "organismo": "Ayuntamiento de Lora del Río (Sevilla)",
-  "orig": {
-   "departamento": "ADMINISTRACIÓN LOCAL",
-   "epigrafe": "",
-   "fecha": "2025-11-24",
-   "id": "BOE-A-2025-23757",
-   "titulo": "Resolución de 14 de noviembre de 2025, del Ayuntamiento de Lora del Río (Sevilla), referente a la convocatoria para proveer varias plazas.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-23757"
-  },
-  "personal": "Laboral",
-  "plazas": 6,
-  "plazo": {
-   "boletin": "BOE",
-   "frase": "plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
-   "n": 20,
-   "tipo": "habiles"
-  },
-  "refs_bop": [
-   {
-    "fecha": "2025-10-15",
-    "num": 198
-   }
-  ],
-  "requisitos": null,
-  "sevilla_en_texto": true,
-  "sistema": "Concurso-oposición",
-  "tipo": "Acceso libre",
-  "titulacion": null,
-  "titulo_oficial": "Resolución de 14 de noviembre de 2025, del Ayuntamiento de Lora del Río (Sevilla), referente a la convocatoria para proveer varias plazas.",
-  "unido_a": [],
-  "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-23757",
-  "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-23757",
-  "v": 10
- },
  "BOE-A-2025-23862": {
   "categoria": "local",
   "denominacion": "Agente Policía Local",
@@ -9160,6 +9116,39 @@
   "url_bases": "https://www.juntadeandalucia.es/boja/2026/229/31",
   "v": 10
  },
+ "BOJA-2026-231-35": {
+  "ambito": "Provincia de Sevilla",
+  "categoria": "junta",
+  "denominacion": "Un/a Técnico/a en el Departamento de Ingeniería y Soluciones",
+  "fecha_publicacion": "2026-11-30",
+  "fuente": "BOJA",
+  "grupo": "Laboral (grupo I)",
+  "id": "BOJA-2026-231-35",
+  "localidad": "Sevilla",
+  "lugares_texto": "Sevilla",
+  "organismo": "Consejería de Inteligencia Artificial, Desarrollo Digital y Administración Pública",
+  "orig": {
+   "fecha": "2026-11-30",
+   "organismo_seccion": "Consejería de Inteligencia Artificial, Desarrollo Digital y Administración Pública",
+   "titulo": "Acuerdo de 24 de noviembre de 2026, de la Sociedad Andaluza para el Desarrollo de las Telecomunicaciones, S.A., Medio Propio (Sandetel), por el que se anuncia convocatoria pública del puesto con carácter indefinido, de un/a Técnico/a en el Departamento de Ingeniería y Soluciones.",
+   "url": "https://www.juntadeandalucia.es/boja/2026/231/35"
+  },
+  "personal": null,
+  "plazas": null,
+  "plazo": {
+   "boletin": "BOJA",
+   "frase": "plazo de presentación de solicitudes es de treinta días naturales, contados a partir del siguiente al de la publicación del presente acuerdo en el Boletín Oficial de la Junta de Andalucía.",
+   "n": 30,
+   "tipo": "naturales"
+  },
+  "requisitos": "7. Requisitos de preselección.\nPara ser preseleccionados/as, los/as candidatos/as deberán reunir las condiciones mínimas de formación y experiencia siguientes:\n• Formación:\nEstar en posesión de una de las siguientes titulaciones universitarias:\n- Ingeniero en Informática/Máster Universitario en Ingeniería Informática.\n- Máster Universitario en Ingeniería del Software.\n- Ingeniero en Electrónica/Máster Universitario en Ingeniería Electrónica, Robótica y Automática.\n- Ingeniero de Telecomunicación/Máster Universitario en Ingeniería de Telecomunicación.\n- Máster Universitario en Lógica, Computación e Inteligencia Artificial.\n- Licenciado en Matemáticas/Máster Universitario en Matemáticas.\n- Licenciado en Física/Máster Universitario en Física.\n- Licenciado en Ciencias de la Computación/Máster Universitario en Computación.\n- Licenciado en Biotecnología/Máster Universitario de la Biotecnología.\n- Licenciado en Bioinformática/Máster Universitario en Bioinformática.\nTambién serán consideradas como válidas aquellas titulaciones de Nivel 3 Máster (MECES) o Nivel 7 (EQF) cuyo contenido curricular pueda considerarse semejable al de las titulaciones indicadas anteriormente.\nAsimismo, se admitirán titulaciones extranjeras homologadas a las indicadas anteriormente.\nEn todos los casos se solicitará que la persona candidata presente junto a su candidatura copia de los títulos, certificaciones, etc., que acreditan la formación, y si fuera seleccionada, copias compulsadas u originales para su validación.\n• Experiencia mínima:\n- 2 años de experiencia realizando tareas y funciones similares a las descritas en el apartado anterior en proyectos de redes de telecomunicaciones. Entendiendo dicha experiencia como aquella en la que se haya podido abordar cualquiera de las siguientes temáticas/actividades:\n- Proyectos y Servicios de Seguridad Perimetral, Acceso Remoto y Ciberseguridad:\n◦ Firewall.\n◦ Publicaciones.\n◦ DNS.\n◦ Conexiones Remotas: VPN SSL, ZTNA, SASE, S2S, Accesos Externos.\n- Proyectos y Servicios de Tecnologías de Accesos de DATOS, LAN y WIFI:\n◦ Tecnologías de Acceso de Datos: FTTH, Macrolan, Satélite, SDWAN, etc.\n◦ Routing, VPN’s, VLN, etc.\n◦ Redes MPLS, LAN y WiFi.\n◦ Gestión LAN y WiFi en el marco de RCJA.\n- Proyectos y Servicios de VOZ:\n◦ Servicios de Telefonía Fija y Móvil.\n◦ VoIP, RTB, RDSI.\n◦ Videoconferencia.\n◦ Servicios de atención telefónica: contact center, Red Inteligente, etc.\n- Proyectos y Servicios de Redes de Trunking Digital:\n◦ Estándares de radio trunking DMR/Tetra/Sirdee/Tetrapol.\n◦ Software de planificación de redes inalámbricas celulares.\n◦ Sistemas de transmisión por radioenlace, planificación de backbones.\nLa experiencia profesional por cuenta ajena se acreditará mediante informe de vida laboral actualizado, contrato de trabajo, certificado de empresa, etc.\nLa experiencia profesional por cuenta propia habrá de acreditarse mediante certificación de los trabajos realizados, o cualquier otro medio admitido en derecho, y deberá justificarse mediante formulación de currículo profesional en el que de forma pormenorizada se describa la actividad profesional y los méritos que puedan concurrir por la persona aspirante, y que a su juicio le hagan idóneo para el desempeño del puesto al que aspira, no valorándose aquella experiencia que no tenga relación directa con el puesto ofertado.\nLa documentación presentada debe ser lo suficientemente precisa para que acredite la idoneidad de la experiencia con las funciones propias del puesto.",
+  "sistema": null,
+  "tipo": "Acceso libre",
+  "titulacion": null,
+  "titulo_oficial": "Acuerdo de 24 de noviembre de 2026, de la Sociedad Andaluza para el Desarrollo de las Telecomunicaciones, S.A., Medio Propio (Sandetel), por el que se anuncia convocatoria pública del puesto con carácter indefinido, de un/a Técnico/a en el Departamento de Ingeniería y Soluciones.",
+  "url_bases": "https://www.juntadeandalucia.es/boja/2026/231/35",
+  "v": 10
+ },
  "BOP-SE-2025-242007": {
   "ambito": "Provincia de Sevilla",
   "boe": {
@@ -11853,6 +11842,158 @@
   "titulo_oficial": "Bases de la convocatoria para la creación de una bolsa de trabajo para la contratación laboral temporal de servicios de limpieza extraordinarios de Feria, Semana Santa, Navidad y otros eventos",
   "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-creacion-de-una-bolsa-de-trabajo-para-la-contratacion-laboral-temporal-de-servicios-de-limpieza-extraordinarios-de-Feria-Semana-Santa-Navidad-y-otros-eventos-00001/",
   "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795737643760-final-57445e23.pdf",
+  "v": 10
+ },
+ "BOP-SE-2026-231001": {
+  "ambito": "Provincia de Sevilla",
+  "bop_num": 231,
+  "categoria": "ayuntamiento",
+  "denominacion": "Bases de la convocatoria para la contratación laboral temporal dentro del Programa de Prevención de la Exclusión Social 2026, incluido en el Plan Provincial de ",
+  "fecha_publicacion": "2026-11-30",
+  "fuente": "BOP",
+  "grupo": null,
+  "id": "BOP-SE-2026-231001",
+  "localidad": "Alanís",
+  "ocr": false,
+  "organismo": "Ayuntamiento de Alanís",
+  "orig": {
+   "anunciante": "Alanis",
+   "cve": "BOP-SE-2026-231001",
+   "fecha": "2026-11-30",
+   "titulo": "Bases de la convocatoria para la contratación laboral temporal dentro del Programa de Prevención de la Exclusión Social 2026, incluido en el Plan Provincial de Cohesión Social e Igualdad 2024-2027",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-contratacion-laboral-temporal-dentro-del-Programa-de-Prevencion-de-la-Exclusion-Social-2026-incluido-en-el-Plan-Provincial-de-Cohesion-Social-e-Igualdad-2024-2027-00021/"
+  },
+  "personal": "Laboral",
+  "plazas": null,
+  "plazo": {
+   "boletin": "BOP",
+   "frase": "plazo será de diez días hábiles, contados desde el día siguiente al de la publicación de la convocatoria en el Boletín Oficial de la Provincia de Sevilla.",
+   "n": 10,
+   "tipo": "habiles"
+  },
+  "requisitos": "TERCERA. REQUISITOS DE LAS PERSONAS SOLICITANTES Para acogerse a la contratación temporal del programa de Prevención para la Exclusión Social 2026, las personas solicitantes deberán reunir los requisitos generales de acceso al empleo público laboral y los específicos de los puestos convocados, incluida la capacidad funcional necesaria para su desempeño, con los ajustes posibles que procedan.\nAdemás, deberán:\na) Encontrarse en situación de desempleo y acreditarla mediante la documentación prevista en la base séptima.\nb) Cumplir el requisito de residencia o empadronamiento que resulte aplicable conforme a las condiciones provinciales. Estar empadronados en el municipio de Alanís a 1 de enero de 2026.\nc) Pertenecer a una unidad familiar que se encuentre en los umbrales económicos, referidos al Indicador Público de Renta de Efectos Múltiples (IPREM) vigente en 2026:\nMiembros de la unidad familiar   Límite Uno   1,5 veces el IPREM (900 €/mes) Dos   1,8 veces el IPREM (1.080 €/mes) Tres   2,1 veces el IPREM (1.260 €/mes) Cuatro   2,4 veces el IPREM (1.440 €/mes) Cinco   2,7 veces el IPREM (1.620 €/mes) Desde el sexto miembro   Se añadirán 0,30 veces el IPREM por cada miembro adicional El IPREM se mantiene congelado en 600 euros mensuales (7.200€ anuales en 12 pagas o 8.400€ en 14 pagas) para 2026, al prorrogarse los Presupuestos Generales del Estado (PGE) desde el 2023. Este valor, establecido por la Ley 31/2022, es el referente para ayudas, becas y subsidios.\nLos ingresos a tener en cuenta deben referirse a la media de los doce meses anteriores a la fecha de inicio de presentación de solicitudes.\nDiario   Mensual   Anual (12 pagas) 20,00 euros   600,00 euros   7.200,00 euros Cuadro resumen de los ingresos máximos por unidad familiar:\n1 MIEMBRO   2 MIEMBROS   3 MIEMBROS   4 MIEMBROS   5 MIEMBROS\n10.800,00 €   12.960,00 €   15.120,00 €   17.280,00 €   19.440,00 € Código Seguro De Verificación   rm9910ZS1Ymcn+iKAbRxmA==   Estado   Fecha y hora Jose Diego Sianes Blanco   24/11/2026 12:30:29 Ana Rivero Rivero   24/11/2026 11:17:17 Observaciones   Página   2/10 Url De Verificación Normativa   Este informe tiene carácter de copia electrónica auténtica con validez y eficacia administrativa de ORIGINAL (art. 27 Ley 39/2015).\nAYUNTAMIENTO DE ALANIS ALCALDIA GENERAL",
+  "requisitos_generales": null,
+  "sin_texto": false,
+  "sistema": "Oposición",
+  "tipo": "Bolsa o empleo temporal",
+  "titulacion": null,
+  "titulo_oficial": "Bases de la convocatoria para la contratación laboral temporal dentro del Programa de Prevención de la Exclusión Social 2026, incluido en el Plan Provincial de Cohesión Social e Igualdad 2024-2027",
+  "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-contratacion-laboral-temporal-dentro-del-Programa-de-Prevencion-de-la-Exclusion-Social-2026-incluido-en-el-Plan-Provincial-de-Cohesion-Social-e-Igualdad-2024-2027-00021/",
+  "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795996810945-final-47d4d67e.pdf",
+  "v": 10
+ },
+ "BOP-SE-2026-231003": {
+  "ambito": "Provincia de Sevilla",
+  "bop_num": 231,
+  "categoria": "ayuntamiento",
+  "denominacion": "Categoría de Técnico Especialista en Educación Infantil para la guardería municipal",
+  "fecha_publicacion": "2026-11-30",
+  "fuente": "BOP",
+  "grupo": "C1",
+  "id": "BOP-SE-2026-231003",
+  "localidad": "Badolatosa",
+  "ocr": false,
+  "organismo": "Ayuntamiento de Badolatosa",
+  "orig": {
+   "anunciante": "Badolatosa",
+   "cve": "BOP-SE-2026-231003",
+   "fecha": "2026-11-30",
+   "titulo": "Bases de la convocatoria para la creación de una bolsa de trabajo para la contratación laboral temporal en la categoría de Técnico Especialista en Educación Infantil para la guardería municipal y para la residencia temporera",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-creacion-de-una-bolsa-de-trabajo-para-la-contratacion-laboral-temporal-en-la-categoria-de-Tecnico-Especialista-en-Educacion-Infantil-para-la-guarderia-municipal-y-para/"
+  },
+  "personal": "Laboral",
+  "plazas": null,
+  "plazo": {
+   "boletin": "BOP",
+   "frase": "plazo de presentación de solicitudes será de 5 días hábiles, atendiendo a las razones de urgencia e inaplazable necesidad de cobertura del servicio, contados a partir del día siguiente al de la publicación del anuncio de la convocatoria en el Boletín Oficial de la Provincia de Sevilla (BOP).",
+   "n": 5,
+   "tipo": "habiles"
+  },
+  "requisitos": "CUARTA. - REQUISITOS DE LAS PERSONAS ASPIRANTES.\nPara ser admitidas en el proceso selectivo, las personas aspirantes deberán reunir, en la fecha de finalización del plazo de presentación de solicitudes, y mantener durante toda la vigencia de la bolsa, los siguientes requisitos:\n1-Tener la nacionalidad española o cumplir los requisitos establecidos en el artículo 57 del TREBEP para el acceso al empleo público de nacionales de otros Estados.\n2-Tener cumplidos dieciocho años y no exceder, en su caso, de la edad máxima de jubilación forzosa.\n3-Estar en posesión, o en condiciones de obtener antes de finalizar el plazo de presentación de instancias, del título de Técnico/a Superior en Educación Infantil (FP de Grado Superior), titulación equivalente a efectos profesionales (Técnico/a Especialista en Jardín de Infancia - FP2), o titulación universitaria superior habilitante en la misma área (Grado en Educación Infantil o Diplomatura en Magisterio, especialidad Educación Infantil). En caso de titulaciones obtenidas en el extranjero, deberá aportarse la correspondiente credencial de homologación o equivalencia.\n4-Poseer la capacidad funcional para el desempeño de las tareas habituales del puesto de trabajo.\n5-No haber sido separada mediante expediente disciplinario del servicio de cualquiera de las Administraciones Públicas o de los órganos constitucionales o estatutarios de las Comunidades Autónomas, ni hallarse en inhabilitación absoluta o especial para empleos o cargos públicos por resolución judicial, o para el acceso al cuerpo o escala de funcionario, o para ejercer funciones similares a las que desempeñaban en el caso del personal laboral, en el que hubiese sido separada o inhabilitada. En el caso de ser nacional de otro Estado, no hallarse inhabilitada o en situación equivalente ni haber sido sometida a sanción disciplinaria o equivalente que impida, en su Estado, en los mismos términos el acceso al empleo público.\nCódigo Seguro De Verificación   sE0Sq57wf/Vh1piDAGlu4A==   Estado   Fecha y hora Antonio Manuel Gonzalez Graciano   26/11/2026 09:15:01 Observaciones   Página   2/12 Url De Verificación Normativa   Este informe tiene carácter de copia electrónica auténtica con validez y eficacia administrativa de ORIGINAL (art. 27 Ley 39/2015).\n6-No haber sido condenada por sentencia firme por algún delito contra la libertad e indemnidad sexual, así como por trata de seres humanos, conforme a lo exigido en el artículo 57 de la Ley Orgánica 8/2021, de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia. Este extremo se acreditará mediante certificación negativa del Registro Central de Delincuentes Sexuales y de Trata de Seres Humanos, que deberá aportarse junto con la solicitud o, en todo caso, actualizarse con carácter previo a la formalización del contrato).",
+  "requisitos_generales": null,
+  "sin_texto": false,
+  "sistema": "Oposición",
+  "tipo": "Bolsa o empleo temporal",
+  "titulacion": null,
+  "titulo_oficial": "Bases de la convocatoria para la creación de una bolsa de trabajo para la contratación laboral temporal en la categoría de Técnico Especialista en Educación Infantil para la guardería municipal y para la residencia temporera",
+  "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-creacion-de-una-bolsa-de-trabajo-para-la-contratacion-laboral-temporal-en-la-categoria-de-Tecnico-Especialista-en-Educacion-Infantil-para-la-guarderia-municipal-y-para/",
+  "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795996814017-final-2754cdef.pdf",
+  "v": 10
+ },
+ "BOP-SE-2026-231016": {
+  "ambito": "Provincia de Sevilla",
+  "bop_num": 231,
+  "categoria": "ayuntamiento",
+  "denominacion": "Bases de la convocatoria para la contratación laboral temporal dentro del Programa de Prevención de la Exclusión Social 2026, incluido en el Plan Provincial de ",
+  "fecha_publicacion": "2026-11-30",
+  "fuente": "BOP",
+  "grupo": null,
+  "id": "BOP-SE-2026-231016",
+  "localidad": "Gines",
+  "ocr": false,
+  "organismo": "Ayuntamiento de Gines",
+  "orig": {
+   "anunciante": "Gines",
+   "cve": "BOP-SE-2026-231016",
+   "fecha": "2026-11-30",
+   "titulo": "Bases de la convocatoria para la contratación laboral temporal dentro del Programa de Prevención de la Exclusión Social 2026, incluido en el Plan Provincial de Cohesión Social e Igualdad 2024-2027",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-contratacion-laboral-temporal-dentro-del-Programa-de-Prevencion-de-la-Exclusion-Social-2026-incluido-en-el-Plan-Provincial-de-Cohesion-Social-e-Igualdad-2024-2027-00020/"
+  },
+  "personal": "Laboral",
+  "plazas": null,
+  "plazo": {
+   "boletin": "BOP",
+   "frase": "plazo de diez días hábiles, contados a partir del día siguiente de la publicación de dicha convocatoria en el Boletín Oficial de la Provincia.",
+   "n": 10,
+   "tipo": "habiles"
+  },
+  "requisitos": null,
+  "requisitos_generales": null,
+  "sin_texto": false,
+  "sistema": null,
+  "tipo": "Bolsa o empleo temporal",
+  "titulacion": null,
+  "titulo_oficial": "Bases de la convocatoria para la contratación laboral temporal dentro del Programa de Prevención de la Exclusión Social 2026, incluido en el Plan Provincial de Cohesión Social e Igualdad 2024-2027",
+  "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-contratacion-laboral-temporal-dentro-del-Programa-de-Prevencion-de-la-Exclusion-Social-2026-incluido-en-el-Plan-Provincial-de-Cohesion-Social-e-Igualdad-2024-2027-00020/",
+  "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795996836091-final-66cf5955.pdf",
+  "v": 10
+ },
+ "BOP-SE-2026-231031": {
+  "ambito": "Provincia de Sevilla",
+  "bop_num": 231,
+  "categoria": "ayuntamiento",
+  "denominacion": "Categoría de Inspector Urbanístico",
+  "fecha_publicacion": "2026-11-30",
+  "fuente": "BOP",
+  "grupo": "A1",
+  "id": "BOP-SE-2026-231031",
+  "localidad": "Utrera",
+  "ocr": false,
+  "organismo": "Ayuntamiento de Utrera",
+  "orig": {
+   "anunciante": "Utrera",
+   "cve": "BOP-SE-2026-231031",
+   "fecha": "2026-11-30",
+   "titulo": "Bases de la convocatoria para la creación de una bolsa de trabajo para el nombramiento como funcionario interino en la categoría de Inspector Urbanístico",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-creacion-de-una-bolsa-de-trabajo-para-el-nombramiento-como-funcionario-interino-en-la-categoria-de-Inspector-Urbanistico/"
+  },
+  "personal": "Funcionario",
+  "plazas": null,
+  "plazo": {
+   "boletin": "BOP",
+   "frase": "plazo de presentación de solicitudes será de 20 días naturales desde el día siguiente a la publicación de las bases en el Boletín Oficial de la Provincia de Sevilla.",
+   "n": 20,
+   "tipo": "naturales"
+  },
+  "requisitos": "CUARTA: REQUISITOS Las personas interesadas en formar parte de la presente convocatoria deberán reunir, antes de que termine el último día de presentación de instancias, los siguientes requisitos:\na) Tener nacionalidad española o estar incurso en alguno de los supuestos previstos en el artículo 57 del texto refundido de la Ley del Estatuto Básico del Empleado publico aprobado por Real Decreto Legislativo 5/2015 de 30 de Octubre.\nb) Tener cumplidos dieciséis años de edad y no exceder, en su caso, de la edad máxima de jubilación forzosa.\nc) No padecer enfermedad o defecto físico que impida el normal desempeño de las funciones para las que se contrata.\nd) No haber sido separado, mediante expediente disciplinario, del servicio de cualquiera de las Administraciones Públicas, ni hallarse inhabilitado para el desempeño de las funciones públicas.\ne) Estar en posesión del título de Título de Arquitectura, Arquitectura Técnica o Ingeniería de la Edificación.",
+  "requisitos_generales": null,
+  "sin_texto": false,
+  "sistema": "Concurso",
+  "tipo": "Bolsa o empleo temporal",
+  "titulacion": "para el acceso a la convocatoria. - Certificados de superación de ejercicios valorables para concurso",
+  "titulo_oficial": "Bases de la convocatoria para la creación de una bolsa de trabajo para el nombramiento como funcionario interino en la categoría de Inspector Urbanístico",
+  "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-creacion-de-una-bolsa-de-trabajo-para-el-nombramiento-como-funcionario-interino-en-la-categoria-de-Inspector-Urbanistico/",
+  "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795996858502-final-4506038b.pdf",
   "v": 10
  }
 }
