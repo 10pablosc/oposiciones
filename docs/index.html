@@ -112,7 +112,11 @@
   @media (max-width: 640px) {
     h1 { font-size: 1.2rem; }
     #mostrarFiltros { display: inline-block; }
-    .pestanas { gap: 0; } .pestanas button { padding: 6px 3px; font-size: .76rem; line-height: 1.2; white-space: normal; flex: 1 1 0; min-width: 0; }
+    .pestanas { gap: 2px; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+      -webkit-mask-image: linear-gradient(90deg, #000 82%, transparent); mask-image: linear-gradient(90deg, #000 82%, transparent); }
+    .pestanas.al-final { -webkit-mask-image: none; mask-image: none; }
+    .pestanas::-webkit-scrollbar { display: none; }
+    .pestanas button { padding: 8px 10px; font-size: .85rem; white-space: nowrap; flex: 0 0 auto; margin-bottom: 0; }
     .pestanas .num { display: none; }
     .filtros.plegado .fila .extra { display: none; }
   }
@@ -128,6 +132,7 @@
 <main>
   <nav class="pestanas" role="tablist" aria-label="Secciones">
     <button type="button" role="tab" id="tab-lista" aria-controls="vista-lista" aria-selected="true">Convocatorias <span class="num" id="n-lista"></span></button>
+    <button type="button" role="tab" id="tab-guard" aria-controls="vista-guard" aria-selected="false">Guardadas <span class="num" id="n-guard"></span></button>
     <button type="button" role="tab" id="tab-desc" aria-controls="vista-desc" aria-selected="false">Descartadas <span class="num" id="n-desc"></span></button>
     <button type="button" role="tab" id="tab-comp" aria-controls="vista-comp" aria-selected="false">Comprobación<span class="insignia" id="n-comp" hidden></span></button>
     <button type="button" role="tab" id="tab-ayuda" aria-controls="vista-ayuda" aria-selected="false">Cómo funciona</button>
@@ -142,10 +147,6 @@
         <option value="revision">Nuevas desde mi última revisión</option>
         <option value="hoy">Nuevas hoy</option>
         <option value="7">Nuevas en los últimos 7 días</option>
-      </select></div>
-      <div><label for="f-mias">Mis convocatorias</label><select id="f-mias">
-        <option value="">Todas</option>
-        <option value="guardadas">Solo guardadas</option>
       </select></div>
       <div><span class="etiqueta" id="l-grupo">Nivel (grupo)</span><div id="f-grupo"></div></div>
       <div><span class="etiqueta" id="l-localidad">Lugar de la plaza</span><div id="f-localidad"></div></div>
@@ -174,6 +175,11 @@
 
   <div class="revision" id="revision"></div>
   <section class="lista" id="lista" aria-live="polite"></section>
+  </div>
+  <div id="vista-guard" role="tabpanel" aria-labelledby="tab-guard" hidden>
+    <p class="intro">Las convocatorias que has guardado: primero las de plazo abierto, de la que termina antes a la que termina después; luego las pendientes
+    y las de plazo sin determinar; al final, en gris, las que ya han terminado.</p>
+    <section class="lista" id="lista-guard"></section>
   </div>
   <div id="vista-desc" role="tabpanel" aria-labelledby="tab-desc" hidden>
     <p class="intro">Las convocatorias que has descartado no salen en la lista. Pulsa «Recuperar» para devolver una a la lista.</p>
@@ -235,7 +241,7 @@
 
       <h2>Guardar, descartar y ver solo las novedades</h2>
       <ul>
-        <li><strong>☆ Guardar</strong>: marca las convocatorias que te interesan. Con el filtro «Mis convocatorias → Solo guardadas» ves solo esas; las que terminan su plazo siguen ahí, en gris.</li>
+        <li><strong>☆ Guardar</strong>: marca las convocatorias que te interesan. Las tienes todas en la pestaña «Guardadas», ordenadas por fin de plazo; las que terminan su plazo siguen ahí, en gris.</li>
         <li><strong>Descartar</strong>: quita de la lista las que no te interesan. Pasan a la pestaña «Descartadas», desde donde puedes recuperarlas.</li>
         <li><strong>Ya lo he revisado todo</strong>: cuando termines de revisar, púlsalo. Después, el filtro «Novedades → Nuevas desde mi última revisión» enseña solo las convocatorias
         que han aparecido desde entonces (con la etiqueta «Nueva») y las que estaban pendientes y han abierto plazo («Abre plazo»). También puedes ver las nuevas de hoy o de los últimos 7 días.</li>
@@ -273,7 +279,7 @@
   var HOY = new Date();
   HOY.setHours(0, 0, 0, 0);
   var $ = function (id) { return document.getElementById(id); };
-  var F = { texto: $("f-texto"), cierra: $("f-cierra"), boe: $("f-boe"), nuevas: $("f-nuevas"), mias: $("f-mias") };
+  var F = { texto: $("f-texto"), cierra: $("f-cierra"), boe: $("f-boe"), nuevas: $("f-nuevas") };
   var ACTUALIZADO = null;
 
   // ---- Mis convocatorias: guardadas, descartadas y última revisión (se guardan en este navegador)
@@ -418,7 +424,6 @@
 
   function pasa(c) {
     if (MIS.d[c.id]) return false;
-    if (F.mias.value === "guardadas" && !MIS.g[c.id]) return false;
     if (!pasaNovedad(c)) return false;
     if (!M.grupo.pasa(c.grupo) || !M.localidad.pasa(lugarDe(c)) || !M.estado.pasa(estadoDe(c)) || !M.org.pasa(c.tipo_organismo) ||
         !M.tipo.pasa(c.tipo) || !M.personal.pasa(c.personal) || !M.sistema.pasa(c.sistema)) return false;
@@ -550,15 +555,25 @@
     var visibles = todas.filter(pasa);
     $("cuenta").textContent = visibles.length + (visibles.length === 1 ? " convocatoria" : " convocatorias") +
       (visibles.length !== todas.length ? " de " + todas.length : "");
-    var html = visibles.map(function (c) { return tarjeta(c, false); }).join("");
-    if (F.mias.value === "guardadas") {
-      var ids = {};
-      DATOS.forEach(function (c) { ids[c.id] = true; });
-      html += Object.keys(MIS.g).filter(function (id) { return !ids[id]; }).map(function (id) { return cerrada(id, MIS.g[id], "g"); }).join("");
-    }
-    $("lista").innerHTML = html || '<p class="vacio">' + (F.nuevas.value === "revision" ? "No hay novedades desde tu última revisión." :
-      (F.mias.value === "guardadas" && !Object.keys(MIS.g).length ? "Aún no has guardado ninguna convocatoria: pulsa «☆ Guardar» en las que te interesen." :
-        "No hay convocatorias con estos filtros.")) + "</p>";
+    $("lista").innerHTML = visibles.map(function (c) { return tarjeta(c, false); }).join("") ||
+      '<p class="vacio">' + (F.nuevas.value === "revision" ? "No hay novedades desde tu última revisión." : "No hay convocatorias con estos filtros.") + "</p>";
+    var ids = {};
+    DATOS.forEach(function (c) { ids[c.id] = true; });
+    var orden = function (c) {
+      if (c.estado !== "abierto") return [c.estado.indexOf("pendiente") === 0 ? 1 : 2, c.fecha_publicacion || ""];
+      var fin = c.fin_plazo || "";
+      if (c.fin_plazo && diasHasta(c.fin_plazo) < 0) fin = [c.fin_oficial, c.fin_plazo_max].filter(Boolean).sort().pop() || fin;
+      return [0, fin];
+    };
+    var guard = DATOS.filter(function (c) { return MIS.g[c.id]; }).sort(function (a, b) {
+      var oa = orden(a), ob = orden(b);
+      return oa[0] - ob[0] || (oa[0] === 0 ? (oa[1] < ob[1] ? -1 : oa[1] > ob[1] ? 1 : 0) : (oa[1] < ob[1] ? 1 : oa[1] > ob[1] ? -1 : 0));
+    });
+    var terminadas = Object.keys(MIS.g).filter(function (id) { return !ids[id]; });
+    $("lista-guard").innerHTML = (guard.map(function (c) { return tarjeta(c, false); }).join("") +
+      terminadas.map(function (id) { return cerrada(id, MIS.g[id], "g"); }).join("")) ||
+      '<p class="vacio">Aún no has guardado ninguna convocatoria: pulsa «☆ Guardar» en las que te interesen.</p>';
+    $("n-guard").textContent = guard.length + terminadas.length ? "(" + (guard.length + terminadas.length) + ")" : "";
     var desc = DATOS.filter(function (c) { return MIS.d[c.id]; });
     $("lista-desc").innerHTML = desc.length ? desc.map(function (c) { return tarjeta(c, true); }).join("") :
       '<p class="vacio">No has descartado ninguna convocatoria. Pulsa «Descartar» en las que no te interesen y dejarán de salir en la lista.</p>';
@@ -687,8 +702,17 @@
       }).join("") : '<p class="det">Ninguno.</p>') + "</div>";
   }
 
-  var VISTAS = { lista: ["vista-lista", "tab-lista", ""], desc: ["vista-desc", "tab-desc", "#descartadas"],
+  var VISTAS = { lista: ["vista-lista", "tab-lista", ""], guard: ["vista-guard", "tab-guard", "#guardadas"], desc: ["vista-desc", "tab-desc", "#descartadas"],
     comp: ["vista-comp", "tab-comp", "#comprobacion"], ayuda: ["vista-ayuda", "tab-ayuda", "#como-funciona"] };
+  function centraPestana() {   // en el móvil, que la pestaña elegida se vea entera
+    var pest = document.querySelector(".pestanas"), btn = document.querySelector('.pestanas [aria-selected="true"]');
+    if (btn && pest.scrollWidth > pest.clientWidth) {
+      var r = btn.getBoundingClientRect(), rp = pest.getBoundingClientRect();
+      pest.scrollLeft += (r.left + r.width / 2) - (rp.left + rp.width / 2);
+    }
+    pest.classList.toggle("al-final", pest.scrollLeft + pest.clientWidth >= pest.scrollWidth - 4);
+  }
+
   function muestra(cual) {
     Object.keys(VISTAS).forEach(function (k) {
       var v = VISTAS[k];
@@ -696,6 +720,7 @@
       $(v[1]).setAttribute("aria-selected", String(k === cual));
     });
     try { history.replaceState(null, "", VISTAS[cual][2] || location.pathname + location.search); } catch (e) { /* sin historial */ }
+    centraPestana();
     window.scrollTo(0, 0);
   }
 
@@ -729,6 +754,7 @@
       pintaDescartes(j);
       preparaFiltros();
       pinta();
+      centraPestana();   // los números de las pestañas cambian su anchura
     }).catch(function () {
       $("sub").textContent = "No se han podido cargar las convocatorias. Prueba a recargar la página.";
     });
@@ -759,10 +785,17 @@
     p.classList.toggle("plegado");
     this.textContent = p.classList.contains("plegado") ? "Más filtros" : "Menos filtros";
   });
+  var pestanas = document.querySelector(".pestanas");
+  var marcaFinal = function () { pestanas.classList.toggle("al-final", pestanas.scrollLeft + pestanas.clientWidth >= pestanas.scrollWidth - 4); };
+  pestanas.addEventListener("scroll", marcaFinal);
+  window.addEventListener("resize", marcaFinal);
+  marcaFinal();
   $("tab-lista").addEventListener("click", function () { muestra("lista"); });
   $("tab-comp").addEventListener("click", function () { muestra("comp"); });
   $("tab-ayuda").addEventListener("click", function () { muestra("ayuda"); });
   $("tab-desc").addEventListener("click", function () { muestra("desc"); });
+  $("tab-guard").addEventListener("click", function () { muestra("guard"); });
+  $("lista-guard").addEventListener("click", accion);
   $("lista").addEventListener("click", accion);
   $("lista-desc").addEventListener("click", accion);
   $("revision").addEventListener("click", accion);
@@ -772,6 +805,7 @@
   if (location.hash === "#comprobacion") muestra("comp");
   if (location.hash === "#como-funciona") muestra("ayuda");
   if (location.hash === "#descartadas") muestra("desc");
+  if (location.hash === "#guardadas") muestra("guard");
   cargaMis();
   importaMarcas();
   carga();
