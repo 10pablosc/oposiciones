@@ -1,6 +1,37 @@
 [
  {
   "ambito": "Estado (ámbito nacional)",
+  "coincide_con": "BOE-A-2026-25303",
+  "denominacion": "ASTRÓNOMOS",
+  "detalle": {
+   "boe": [
+    "BOE-A-2026-25303"
+   ],
+   "boja": [],
+   "bop": false,
+   "campos": {
+    "Tipo de personal": "PERSONAL FUNCIONARIO",
+    "Tipo de vía": "INGRESO LIBRE",
+    "Titulación": "Licenciado,Ingeniero, Arquitecto o Grado",
+    "Ámbito geográfico": "NACIONAL",
+    "Órgano convocante": "Ministerio de Transportes y Movilidad Sostenible"
+   },
+   "web": "https://www.transportes.gob.es/"
+  },
+  "fin": "05/01/2027",
+  "organo": "Ministerio de Transportes y Movilidad Sostenible",
+  "plazas": "4 plazas",
+  "publicada": {
+   "texto": "BOE-A-2026-25303",
+   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25303"
+  },
+  "ref": "223570",
+  "titulacion": "Licenciado,Ingeniero, Arquitecto o Grado",
+  "ubicacion": "NACIONAL",
+  "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223570&selectorServicio=bolsa_empleo"
+ },
+ {
+  "ambito": "Estado (ámbito nacional)",
   "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25213",
   "coincide_con": null,
   "denominacion": "TÉCNICO MEDIO SANITARIO - Farmacia.",
@@ -694,7 +725,7 @@
  },
  {
   "ambito": "Estado (ámbito nacional)",
-  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209",
+  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
   "coincide_con": null,
   "denominacion": "PLANCHADOR/A",
   "detalle": {
@@ -730,7 +761,7 @@
  },
  {
   "ambito": "Estado (ámbito nacional)",
-  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209",
+  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
   "coincide_con": null,
   "denominacion": "PINCHE",
   "detalle": {
@@ -766,7 +797,7 @@
  },
  {
   "ambito": "Estado (ámbito nacional)",
-  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209",
+  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
   "coincide_con": null,
   "denominacion": "PEÓN",
   "detalle": {
@@ -802,7 +833,7 @@
  },
  {
   "ambito": "Estado (ámbito nacional)",
-  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209",
+  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
   "coincide_con": null,
   "denominacion": "LIMPIADOR/A",
   "detalle": {
@@ -838,7 +869,7 @@
  },
  {
   "ambito": "Estado (ámbito nacional)",
-  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209",
+  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
   "coincide_con": null,
   "denominacion": "LAVANDERO/A",
   "detalle": {
@@ -874,7 +905,7 @@
  },
  {
   "ambito": "Estado (ámbito nacional)",
-  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209",
+  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
   "coincide_con": null,
   "denominacion": "CELADOR",
   "detalle": {
@@ -910,7 +941,7 @@
  },
  {
   "ambito": "Estado (ámbito nacional)",
-  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209",
+  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
   "coincide_con": null,
   "denominacion": "TELEFONISTA",
   "detalle": {
@@ -946,7 +977,7 @@
  },
  {
   "ambito": "Estado (ámbito nacional)",
-  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209",
+  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
   "coincide_con": null,
   "denominacion": "TÉCNICO EN ALOJAMIENTO",
   "detalle": {
@@ -982,7 +1013,7 @@
  },
  {
   "ambito": "Estado (ámbito nacional)",
-  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209",
+  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
   "coincide_con": null,
   "denominacion": "TECNICO/A AUXILIAR DE SISTEMAS Y TECNOLOGÍAS DE LA INFORMACIÓN",
   "detalle": {
@@ -1018,7 +1049,7 @@
  },
  {
   "ambito": "Estado (ámbito nacional)",
-  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209",
+  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
   "coincide_con": null,
   "denominacion": "PINTOR/A",
   "detalle": {
@@ -1054,7 +1085,7 @@
  },
  {
   "ambito": "Estado (ámbito nacional)",
-  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209",
+  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
   "coincide_con": null,
   "denominacion": "AUXILIAR DE FUNCIÓN ADMINISTRATIVA",
   "detalle": {
@@ -1090,7 +1121,7 @@
  },
  {
   "ambito": "Estado (ámbito nacional)",
-  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209",
+  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
   "coincide_con": null,
   "denominacion": "FONTANERO/A",
   "detalle": {
@@ -1126,7 +1157,7 @@
  },
  {
   "ambito": "Estado (ámbito nacional)",
-  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209",
+  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
   "coincide_con": null,
   "denominacion": "ELECTRICISTA",
   "detalle": {
@@ -1162,7 +1193,7 @@
  },
  {
   "ambito": "Estado (ámbito nacional)",
-  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209",
+  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
   "coincide_con": null,
   "denominacion": "CARPINTERO/A",
   "detalle": {
@@ -1198,7 +1229,7 @@
  },
  {
   "ambito": "Estado (ámbito nacional)",
-  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209",
+  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
   "coincide_con": null,
   "denominacion": "CALEFACTOR",
   "detalle": {
@@ -1234,7 +1265,7 @@
  },
  {
   "ambito": "Estado (ámbito nacional)",
-  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208",
+  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
   "coincide_con": null,
   "denominacion": "TITULADO/A ADMINISTRATIVO/A DE ADMINISTRACIÓN SANITARIA",
   "detalle": {
@@ -1270,7 +1301,7 @@
  },
  {
   "ambito": "Estado (ámbito nacional)",
-  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208",
+  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
   "coincide_con": null,
   "denominacion": "TÉCNICO/A SUPERIOR - De oficios (Técnico/a Instalación Climatización.)",
   "detalle": {
@@ -1306,7 +1337,7 @@
  },
  {
   "ambito": "Estado (ámbito nacional)",
-  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208",
+  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
   "coincide_con": null,
   "denominacion": "TÉCNICO/A SUPERIOR - De oficios (Electricista)",
   "detalle": {
@@ -1342,7 +1373,7 @@
  },
  {
   "ambito": "Estado (ámbito nacional)",
-  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208",
+  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
   "coincide_con": null,
   "denominacion": "TÉCNICO/A SUPERIOR - De oficios",
   "detalle": {
@@ -1378,7 +1409,7 @@
  },
  {
   "ambito": "Estado (ámbito nacional)",
-  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208",
+  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
   "coincide_con": null,
   "denominacion": "TÉCNICO ESPECIALISTA DE SISTEMAS Y TECNOLOGÍAS DE LA INFORMACIÓN",
   "detalle": {
@@ -1414,7 +1445,7 @@
  },
  {
   "ambito": "Estado (ámbito nacional)",
-  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208",
+  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
   "coincide_con": null,
   "denominacion": "CONTROLADOR/A DE SUMINISTROS",
   "detalle": {
@@ -1450,7 +1481,7 @@
  },
  {
   "ambito": "Estado (ámbito nacional)",
-  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208",
+  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
   "coincide_con": null,
   "denominacion": "COCINERO",
   "detalle": {
@@ -1486,7 +1517,7 @@
  },
  {
   "ambito": "Estado (ámbito nacional)",
-  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208",
+  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
   "coincide_con": null,
   "denominacion": "TÉCNICO/A TITULADO/A MEDIO - Trabajador/a Social.",
   "detalle": {
@@ -1522,7 +1553,7 @@
  },
  {
   "ambito": "Estado (ámbito nacional)",
-  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208",
+  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
   "coincide_con": null,
   "denominacion": "TÉCNICO/A TITULADO/A MEDIO",
   "detalle": {
@@ -1558,7 +1589,7 @@
  },
  {
   "ambito": "Estado (ámbito nacional)",
-  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208",
+  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
   "coincide_con": null,
   "denominacion": "TÉCNICO/A TITULADO/A MEDIO - Prevención RR.LL. Nivel Superior.",
   "detalle": {
@@ -1594,7 +1625,7 @@
  },
  {
   "ambito": "Estado (ámbito nacional)",
-  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208",
+  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
   "coincide_con": null,
   "denominacion": "TÉCNICO/A TITULADO/A MEDIO - INFORMÁTICA",
   "detalle": {

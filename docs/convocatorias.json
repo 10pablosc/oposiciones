@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-02T05:00+00:00",
+ "actualizado": "2026-12-03T09:26+00:00",
  "comprobacion": {
-  "coinciden": 29,
+  "coinciden": 30,
   "excluidas": [
    {
     "ambito": "Estado (ámbito nacional)",
@@ -887,7 +887,7 @@
    },
    {
     "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
     "coincide_con": null,
     "denominacion": "AUXILIAR DE FUNCIÓN ADMINISTRATIVA",
     "fin": "30/12/2026",
@@ -905,7 +905,7 @@
    },
    {
     "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
     "coincide_con": null,
     "denominacion": "CALEFACTOR",
     "fin": "30/12/2026",
@@ -923,7 +923,7 @@
    },
    {
     "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
     "coincide_con": null,
     "denominacion": "CARPINTERO/A",
     "fin": "30/12/2026",
@@ -941,7 +941,7 @@
    },
    {
     "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
     "coincide_con": null,
     "denominacion": "CELADOR",
     "fin": "30/12/2026",
@@ -959,7 +959,7 @@
    },
    {
     "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
     "coincide_con": null,
     "denominacion": "COCINERO",
     "fin": "30/12/2026",
@@ -977,7 +977,7 @@
    },
    {
     "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
     "coincide_con": null,
     "denominacion": "CONTROLADOR/A DE SUMINISTROS",
     "fin": "30/12/2026",
@@ -1013,7 +1013,7 @@
    },
    {
     "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
     "coincide_con": null,
     "denominacion": "ELECTRICISTA",
     "fin": "30/12/2026",
@@ -1193,7 +1193,7 @@
    },
    {
     "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
     "coincide_con": null,
     "denominacion": "FONTANERO/A",
     "fin": "30/12/2026",
@@ -1229,7 +1229,7 @@
    },
    {
     "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
     "coincide_con": null,
     "denominacion": "LAVANDERO/A",
     "fin": "30/12/2026",
@@ -1265,7 +1265,7 @@
    },
    {
     "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
     "coincide_con": null,
     "denominacion": "LIMPIADOR/A",
     "fin": "30/12/2026",
@@ -1337,7 +1337,7 @@
    },
    {
     "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
     "coincide_con": null,
     "denominacion": "PEÓN",
     "fin": "30/12/2026",
@@ -1373,7 +1373,7 @@
    },
    {
     "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
     "coincide_con": null,
     "denominacion": "PINCHE",
     "fin": "30/12/2026",
@@ -1391,7 +1391,7 @@
    },
    {
     "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
     "coincide_con": null,
     "denominacion": "PINTOR/A",
     "fin": "30/12/2026",
@@ -1427,7 +1427,7 @@
    },
    {
     "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
     "coincide_con": null,
     "denominacion": "PLANCHADOR/A",
     "fin": "30/12/2026",
@@ -1499,7 +1499,7 @@
    },
    {
     "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
     "coincide_con": null,
     "denominacion": "TECNICO/A AUXILIAR DE SISTEMAS Y TECNOLOGÍAS DE LA INFORMACIÓN",
     "fin": "30/12/2026",
@@ -1517,7 +1517,7 @@
    },
    {
     "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
     "coincide_con": null,
     "denominacion": "TELEFONISTA",
     "fin": "30/12/2026",
@@ -1607,7 +1607,7 @@
    },
    {
     "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
     "coincide_con": null,
     "denominacion": "TITULADO/A ADMINISTRATIVO/A DE ADMINISTRACIÓN SANITARIA",
     "fin": "30/12/2026",
@@ -1643,7 +1643,7 @@
    },
    {
     "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
     "coincide_con": null,
     "denominacion": "TÉCNICO EN ALOJAMIENTO",
     "fin": "30/12/2026",
@@ -1661,7 +1661,7 @@
    },
    {
     "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
     "coincide_con": null,
     "denominacion": "TÉCNICO ESPECIALISTA DE SISTEMAS Y TECNOLOGÍAS DE LA INFORMACIÓN",
     "fin": "30/12/2026",
@@ -1751,7 +1751,7 @@
    },
    {
     "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
     "coincide_con": null,
     "denominacion": "TÉCNICO/A SUPERIOR - De oficios",
     "fin": "30/12/2026",
@@ -1769,7 +1769,7 @@
    },
    {
     "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
     "coincide_con": null,
     "denominacion": "TÉCNICO/A SUPERIOR - De oficios (Electricista)",
     "fin": "30/12/2026",
@@ -1787,7 +1787,7 @@
    },
    {
     "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
     "coincide_con": null,
     "denominacion": "TÉCNICO/A SUPERIOR - De oficios (Técnico/a Instalación Climatización.)",
     "fin": "30/12/2026",
@@ -1823,7 +1823,7 @@
    },
    {
     "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
     "coincide_con": null,
     "denominacion": "TÉCNICO/A TITULADO/A MEDIO",
     "fin": "30/12/2026",
@@ -1841,7 +1841,7 @@
    },
    {
     "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
     "coincide_con": null,
     "denominacion": "TÉCNICO/A TITULADO/A MEDIO - INFORMÁTICA",
     "fin": "30/12/2026",
@@ -1859,7 +1859,7 @@
    },
    {
     "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
     "coincide_con": null,
     "denominacion": "TÉCNICO/A TITULADO/A MEDIO - Prevención RR.LL. Nivel Superior.",
     "fin": "30/12/2026",
@@ -1877,7 +1877,7 @@
    },
    {
     "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
     "coincide_con": null,
     "denominacion": "TÉCNICO/A TITULADO/A MEDIO - Trabajador/a Social.",
     "fin": "30/12/2026",
@@ -1894,10 +1894,10 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223526&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-12-02T05:00+00:00",
+  "fecha": "2026-12-03T09:26+00:00",
   "ok": true,
   "por_ambito": {
-   "Estado (ámbito nacional)": 128,
+   "Estado (ámbito nacional)": 129,
    "Junta de Andalucía (ámbito autonómico)": 7,
    "Provincia de Sevilla (ámbito local)": 1
   },
@@ -1935,9 +1935,44 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223397&selectorServicio=bolsa_empleo"
    }
   ],
-  "total": 136
+  "total": 137
  },
  "convocatorias": [
+  {
+   "abre_plazo": null,
+   "alta": "2026-12-03T09:26+00:00",
+   "ambito": "Provincia de Sevilla",
+   "denominacion": "Jóvenes investigadores y personal técnico de apoyo y de gestión de la I+D+I",
+   "departamento": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
+   "en_boe": false,
+   "estado": "abierto",
+   "fecha_boe": null,
+   "fecha_publicacion": "2026-12-03",
+   "fin_estimado": false,
+   "fin_oficial": null,
+   "fin_plazo": "2026-12-21",
+   "fin_plazo_max": null,
+   "fuente": "BOJA",
+   "grupo": "Sin determinar",
+   "id": "BOJA-2026-234-28",
+   "localidad": "Alcalá del Río",
+   "lugares_texto": "Alcalá del Río · también hay plazas en Córdoba y Almería",
+   "ocr": false,
+   "organismo": "Instituto Andaluz de Investigación y Formación Agraria, Pesquera, Alimentaria y de la Producción Ecológica",
+   "personal": "Laboral",
+   "plazas": null,
+   "plazo_texto": "plazo de presentación de solicitudes será de diez (10) días hábiles contado desde el día siguiente al de la fecha de publicación en el Boletín Oficial de la Junta de Andalucía de esta resolución de convocatoria, comenzando dicho plazo a las 00:00 horas del primer día y finalizando a las 23:59 horas inclusiva del último día.",
+   "requisitos": "1. Requisitos generales.\na) Tener nacionalidad española o ser nacional de otro Estado en los términos del artículo 57 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público.\nb) Poseer la capacidad funcional para el desempeño de las tareas.\nc) No haber sido separado mediante expediente disciplinario del servicio de cualquiera de las Administraciones Públicas o de los órganos constitucionales o estatutarios de las Comunidades Autónomas, ni hallarse en inhabilitación absoluta o especial para empleos o cargos públicos por resolución judicial, o para ejercer funciones similares a las que desempeñaban en el caso del personal laboral, en el que hubiese sido separado o inhabilitado. En el caso de ser nacional de otro Estado, no hallarse inhabilitado o en situación equivalente ni haber sido sometido a sanción disciplinaria o equivalente que impida, en su Estado, en los mismos términos el acceso al empleo público.\nd) Estar en posesión de un título universitario de licenciatura, ingeniería, arquitectura o grado universitario. En el caso de estar en posesión de un título académico extranjero se deberá disponer de la correspondiente credencial de homologación al título equivalente en España, expedida por el órgano competente para el reconocimiento de títulos y cualificaciones extranjeras de educación.\ne) En el caso de titulaciones en el marco del sistema educativo de formación profesional, estar en posesión de un título de técnico o de técnico superior.\nf) En los casos excepcionales debidamente justificados en los que se exija como requisito otros méritos curriculares relacionados con la plaza ofertada (formación específica, idiomas, etc), estos deberán igualmente cumplirse en la fecha de presentación de la solicitud.\ng) Tener menos de 30 años a la fecha de suscripción del contrato.\nh) Estar desempleado e inscrito como demandante de empleo en el Servicio Público de Empleo correspondiente.\ni) No contar con experiencia laboral como titulado superior el día anterior a la fecha de formalización del contrato laboral. A tal efecto, se considerará experiencia laboral como titulado superior aquella que se haya realizado en los grupos de cotización 1 y 2 definidos en la Orden PJC/178/2025, de 25 de febrero, por la que se desarrollan las normas legales de cotización a la Seguridad Social, desempleo, protección por cese de actividad, Fondo de Garantía Salarial y formación profesional para el ejercicio 2025, o en la norma que la sustituya. No tendrán la consideración de experiencia laboral las prácticas curriculares y extracurriculares que figuren como tal en la vida laboral de la persona participante.",
+   "requisitos_generales": null,
+   "sistema": "Sin determinar",
+   "tipo": "Bolsa o empleo temporal",
+   "tipo_organismo": "Junta de Andalucía",
+   "titulacion": null,
+   "titulo_oficial": "Resolución de 19 de noviembre de 2026, de la Presidencia del Instituto Andaluz de Investigación y Formación Agraria, Pesquera, Alimentaria y de la Producción Ecológica, por la que se efectúa la convocatoria para la contratación de jóvenes investigadores y personal técnico de apoyo y de gestión de la I+D+I en el marco del programa Fondo Social Europeo Plus 2021-2027 de Andalucía (FSE+).",
+   "url_bases": "https://www.juntadeandalucia.es/boja/2026/234/28",
+   "url_boe": null,
+   "url_pdf": null
+  },
   {
    "abre_plazo": null,
    "alta": "2026-12-02T05:00+00:00",
@@ -2112,6 +2147,41 @@
    "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-provision-en-turno-libre-de-una-plaza-de-Oficial-1-Jardinero-Podador-vacante-en-la-plantilla-de-personal-laboral-OEP-2026/",
    "url_boe": null,
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1796169608811-final-44866f7c.pdf"
+  },
+  {
+   "abre_plazo": null,
+   "alta": "2026-12-03T09:26+00:00",
+   "ambito": "Toda España (posible destino en Sevilla)",
+   "denominacion": "Cuerpo de Astrónomos",
+   "departamento": "Ministerio de Transportes y Movilidad Sostenible",
+   "en_boe": true,
+   "estado": "abierto",
+   "fecha_boe": "2026-12-02",
+   "fecha_publicacion": "2026-12-02",
+   "fin_estimado": true,
+   "fin_oficial": null,
+   "fin_plazo": "2027-01-04",
+   "fin_plazo_max": "2027-01-05",
+   "fuente": "BOE",
+   "grupo": "Sin determinar",
+   "id": "BOE-A-2026-25303",
+   "localidad": "Toda España",
+   "lugares_texto": null,
+   "ocr": false,
+   "organismo": "Ministerio de Transportes y Movilidad Sostenible",
+   "personal": "Sin determinar",
+   "plazas": null,
+   "plazo_texto": "plazo de presentación de solicitudes de veinte días hábiles contados a partir del día siguiente al de la fecha de publicación de esta convocatoria en el «Boletín Oficial del Estado».",
+   "requisitos": "3. Requisitos de las personas aspirantes\n3.1 Las personas aspirantes deberán poseer en el día de finalización del plazo de presentación de solicitudes y mantener hasta el momento de la toma de posesión como personal funcionario de carrera los requisitos exigidos.\nRequisitos generales de participación\n3.2 Nacionalidad: Las personas aspirantes deberán tener la nacionalidad española.\nTambién podrán participar, como personal funcionario, en igualdad de condiciones que los españoles, con excepción de aquellos empleos públicos que directa o indirectamente impliquen una participación en el ejercicio del poder público o en la salvaguardia de los intereses generales del Estado y de las Administraciones Públicas:\na. Las personas nacionales de los Estados Miembros de la Unión Europea.\nb. La persona cónyuge de los españoles y de los nacionales de otros Estados miembros de la Unión Europea, cualquiera que sea su nacionalidad siempre que no estén separados de derecho. Asimismo, con las mismas condiciones, podrán participar sus descendientes menores de veintiún años o mayores de dicha edad que sean dependientes.\nc. Las personas incluidas en el ámbito de aplicación de los Tratados Internacionales celebrados por la Unión Europea y ratificados por España en los que sea de aplicación la libre circulación de trabajadores.\nLas personas aspirantes no residentes en España incluidas en el apartado b), así como las personas extranjeras incluidas en el apartado c), deberán acompañar a su solicitud, documento que acredite las condiciones que se alegan. Todo ello en aplicación de lo dispuesto en el Real Decreto 543/2001, de 18 de mayo, sobre acceso al empleo público de la Administración General del Estado y sus Organismos públicos de nacionales de otros Estados a los que es de aplicación el derecho a la libre circulación de trabajadores.\n3.3 Capacidad: Poseer la capacidad funcional para el desempeño de las tareas.\n3.4 Edad: Tener cumplidos dieciséis años y no exceder, en su caso, de la edad máxima de jubilación forzosa.\n3.5 Habilitación: No haber sido separado mediante expediente disciplinario del servicio de cualquiera de las Administraciones Públicas o de los Organismos Constitucionales o Estatutarios de las Comunidades Autónomas, ni hallarse en inhabilitación absoluta o especial para empleos o cargos públicos por resolución judicial, para el acceso a cuerpos o escalas de personal funcionario de carrera, ni pertenecer al mismo cuerpo o escala al que se presenta. En el caso de las pruebas limitadas al acceso a una especialidad de un cuerpo o escala, no tener previamente reconocida la misma.\nEn caso de ser nacional de otro Estado, no hallarse inhabilitado o en situación equivalente ni haber sido sometido a sanción disciplinaria o equivalente que impida, en su Estado, en los mismos términos el acceso al empleo público.\n3.6 El personal funcionario español de Organismos Internacionales podrá acceder al empleo público siempre que posea la titulación requerida y supere los correspondientes procesos selectivos.\nEste personal tiene derecho a solicitar a la Comisión Permanente de Homologación la exención de la realización de pruebas encaminadas a acreditar conocimientos ya exigidos para el desempeño de sus puestos de origen. Esta petición deberá efectuarse con anterioridad al último día del plazo de presentación de solicitudes para participar en el proceso correspondiente y se acompañará de la acreditación de convocatorias, programas y pruebas superadas, así como de la correspondiente certificación expedida por el Organismo Internacional en cuestión. A estos efectos, se tendrá en cuenta lo establecido en el Real Decreto 182/1993, de 5 de febrero, sobre el acceso de funcionarios de nacionalidad española de Organismos internacionales a los cuerpos y escalas de la Administración General del Estado.\nTitulación\n3.7 Las personas aspirantes deberán estar en posesión o en condiciones de obtener, a la fecha de fin del plazo de presentación de solicitudes, el título de […]",
+   "requisitos_generales": null,
+   "sistema": "Sin determinar",
+   "tipo": "Acceso libre",
+   "tipo_organismo": "Administración del Estado",
+   "titulacion": null,
+   "titulo_oficial": "Resolución de 22 de noviembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo de Astrónomos.",
+   "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25303",
+   "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25303",
+   "url_pdf": null
   },
   {
    "abre_plazo": null,
@@ -5361,6 +5431,27 @@
  ],
  "descartes_bop": [
   {
+   "anunciante": "La Puebla de los Infantes",
+   "fecha": "2026-12-03",
+   "motivo": "Corrección de errores",
+   "titulo": "Corrección de errores del anuncio de la oferta de empleo público 2026",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Correccion-de-errores-del-anuncio-de-la-oferta-de-empleo-publico-2026-00002/"
+  },
+  {
+   "anunciante": "La Campana",
+   "fecha": "2026-12-03",
+   "motivo": "Nombramiento o contratación de las personas aprobadas",
+   "titulo": "Nombramiento de funcionario de carrera en la categoría de Sepulturero-Operario de Servicios Generales",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-funcionario-de-carrera-en-la-categoria-de-Sepulturero-Operario-de-Servicios-Generales/"
+  },
+  {
+   "anunciante": "Guillena",
+   "fecha": "2026-12-03",
+   "motivo": "Nombramiento o contratación de las personas aprobadas",
+   "titulo": "Expediente de revisión de oficio de nombramiento de funcionario de carrera en la categoría de Policía Local",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Expediente-de-revision-de-oficio-de-nombramiento-de-funcionario-de-carrera-en-la-categoria-de-Policia-Local/"
+  },
+  {
    "anunciante": "Huevar del Aljarafe",
    "fecha": "2026-12-02",
    "motivo": "Tribunal",
@@ -5818,6 +5909,14 @@
  ],
  "descartes_lugar": [
   {
+   "fecha": "2026-12-03",
+   "id": "BOJA-2026-234-26",
+   "motivo": "Plazas en Córdoba, ninguna en la provincia de Sevilla",
+   "nombre": "Contratos laborales en el marco de proyectos específicos de I+D+F",
+   "organismo": "Presidencia del Instituto Andaluz de Investigación y Formación Agraria, Pesquera, Alimentaria y de la Producción Ecológica",
+   "url": "https://www.juntadeandalucia.es/boja/2026/234/26"
+  },
+  {
    "fecha": "2026-12-01",
    "id": "BOE-A-2026-25207",
    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
@@ -6248,28 +6347,36 @@
    "nombre": "Contratos laborales en el marco de proyectos específicos de I+D+F",
    "organismo": "Presidencia del Instituto Andaluz de Investigación y Formación Agraria, Pesquera, Alimentaria y de la Producción Ecológica",
    "url": "https://www.juntadeandalucia.es/boja/2026/127/27"
+  },
+  {
+   "fecha": "2025-12-29",
+   "id": "BOE-A-2025-26886",
+   "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
+   "nombre": "Convoca proceso selectivo para ingreso, por el sistema general de acceso libre, a la condición de personal estatutario fijo en plazas de la categoría de Ingenie",
+   "organismo": "Ministerio de Defensa",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886"
   }
  ],
- "fecha_referencia": "2026-12-02",
+ "fecha_referencia": "2026-12-03",
  "fuentes": {
   "BOE": {
-   "fecha": "2026-12-02T04:58+00:00",
-   "nuevos": 0,
-   "ok": true,
-   "segundos": 10
-  },
-  "BOJA": {
-   "fecha": "2026-12-02T04:59+00:00",
+   "fecha": "2026-12-03T09:25+00:00",
    "nuevos": 1,
    "ok": true,
-   "segundos": 15
+   "segundos": 7
+  },
+  "BOJA": {
+   "fecha": "2026-12-03T09:25+00:00",
+   "nuevos": 1,
+   "ok": true,
+   "segundos": 18
   },
   "BOP": {
-   "fecha": "2026-12-02T04:59+00:00",
-   "nuevos": 9,
+   "fecha": "2026-12-03T09:26+00:00",
+   "nuevos": 1,
    "ok": true,
-   "segundos": 53
+   "segundos": 12
   }
  },
- "total": 97
+ "total": 99
 }

@@ -1,48 +1,4 @@
 {
- "BOE-A-2025-24067": {
-  "categoria": "local",
-  "denominacion": "Administrativo/a",
-  "fecha_boe": "2025-11-27",
-  "fecha_publicacion": "2025-11-27",
-  "fuente": "BOE",
-  "grupo": "C1",
-  "id": "BOE-A-2025-24067",
-  "localidad": "Carmona",
-  "lugares_texto": null,
-  "organismo": "Ayuntamiento de Carmona (Sevilla)",
-  "orig": {
-   "departamento": "ADMINISTRACIÓN LOCAL",
-   "epigrafe": "",
-   "fecha": "2025-11-27",
-   "id": "BOE-A-2025-24067",
-   "titulo": "Resolución de 19 de noviembre de 2025, del Ayuntamiento de Carmona (Sevilla), referente a la convocatoria para proveer varias plazas.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-24067"
-  },
-  "personal": null,
-  "plazas": 2,
-  "plazo": {
-   "boletin": "BOE",
-   "frase": "plazo de presentación de solicitudes será de veinte días naturales a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
-   "n": 20,
-   "tipo": "naturales"
-  },
-  "refs_bop": [
-   {
-    "fecha": "2025-10-10",
-    "num": 196
-   }
-  ],
-  "requisitos": null,
-  "sevilla_en_texto": true,
-  "sistema": "Oposición",
-  "tipo": "Acceso libre",
-  "titulacion": null,
-  "titulo_oficial": "Resolución de 19 de noviembre de 2025, del Ayuntamiento de Carmona (Sevilla), referente a la convocatoria para proveer varias plazas.",
-  "unido_a": [],
-  "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-24067",
-  "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-24067",
-  "v": 10
- },
  "BOE-A-2025-24190": {
   "categoria": "local",
   "denominacion": "Técnico/a de Administración General",
@@ -6353,6 +6309,44 @@
   "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-2518",
   "v": 10
  },
+ "BOE-A-2026-25303": {
+  "categoria": "estado",
+  "denominacion": "Cuerpo de Astrónomos",
+  "fecha_boe": "2026-12-02",
+  "fecha_publicacion": "2026-12-02",
+  "fin_oficial": "2027-01-05",
+  "fuente": "BOE",
+  "grupo": null,
+  "id": "BOE-A-2026-25303",
+  "lugares_texto": null,
+  "organismo": "Ministerio de Transportes y Movilidad Sostenible",
+  "orig": {
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "epigrafe": "Cuerpo de Astrónomos",
+   "fecha": "2026-12-02",
+   "id": "BOE-A-2026-25303",
+   "titulo": "Resolución de 22 de noviembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo de Astrónomos.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25303"
+  },
+  "personal": null,
+  "plazas": null,
+  "plazo": {
+   "boletin": "BOE",
+   "frase": "plazo de presentación de solicitudes de veinte días hábiles contados a partir del día siguiente al de la fecha de publicación de esta convocatoria en el «Boletín Oficial del Estado».",
+   "n": 20,
+   "tipo": "habiles"
+  },
+  "refs_bop": [],
+  "requisitos": "3. Requisitos de las personas aspirantes\n3.1 Las personas aspirantes deberán poseer en el día de finalización del plazo de presentación de solicitudes y mantener hasta el momento de la toma de posesión como personal funcionario de carrera los requisitos exigidos.\nRequisitos generales de participación\n3.2 Nacionalidad: Las personas aspirantes deberán tener la nacionalidad española.\nTambién podrán participar, como personal funcionario, en igualdad de condiciones que los españoles, con excepción de aquellos empleos públicos que directa o indirectamente impliquen una participación en el ejercicio del poder público o en la salvaguardia de los intereses generales del Estado y de las Administraciones Públicas:\na. Las personas nacionales de los Estados Miembros de la Unión Europea.\nb. La persona cónyuge de los españoles y de los nacionales de otros Estados miembros de la Unión Europea, cualquiera que sea su nacionalidad siempre que no estén separados de derecho. Asimismo, con las mismas condiciones, podrán participar sus descendientes menores de veintiún años o mayores de dicha edad que sean dependientes.\nc. Las personas incluidas en el ámbito de aplicación de los Tratados Internacionales celebrados por la Unión Europea y ratificados por España en los que sea de aplicación la libre circulación de trabajadores.\nLas personas aspirantes no residentes en España incluidas en el apartado b), así como las personas extranjeras incluidas en el apartado c), deberán acompañar a su solicitud, documento que acredite las condiciones que se alegan. Todo ello en aplicación de lo dispuesto en el Real Decreto 543/2001, de 18 de mayo, sobre acceso al empleo público de la Administración General del Estado y sus Organismos públicos de nacionales de otros Estados a los que es de aplicación el derecho a la libre circulación de trabajadores.\n3.3 Capacidad: Poseer la capacidad funcional para el desempeño de las tareas.\n3.4 Edad: Tener cumplidos dieciséis años y no exceder, en su caso, de la edad máxima de jubilación forzosa.\n3.5 Habilitación: No haber sido separado mediante expediente disciplinario del servicio de cualquiera de las Administraciones Públicas o de los Organismos Constitucionales o Estatutarios de las Comunidades Autónomas, ni hallarse en inhabilitación absoluta o especial para empleos o cargos públicos por resolución judicial, para el acceso a cuerpos o escalas de personal funcionario de carrera, ni pertenecer al mismo cuerpo o escala al que se presenta. En el caso de las pruebas limitadas al acceso a una especialidad de un cuerpo o escala, no tener previamente reconocida la misma.\nEn caso de ser nacional de otro Estado, no hallarse inhabilitado o en situación equivalente ni haber sido sometido a sanción disciplinaria o equivalente que impida, en su Estado, en los mismos términos el acceso al empleo público.\n3.6 El personal funcionario español de Organismos Internacionales podrá acceder al empleo público siempre que posea la titulación requerida y supere los correspondientes procesos selectivos.\nEste personal tiene derecho a solicitar a la Comisión Permanente de Homologación la exención de la realización de pruebas encaminadas a acreditar conocimientos ya exigidos para el desempeño de sus puestos de origen. Esta petición deberá efectuarse con anterioridad al último día del plazo de presentación de solicitudes para participar en el proceso correspondiente y se acompañará de la acreditación de convocatorias, programas y pruebas superadas, así como de la correspondiente certificación expedida por el Organismo Internacional en cuestión. A estos efectos, se tendrá en cuenta lo establecido en el Real Decreto 182/1993, de 5 de febrero, sobre el acceso de funcionarios de nacionalidad española de Organismos internacionales a los cuerpos y escalas de la Administración General del Estado.\nTitulación\n3.7 Las personas aspirantes deberán estar en posesión o en condiciones de obtener, a la fecha de fin del plazo de presentación de solicitudes, el título de […]",
+  "sevilla_en_texto": false,
+  "sistema": null,
+  "tipo": "Acceso libre",
+  "titulacion": null,
+  "titulo_oficial": "Resolución de 22 de noviembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo de Astrónomos.",
+  "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25303",
+  "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25303",
+  "v": 10
+ },
  "BOE-A-2026-2578": {
   "categoria": "local",
   "denominacion": "Técnico/a de Administración General",
@@ -9129,6 +9123,39 @@
   "titulacion": null,
   "titulo_oficial": "Resolución de 24 de noviembre de 2026, de la Dirección General de Formación Profesional y Educación Permanente, por la que se convocan las pruebas de acceso a los Ciclos Formativos de Grado Medio y Grado Superior de Formación Profesional en el curso escolar 2026/2027.",
   "url_bases": "https://www.juntadeandalucia.es/boja/2026/232/23",
+  "v": 10
+ },
+ "BOJA-2026-234-28": {
+  "ambito": "Provincia de Sevilla",
+  "categoria": "junta",
+  "denominacion": "Jóvenes investigadores y personal técnico de apoyo y de gestión de la I+D+I",
+  "fecha_publicacion": "2026-12-03",
+  "fuente": "BOJA",
+  "grupo": null,
+  "id": "BOJA-2026-234-28",
+  "localidad": "Alcalá del Río",
+  "lugares_texto": "Alcalá del Río · también hay plazas en Córdoba y Almería",
+  "organismo": "Instituto Andaluz de Investigación y Formación Agraria, Pesquera, Alimentaria y de la Producción Ecológica",
+  "orig": {
+   "fecha": "2026-12-03",
+   "organismo_seccion": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
+   "titulo": "Resolución de 19 de noviembre de 2026, de la Presidencia del Instituto Andaluz de Investigación y Formación Agraria, Pesquera, Alimentaria y de la Producción Ecológica, por la que se efectúa la convocatoria para la contratación de jóvenes investigadores y personal técnico de apoyo y de gestión de la I+D+I en el marco del programa Fondo Social Europeo Plus 2021-2027 de Andalucía (FSE+).",
+   "url": "https://www.juntadeandalucia.es/boja/2026/234/28"
+  },
+  "personal": "Laboral",
+  "plazas": null,
+  "plazo": {
+   "boletin": "BOJA",
+   "frase": "plazo de presentación de solicitudes será de diez (10) días hábiles contado desde el día siguiente al de la fecha de publicación en el Boletín Oficial de la Junta de Andalucía de esta resolución de convocatoria, comenzando dicho plazo a las 00:00 horas del primer día y finalizando a las 23:59 horas inclusiva del último día.",
+   "n": 10,
+   "tipo": "habiles"
+  },
+  "requisitos": "1. Requisitos generales.\na) Tener nacionalidad española o ser nacional de otro Estado en los términos del artículo 57 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público.\nb) Poseer la capacidad funcional para el desempeño de las tareas.\nc) No haber sido separado mediante expediente disciplinario del servicio de cualquiera de las Administraciones Públicas o de los órganos constitucionales o estatutarios de las Comunidades Autónomas, ni hallarse en inhabilitación absoluta o especial para empleos o cargos públicos por resolución judicial, o para ejercer funciones similares a las que desempeñaban en el caso del personal laboral, en el que hubiese sido separado o inhabilitado. En el caso de ser nacional de otro Estado, no hallarse inhabilitado o en situación equivalente ni haber sido sometido a sanción disciplinaria o equivalente que impida, en su Estado, en los mismos términos el acceso al empleo público.\nd) Estar en posesión de un título universitario de licenciatura, ingeniería, arquitectura o grado universitario. En el caso de estar en posesión de un título académico extranjero se deberá disponer de la correspondiente credencial de homologación al título equivalente en España, expedida por el órgano competente para el reconocimiento de títulos y cualificaciones extranjeras de educación.\ne) En el caso de titulaciones en el marco del sistema educativo de formación profesional, estar en posesión de un título de técnico o de técnico superior.\nf) En los casos excepcionales debidamente justificados en los que se exija como requisito otros méritos curriculares relacionados con la plaza ofertada (formación específica, idiomas, etc), estos deberán igualmente cumplirse en la fecha de presentación de la solicitud.\ng) Tener menos de 30 años a la fecha de suscripción del contrato.\nh) Estar desempleado e inscrito como demandante de empleo en el Servicio Público de Empleo correspondiente.\ni) No contar con experiencia laboral como titulado superior el día anterior a la fecha de formalización del contrato laboral. A tal efecto, se considerará experiencia laboral como titulado superior aquella que se haya realizado en los grupos de cotización 1 y 2 definidos en la Orden PJC/178/2025, de 25 de febrero, por la que se desarrollan las normas legales de cotización a la Seguridad Social, desempleo, protección por cese de actividad, Fondo de Garantía Salarial y formación profesional para el ejercicio 2025, o en la norma que la sustituya. No tendrán la consideración de experiencia laboral las prácticas curriculares y extracurriculares que figuren como tal en la vida laboral de la persona participante.",
+  "sistema": null,
+  "tipo": "Bolsa o empleo temporal",
+  "titulacion": null,
+  "titulo_oficial": "Resolución de 19 de noviembre de 2026, de la Presidencia del Instituto Andaluz de Investigación y Formación Agraria, Pesquera, Alimentaria y de la Producción Ecológica, por la que se efectúa la convocatoria para la contratación de jóvenes investigadores y personal técnico de apoyo y de gestión de la I+D+I en el marco del programa Fondo Social Europeo Plus 2021-2027 de Andalucía (FSE+).",
+  "url_bases": "https://www.juntadeandalucia.es/boja/2026/234/28",
   "v": 10
  },
  "BOP-SE-2026-062006": {
