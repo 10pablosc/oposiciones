@@ -10,6 +10,7 @@
   "BOE-A-2026-24839": "2026-11-26T00:00+00:00",
   "BOE-A-2026-25148": "2026-11-30T00:00+00:00",
   "BOE-A-2026-25303": "2026-12-03T09:26+00:00",
+  "BOE-A-2026-25504": "2026-12-04T07:24+00:00",
   "BOJA-2026-127-35": "2026-07-03T00:00+00:00",
   "BOJA-2026-147-31": "2026-07-31T00:00+00:00",
   "BOJA-2026-192-42": "2026-10-02T00:00+00:00",
@@ -23,6 +24,7 @@
   "BOJA-2026-231-35": "2026-11-30T00:00+00:00",
   "BOJA-2026-232-23": "2026-12-02T05:00+00:00",
   "BOJA-2026-234-28": "2026-12-03T09:26+00:00",
+  "BOJA-2026-235-26": "2026-12-04T07:24+00:00",
   "BOP-SE-2026-062006": "2026-03-31T00:00+00:00",
   "BOP-SE-2026-067007": "2026-04-09T00:00+00:00",
   "BOP-SE-2026-072017": "2026-04-16T00:00+00:00",
@@ -73,8 +75,6 @@
   "BOP-SE-2026-219014": "2026-11-12T00:00+00:00",
   "BOP-SE-2026-220016": "2026-11-13T00:00+00:00",
   "BOP-SE-2026-222008": "2026-11-17T00:00+00:00",
-  "BOP-SE-2026-224011": "2026-11-19T00:00+00:00",
-  "BOP-SE-2026-224015": "2026-11-19T00:00+00:00",
   "BOP-SE-2026-225015": "2026-11-20T00:00+00:00",
   "BOP-SE-2026-225016": "2026-11-20T00:00+00:00",
   "BOP-SE-2026-226004": "2026-11-23T00:00+00:00",
@@ -99,7 +99,12 @@
   "BOP-SE-2026-233003": "2026-12-02T05:00+00:00",
   "BOP-SE-2026-233004": "2026-12-02T05:00+00:00",
   "BOP-SE-2026-233006": "2026-12-02T05:00+00:00",
-  "BOP-SE-2026-233011": "2026-12-02T05:00+00:00"
+  "BOP-SE-2026-233011": "2026-12-02T05:00+00:00",
+  "BOP-SE-2026-235007": "2026-12-04T07:24+00:00",
+  "BOP-SE-2026-235008": "2026-12-04T07:24+00:00",
+  "BOP-SE-2026-235030": "2026-12-04T07:24+00:00",
+  "BOP-SE-2026-235032": "2026-12-04T07:24+00:00",
+  "BOP-SE-2026-235042": "2026-12-04T07:24+00:00"
  },
  "altas_iniciadas": true,
  "aperturas": {},
@@ -143,7 +148,6 @@
  },
  "boe": {
   "procesados": [
-   "2025-12-03",
    "2025-12-04",
    "2025-12-05",
    "2025-12-06",
@@ -508,7 +512,8 @@
    "2026-11-30",
    "2026-12-01",
    "2026-12-02",
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-04"
   ]
  },
  "boe_scan": 2,
@@ -526,7 +531,8 @@
   "BOE-A-2026-25211": "2026-12-01",
   "BOE-A-2026-25212": "2026-12-01",
   "BOE-A-2026-25213": "2026-12-01",
-  "BOE-A-2026-25303": "2026-12-02"
+  "BOE-A-2026-25303": "2026-12-02",
+  "BOE-A-2026-25504": "2026-12-04"
  },
  "boja": {
   "inicio_2026_2026-06": 120,
@@ -646,7 +652,6 @@
   }
  },
  "boja_vistos": {
-  "https://www.juntadeandalucia.es/boja/2026/226/27": "2026-11-23",
   "https://www.juntadeandalucia.es/boja/2026/227/24": "2026-11-24",
   "https://www.juntadeandalucia.es/boja/2026/227/25": "2026-11-24",
   "https://www.juntadeandalucia.es/boja/2026/227/31": "2026-11-24",
@@ -655,11 +660,11 @@
   "https://www.juntadeandalucia.es/boja/2026/231/35": "2026-11-30",
   "https://www.juntadeandalucia.es/boja/2026/232/23": "2026-12-01",
   "https://www.juntadeandalucia.es/boja/2026/234/26": "2026-12-03",
-  "https://www.juntadeandalucia.es/boja/2026/234/28": "2026-12-03"
+  "https://www.juntadeandalucia.es/boja/2026/234/28": "2026-12-03",
+  "https://www.juntadeandalucia.es/boja/2026/235/26": "2026-12-04"
  },
  "bop": {
   "procesados": [
-   "2025-12-03",
    "2025-12-04",
    "2025-12-05",
    "2025-12-06",
@@ -1024,38 +1029,11 @@
    "2026-11-30",
    "2026-12-01",
    "2026-12-02",
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-04"
   ]
  },
  "bop_descartes": {
-  "BOP-SE-2026-212001": {
-   "anunciante": "Área del Empleado Público",
-   "fecha": "2026-11-03",
-   "motivo": "Nombramiento o contratación de las personas aprobadas",
-   "titulo": "Nombramiento del puesto de Jefa de Negociado del Gabinete de Presidencia",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-del-puesto-de-Jefa-de-Negociado-del-Gabinete-de-Presidencia/"
-  },
-  "BOP-SE-2026-212002": {
-   "anunciante": "Área del Empleado Público",
-   "fecha": "2026-11-03",
-   "motivo": "Nombramiento o contratación de las personas aprobadas",
-   "titulo": "Nombramiento del puesto de Jefa de Negociado del Servicio de Protocolo del Área de Presidencia",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-del-puesto-de-Jefa-de-Negociado-del-Servicio-de-Protocolo-del-Area-de-Presidencia/"
-  },
-  "BOP-SE-2026-212004": {
-   "anunciante": "Alcalá de Guadaira",
-   "fecha": "2026-11-03",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Bases de la convocatoria para la provisión, por libre designación en movilidad interadministrativa, del puesto de trabajo de Director de Identidad",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-provision-por-libre-designacion-en-movilidad-interadministrativa-del-puesto-de-trabajo-de-Director-de-Identidad/"
-  },
-  "BOP-SE-2026-212028": {
-   "anunciante": "El Viso del Alcor",
-   "fecha": "2026-11-03",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Bases de la convocatoria para la provisión, por libre designación, del puesto de trabajo de Encargado de Medio Ambiente",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-provision-por-libre-designacion-del-puesto-de-trabajo-de-Encargado-de-Medio-Ambiente/"
-  },
   "BOP-SE-2026-213002": {
    "anunciante": "Alcalá de Guadaira",
    "fecha": "2026-11-04",
@@ -1503,6 +1481,83 @@
    "motivo": "Corrección de errores",
    "titulo": "Corrección de errores del anuncio de la oferta de empleo público 2026",
    "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Correccion-de-errores-del-anuncio-de-la-oferta-de-empleo-publico-2026-00002/"
+  },
+  "BOP-SE-2026-235001": {
+   "anunciante": "Área del Empleado Público",
+   "fecha": "2026-12-04",
+   "motivo": "Lista de admitidos, excluidos o aprobados",
+   "titulo": "Lista definitiva de personas admitidas y excluidas, composición del tribunal y plazo de presentación de la memoria para la funcionarización del personal laboral fijo del Área de Concertación",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Lista-definitiva-de-personas-admitidas-y-excluidas-composicion-del-tribunal-y-plazo-de-presentacion-de-la-memoria-para-la-funcionarizacion-del-personal-laboral-fijo-del-Area-de-Concertacion/"
+  },
+  "BOP-SE-2026-235002": {
+   "anunciante": "Área del Empleado Público",
+   "fecha": "2026-12-04",
+   "motivo": "Lista de admitidos, excluidos o aprobados",
+   "titulo": "Lista definitiva de personas admitidas y excluidas, composición del tribunal y plazo de presentación de la memoria para la funcionarización del personal laboral fijo del Área de Cohesión Territorial",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Lista-definitiva-de-personas-admitidas-y-excluidas-composicion-del-tribunal-y-plazo-de-presentacion-de-la-memoria-para-la-funcionarizacion-del-personal-laboral-fijo-del-Area-de-Cohesion-Territorial/"
+  },
+  "BOP-SE-2026-235003": {
+   "anunciante": "Área del Empleado Público",
+   "fecha": "2026-12-04",
+   "motivo": "Lista de admitidos, excluidos o aprobados",
+   "titulo": "Lista definitiva de personas admitidas y excluidas, composición del tribunal y plazo de presentación de la memoria para la funcionarización del personal laboral fijo del Área de Empleado Público",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Lista-definitiva-de-personas-admitidas-y-excluidas-composicion-del-tribunal-y-plazo-de-presentacion-de-la-memoria-para-la-funcionarizacion-del-personal-laboral-fijo-del-Area-de-Empleado-Publico/"
+  },
+  "BOP-SE-2026-235004": {
+   "anunciante": "Área del Empleado Público",
+   "fecha": "2026-12-04",
+   "motivo": "Lista de admitidos, excluidos o aprobados",
+   "titulo": "Lista definitiva de personas admitidas y excluidas, composición del tribunal y plazo de presentación de la memoria para la funcionarización del personal laboral fijo del Área de Presidencia",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Lista-definitiva-de-personas-admitidas-y-excluidas-composicion-del-tribunal-y-plazo-de-presentacion-de-la-memoria-para-la-funcionarizacion-del-personal-laboral-fijo-del-Area-de-Presidencia/"
+  },
+  "BOP-SE-2026-235005": {
+   "anunciante": "Área del Empleado Público",
+   "fecha": "2026-12-04",
+   "motivo": "Lista de admitidos, excluidos o aprobados",
+   "titulo": "Lista definitiva de personas admitidas y excluidas, composición del tribunal y plazo de presentación de la memoria para la funcionarización del personal laboral fijo del Área de Servicios Públicos Supramunicipales",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Lista-definitiva-de-personas-admitidas-y-excluidas-composicion-del-tribunal-y-plazo-de-presentacion-de-la-memoria-para-la-funcionarizacion-del-personal-laboral-fijo-del-Area-de-Servicios-Publicos-Sup/"
+  },
+  "BOP-SE-2026-235010": {
+   "anunciante": "Desarrollo Económico y Social de Arahal S.L.",
+   "fecha": "2026-12-04",
+   "motivo": "Nombramiento o contratación de las personas aprobadas",
+   "titulo": "Contratación como personal laboral fijo en la categoría de Educador de la Escuela Infantil Campanilla",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Contratacion-como-personal-laboral-fijo-en-la-categoria-de-Educador-de-la-Escuela-Infantil-Campanilla/"
+  },
+  "BOP-SE-2026-235016": {
+   "anunciante": "Carmona",
+   "fecha": "2026-12-04",
+   "motivo": "Corrección de errores",
+   "titulo": "Corrección de errores del anuncio de las bases específicas de la convocatoria para la creación de una bolsa de trabajo para la contratación laboral temporal en la categoría de Fisioterapeuta para la residencia municipal asistida San Pedro",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Correccion-de-errores-del-anuncio-de-las-bases-especificas-de-la-convocatoria-para-la-creacion-de-una-bolsa-de-trabajo-para-la-contratacion-laboral-temporal-en-la-categoria-de-Fisioterapeuta-para-la-r/"
+  },
+  "BOP-SE-2026-235019": {
+   "anunciante": "Ecija",
+   "fecha": "2026-12-04",
+   "motivo": "Lista de admitidos, excluidos o aprobados",
+   "titulo": "Publicación extemporánea de la lista definitiva de personas admitidas y excluidas, composición del tribunal y fecha de comienzo de las pruebas de la convocatoria para la provisión, en turno libre, de una plaza de Técnico de Administración Especial Médico del Centro de Atención al Drogodependiente, v...",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Publicacion-extemporanea-de-la-lista-definitiva-de-personas-admitidas-y-excluidas-composicion-del-tribunal-y-fecha-de-comienzo-de-las-pruebas-de-la-convocatoria-para-la-provision-en-turno-libre-de/"
+  },
+  "BOP-SE-2026-235020": {
+   "anunciante": "Espartinas",
+   "fecha": "2026-12-04",
+   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
+   "titulo": "Convocatoria para la provisión, en comisión de servicios, de un puesto de Arquitecto",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Convocatoria-para-la-provision-en-comision-de-servicios-de-un-puesto-de-Arquitecto/"
+  },
+  "BOP-SE-2026-235029": {
+   "anunciante": "Moron de la Frontera",
+   "fecha": "2026-12-04",
+   "motivo": "Nombramiento o contratación de las personas aprobadas",
+   "titulo": "Nombramiento de funcionario interino en una plaza de Policía Local del año 1991",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-funcionario-interino-en-una-plaza-de-Policia-Local-del-ano-1991-00001/"
+  },
+  "BOP-SE-2026-235044": {
+   "anunciante": "Villamanrique de la Condesa",
+   "fecha": "2026-12-04",
+   "motivo": "Nombramiento o contratación de las personas aprobadas",
+   "titulo": "Nombramiento de funcionario de carrera de las personas que se citan en la categoría de Policía Local",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-funcionario-de-carrera-de-las-personas-que-se-citan-en-la-categoria-de-Policia-Local-00008/"
   }
  },
  "bop_descartes_v": 3,
@@ -1522,29 +1577,16 @@
   "BOP-SE-2026-233003": "2026-12-02",
   "BOP-SE-2026-233004": "2026-12-02",
   "BOP-SE-2026-233006": "2026-12-02",
-  "BOP-SE-2026-233011": "2026-12-02"
+  "BOP-SE-2026-233011": "2026-12-02",
+  "BOP-SE-2026-235007": "2026-12-04",
+  "BOP-SE-2026-235008": "2026-12-04",
+  "BOP-SE-2026-235030": "2026-12-04",
+  "BOP-SE-2026-235032": "2026-12-04",
+  "BOP-SE-2026-235042": "2026-12-04"
  },
  "comprobacion": {
-  "coinciden": 30,
+  "coinciden": 32,
   "excluidas": [
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23196",
-    "coincide_con": null,
-    "denominacion": "OFICIAL - Oficial/Oficiala Tercera de Oficios Auxiliares en la Secretaría General. (cocina/comedor)",
-    "fin": "03/12/2026",
-    "motivo": "El organismo solo tiene sede en Madrid",
-    "organo": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
-    "plazas": "2 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23196",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23196"
-    },
-    "ref": "223096",
-    "titulacion": "Graduado en Educación Secundaria, Educación General Básica o Formación Profesional de Técnico o Técnico Auxiliar, o equivalentes",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223096&selectorServicio=bolsa_empleo"
-   },
    {
     "ambito": "Estado (ámbito nacional)",
     "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23545",
@@ -3418,48 +3460,15 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223526&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-12-03T09:26+00:00",
+  "fecha": "2026-12-04T07:24+00:00",
   "ok": true,
   "por_ambito": {
-   "Estado (ámbito nacional)": 129,
+   "Estado (ámbito nacional)": 126,
    "Junta de Andalucía (ámbito autonómico)": 7,
-   "Provincia de Sevilla (ámbito local)": 1
+   "Provincia de Sevilla (ámbito local)": 3
   },
-  "posibles_omisiones": [
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "coincide_con": null,
-    "denominacion": "ENFERMERO ESPECIALISTA - Enfermería Obstétrico-Ginecológico (Matrona)",
-    "fin": "03/12/2026",
-    "organo": "Ministerio de Defensa",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "solo en la web del organismo (no en BOE, BOJA ni BOP)",
-     "url": "https://www.defensa.gob.es/hcd-gomez-ulla/-/comunicacion/noticias/convocatoria-proceso-selectivo-personal-estatutario-temporal-categoria-a2-enfermero-obstetrico-ginecologico-matrona"
-    },
-    "ref": "223399",
-    "titulacion": "Diplomado universitario o grado en Enfermería o equivalente junto al título de especialización en Enfermería Obstétrico-Ginecológica (Matrona)",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223399&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - PEDIATRÍA Y ÁREAS ESPECÍFICAS",
-    "fin": "03/12/2026",
-    "organo": "Ministerio de Defensa",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "solo en la web del organismo (no en BOE, BOJA ni BOP)",
-     "url": "https://www.defensa.gob.es/hcd-gomez-ulla/-/comunicacion/noticias/convocatoria-proceso-selectivo-personal-estatutario-temporal-categoria-a1-ciencias-de-la-salud-pediatria"
-    },
-    "ref": "223397",
-    "titulacion": "FACULTATIVO ESPECIALISTA EN PEDIATRÍA Y ÁREAS ESPECÍFICAS O EQUIVALENTE",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223397&selectorServicio=bolsa_empleo"
-   }
-  ],
-  "total": 137
+  "posibles_omisiones": [],
+  "total": 136
  },
  "descartes": {
   "BOE-A-2025-26886": {
@@ -6442,7 +6451,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 23 de noviembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25202",
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "BOE-A-2026-25206": {
    "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
@@ -6452,7 +6461,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 19 de noviembre de 2026, de la Secretaría de Estado de Justicia, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25206",
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "BOE-A-2026-25207": {
    "departamento": "MINISTERIO DE DEFENSA",
@@ -6532,7 +6541,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 23 de noviembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puestos de trabajo por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25214",
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "BOE-A-2026-25215": {
    "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
@@ -6542,7 +6551,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 22 de noviembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25215",
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "BOE-A-2026-25216": {
    "departamento": "MINISTERIO DE TRABAJO Y ECONOMÍA SOCIAL",
@@ -6552,7 +6561,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 18 de noviembre de 2026, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo en el Servicio Público de Empleo Estatal.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25216",
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "BOE-A-2026-25218": {
    "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
@@ -6562,7 +6571,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 26 de noviembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puestos de trabajo por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25218",
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "BOE-A-2026-25220": {
    "departamento": "MINISTERIO DE VIVIENDA Y AGENDA URBANA",
@@ -6572,7 +6581,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 23 de noviembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25220",
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "BOE-A-2026-25221": {
    "departamento": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
@@ -6582,7 +6591,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 20 de noviembre de 2026, de la Presidencia de la Agencia Estatal Consejo Superior de Investigaciones Científicas, M.P., por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25221",
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "BOE-A-2026-25223": {
    "departamento": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
@@ -6592,7 +6601,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 24 de noviembre de 2026, de la Dirección General de la Función Pública, por la que se publica la convocatoria para la provisión de puesto de trabajo reservado al personal funcionario de administración local con habilitación de carácter nacional, por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25223",
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "BOE-A-2026-25401": {
    "departamento": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
@@ -6602,7 +6611,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 30 de noviembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puestos de trabajo por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25401",
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "BOE-A-2026-25402": {
    "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
@@ -6612,7 +6621,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 26 de noviembre de 2026, de la Secretaría de Estado de Justicia, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25402",
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "BOE-A-2026-25403": {
    "departamento": "MINISTERIO DE CULTURA",
@@ -6622,7 +6631,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 26 de noviembre de 2026, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25403",
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "BOE-A-2026-25405": {
    "departamento": "MINISTERIO DE SANIDAD",
@@ -6632,7 +6641,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 24 de noviembre de 2026, de la Subsecretaría, por la que se convoca concurso específico, para la provisión de puestos de trabajo en la Organización Nacional de Trasplantes, O.A.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25405",
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "BOE-A-2026-25406": {
    "departamento": "MINISTERIO DE SANIDAD",
@@ -6642,7 +6651,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 24 de noviembre de 2026, de la Secretaría de Estado de Sanidad, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25406",
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "BOE-A-2026-25409": {
    "departamento": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
@@ -6652,7 +6661,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 30 de noviembre de 2026, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25409",
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "BOE-A-2026-25410": {
    "departamento": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
@@ -6662,7 +6671,27 @@
    "tipo": "provision",
    "titulo": "Resolución de 26 de noviembre de 2026, de la Dirección General de la Función Pública, por la que se publica la convocatoria para la provisión de puesto de trabajo reservado al personal funcionario de administración local con habilitación de carácter nacional, por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25410",
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
+  },
+  "BOE-A-2026-25502": {
+   "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+   "fecha": "2026-12-04",
+   "id": "BOE-A-2026-25502",
+   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
+   "tipo": "provision",
+   "titulo": "Orden PJC/1317/2026, de 1 de diciembre, por la que se convoca la provisión de puesto de trabajo, por el sistema de libre designación, en la Subdirección de Soria del Instituto de Medicina Legal y Ciencias Forenses de Ávila, Burgos, Segovia y Soria.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25502",
+   "visto": "2026-12-04"
+  },
+  "BOE-A-2026-25503": {
+   "departamento": "MINISTERIO DE HACIENDA",
+   "fecha": "2026-12-04",
+   "id": "BOE-A-2026-25503",
+   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
+   "tipo": "provision",
+   "titulo": "Resolución de 25 de noviembre de 2026, de la Presidencia de la Autoridad Independiente de Responsabilidad Fiscal, AAI, por la que se convoca concurso específico para la provisión de puestos de trabajo.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25503",
+   "visto": "2026-12-04"
   },
   "BOJA-2026-127-27": {
    "departamento": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
@@ -7086,6 +7115,7 @@
   "BOE-A-2026-24839": "abierto",
   "BOE-A-2026-25148": "abierto",
   "BOE-A-2026-25303": "abierto",
+  "BOE-A-2026-25504": "abierto",
   "BOJA-2026-127-35": "pendiente",
   "BOJA-2026-147-31": "pendiente",
   "BOJA-2026-192-42": "pendiente",
@@ -7099,6 +7129,7 @@
   "BOJA-2026-231-35": "abierto",
   "BOJA-2026-232-23": "sin_determinar",
   "BOJA-2026-234-28": "abierto",
+  "BOJA-2026-235-26": "sin_determinar",
   "BOP-SE-2026-062006": "pendiente",
   "BOP-SE-2026-067007": "abierto",
   "BOP-SE-2026-072017": "pendiente",
@@ -7149,8 +7180,6 @@
   "BOP-SE-2026-219014": "sin_determinar",
   "BOP-SE-2026-220016": "pendiente_sin_plazo",
   "BOP-SE-2026-222008": "sin_determinar",
-  "BOP-SE-2026-224011": "abierto",
-  "BOP-SE-2026-224015": "abierto",
   "BOP-SE-2026-225015": "abierto",
   "BOP-SE-2026-225016": "pendiente",
   "BOP-SE-2026-226004": "pendiente",
@@ -7175,44 +7204,34 @@
   "BOP-SE-2026-233003": "pendiente",
   "BOP-SE-2026-233004": "abierto",
   "BOP-SE-2026-233006": "pendiente",
-  "BOP-SE-2026-233011": "sin_determinar"
+  "BOP-SE-2026-233011": "sin_determinar",
+  "BOP-SE-2026-235007": "sin_determinar",
+  "BOP-SE-2026-235008": "sin_determinar",
+  "BOP-SE-2026-235030": "abierto",
+  "BOP-SE-2026-235032": "sin_determinar",
+  "BOP-SE-2026-235042": "pendiente"
  },
  "fuentes": {
   "BOE": {
-   "fecha": "2026-12-03T09:25+00:00",
+   "fecha": "2026-12-04T07:23+00:00",
    "nuevos": 1,
    "ok": true,
-   "segundos": 7
+   "segundos": 6
   },
   "BOJA": {
-   "fecha": "2026-12-03T09:25+00:00",
+   "fecha": "2026-12-04T07:23+00:00",
    "nuevos": 1,
    "ok": true,
-   "segundos": 18
+   "segundos": 11
   },
   "BOP": {
-   "fecha": "2026-12-03T09:26+00:00",
-   "nuevos": 1,
+   "fecha": "2026-12-04T07:24+00:00",
+   "nuevos": 6,
    "ok": true,
-   "segundos": 12
+   "segundos": 23
   }
  },
  "pag_detalles": {
-  "223096": {
-   "boe": [
-    "BOE-A-2026-23196"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL LABORAL",
-    "Tipo de vía": "CONTRATACIÓN TEMPORAL",
-    "Titulación": "Graduado en Educación Secundaria, Educación General Básica o Formación Profesional de Técnico o Técnico Auxiliar, o equivalentes",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes"
-   },
-   "web": "https://administracion.gob.es/empleopublico/ips"
-  },
   "223179": {
    "boe": [
     "BOE-A-2026-23545"
@@ -8119,32 +8138,6 @@
     "Órgano convocante": "Ministerio de Defensa"
    },
    "web": "https://www.defensa.gob.es/portalservicios/"
-  },
-  "223397": {
-   "boe": [],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "FACULTATIVO ESPECIALISTA EN PEDIATRÍA Y ÁREAS ESPECÍFICAS O EQUIVALENTE",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/hcd-gomez-ulla/-/comunicacion/noticias/convocatoria-proceso-selectivo-personal-estatutario-temporal-categoria-a1-ciencias-de-la-salud-pediatria"
-  },
-  "223399": {
-   "boe": [],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Diplomado universitario o grado en Enfermería o equivalente junto al título de especialización en Enfermería Obstétrico-Ginecológica (Matrona)",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/hcd-gomez-ulla/-/comunicacion/noticias/convocatoria-proceso-selectivo-personal-estatutario-temporal-categoria-a2-enfermero-obstetrico-ginecologico-matrona"
   },
   "223408": {
    "boe": [
@@ -9360,6 +9353,44 @@
     "Órgano convocante": "Ministerio de Transportes y Movilidad Sostenible"
    },
    "web": "https://www.transportes.gob.es/"
+  },
+  "223581": {
+   "boe": [],
+   "boja": [
+    [
+     "2026",
+     "234"
+    ]
+   ],
+   "bop": false,
+   "campos": {
+    "Provincia": "SEVILLA",
+    "Tipo de personal": "PERSONAL LABORAL",
+    "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+    "Titulación": "- Técnico de Apoyo I+D+F, Nivel FPII Técnico Superior.",
+    "Ámbito geográfico": "LOCAL",
+    "Órgano convocante": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural"
+   },
+   "web": "https://www.juntadeandalucia.es/agriculturaypesca/ifapa/web/"
+  },
+  "223585": {
+   "boe": [],
+   "boja": [
+    [
+     "2026",
+     "234"
+    ]
+   ],
+   "bop": false,
+   "campos": {
+    "Provincia": "SEVILLA",
+    "Tipo de personal": "PERSONAL LABORAL",
+    "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+    "Titulación": "- Ingeniería Agrónoma o título que habilite para el ejercicio de la profesión de Ingeniero Agrónomo o - Licenciatura en Biología o Grado en Biología más Máster Universitario nivel MECES 3 o - Licenciatura en Ciencias Ambientales o Grado en Ciencias Ambientales más Máster Universitario nivel MECES 3. Titulado Superior.",
+    "Ámbito geográfico": "LOCAL",
+    "Órgano convocante": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural"
+   },
+   "web": "https://www.juntadeandalucia.es/agriculturaypesca/ifapa/web/"
   }
  },
  "scan_version": 5

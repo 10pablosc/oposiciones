@@ -2431,64 +2431,6 @@
  },
  {
   "ambito": "Estado (ámbito nacional)",
-  "coincide_con": null,
-  "denominacion": "ENFERMERO ESPECIALISTA - Enfermería Obstétrico-Ginecológico (Matrona)",
-  "detalle": {
-   "boe": [],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Diplomado universitario o grado en Enfermería o equivalente junto al título de especialización en Enfermería Obstétrico-Ginecológica (Matrona)",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/hcd-gomez-ulla/-/comunicacion/noticias/convocatoria-proceso-selectivo-personal-estatutario-temporal-categoria-a2-enfermero-obstetrico-ginecologico-matrona"
-  },
-  "fin": "03/12/2026",
-  "organo": "Ministerio de Defensa",
-  "plazas": "1 plaza",
-  "publicada": {
-   "texto": "solo en la web del organismo (no en BOE, BOJA ni BOP)",
-   "url": "https://www.defensa.gob.es/hcd-gomez-ulla/-/comunicacion/noticias/convocatoria-proceso-selectivo-personal-estatutario-temporal-categoria-a2-enfermero-obstetrico-ginecologico-matrona"
-  },
-  "ref": "223399",
-  "titulacion": "Diplomado universitario o grado en Enfermería o equivalente junto al título de especialización en Enfermería Obstétrico-Ginecológica (Matrona)",
-  "ubicacion": "NACIONAL",
-  "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223399&selectorServicio=bolsa_empleo"
- },
- {
-  "ambito": "Estado (ámbito nacional)",
-  "coincide_con": null,
-  "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - PEDIATRÍA Y ÁREAS ESPECÍFICAS",
-  "detalle": {
-   "boe": [],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "FACULTATIVO ESPECIALISTA EN PEDIATRÍA Y ÁREAS ESPECÍFICAS O EQUIVALENTE",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/hcd-gomez-ulla/-/comunicacion/noticias/convocatoria-proceso-selectivo-personal-estatutario-temporal-categoria-a1-ciencias-de-la-salud-pediatria"
-  },
-  "fin": "03/12/2026",
-  "organo": "Ministerio de Defensa",
-  "plazas": "1 plaza",
-  "publicada": {
-   "texto": "solo en la web del organismo (no en BOE, BOJA ni BOP)",
-   "url": "https://www.defensa.gob.es/hcd-gomez-ulla/-/comunicacion/noticias/convocatoria-proceso-selectivo-personal-estatutario-temporal-categoria-a1-ciencias-de-la-salud-pediatria"
-  },
-  "ref": "223397",
-  "titulacion": "FACULTATIVO ESPECIALISTA EN PEDIATRÍA Y ÁREAS ESPECÍFICAS O EQUIVALENTE",
-  "ubicacion": "NACIONAL",
-  "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223397&selectorServicio=bolsa_empleo"
- },
- {
-  "ambito": "Estado (ámbito nacional)",
   "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24459",
   "coincide_con": null,
   "denominacion": "OFICIALES DE ARSENALES DE LA ARMADA",
@@ -4252,39 +4194,6 @@
   "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223179&selectorServicio=bolsa_empleo"
  },
  {
-  "ambito": "Estado (ámbito nacional)",
-  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23196",
-  "coincide_con": null,
-  "denominacion": "OFICIAL - Oficial/Oficiala Tercera de Oficios Auxiliares en la Secretaría General. (cocina/comedor)",
-  "detalle": {
-   "boe": [
-    "BOE-A-2026-23196"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL LABORAL",
-    "Tipo de vía": "CONTRATACIÓN TEMPORAL",
-    "Titulación": "Graduado en Educación Secundaria, Educación General Básica o Formación Profesional de Técnico o Técnico Auxiliar, o equivalentes",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes"
-   },
-   "web": "https://administracion.gob.es/empleopublico/ips"
-  },
-  "fin": "03/12/2026",
-  "motivo": "El organismo solo tiene sede en Madrid",
-  "organo": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
-  "plazas": "2 plazas",
-  "publicada": {
-   "texto": "BOE-A-2026-23196",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23196"
-  },
-  "ref": "223096",
-  "titulacion": "Graduado en Educación Secundaria, Educación General Básica o Formación Profesional de Técnico o Técnico Auxiliar, o equivalentes",
-  "ubicacion": "NACIONAL",
-  "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223096&selectorServicio=bolsa_empleo"
- },
- {
   "ambito": "Junta de Andalucía (ámbito autonómico)",
   "coincide_con": "BOJA-2026-227-37",
   "denominacion": "PERSONAL CIENTIFICO-TECNICO - Titulado/a Superior de Apoyo a la Investigación.",
@@ -4528,6 +4437,76 @@
   "titulacion": "Ver la titulación especifica en la convocatoria.",
   "ubicacion": "AUTONÓMICO - ANDALUCÍA",
   "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223381&selectorServicio=bolsa_empleo"
+ },
+ {
+  "ambito": "Provincia de Sevilla (ámbito local)",
+  "coincide_con": "BOJA-2026-234-28",
+  "denominacion": "PERSONAL INVESTIGADOR - I+D+I En el marco del programa Fondo Social Europeo Plus 2021-2027 de Andalucía (FSE+)",
+  "detalle": {
+   "boe": [],
+   "boja": [
+    [
+     "2026",
+     "234"
+    ]
+   ],
+   "bop": false,
+   "campos": {
+    "Provincia": "SEVILLA",
+    "Tipo de personal": "PERSONAL LABORAL",
+    "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+    "Titulación": "- Ingeniería Agrónoma o título que habilite para el ejercicio de la profesión de Ingeniero Agrónomo o - Licenciatura en Biología o Grado en Biología más Máster Universitario nivel MECES 3 o - Licenciatura en Ciencias Ambientales o Grado en Ciencias Ambientales más Máster Universitario nivel MECES 3. Titulado Superior.",
+    "Ámbito geográfico": "LOCAL",
+    "Órgano convocante": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural"
+   },
+   "web": "https://www.juntadeandalucia.es/agriculturaypesca/ifapa/web/"
+  },
+  "fin": "21/12/2026",
+  "organo": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
+  "plazas": "1 plaza",
+  "publicada": {
+   "texto": "BOJA nº 234 de 2026",
+   "url": null
+  },
+  "ref": "223585",
+  "titulacion": "- Ingeniería Agrónoma o título que habilite para el ejercicio de la profesión de Ingeniero Agrónomo o - Licenciatura en Biología o Grado en Biología más Máster Universitario nivel MECES 3 o - Licenciatura en Ciencias Ambientales o Grado en Ciencias Ambientales más Máster Universitario nivel MECES 3. Titulado Superior.",
+  "ubicacion": "LOCAL - ANDALUCÍA SEVILLA",
+  "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223585&selectorServicio=bolsa_empleo"
+ },
+ {
+  "ambito": "Provincia de Sevilla (ámbito local)",
+  "coincide_con": "BOJA-2026-234-28",
+  "denominacion": "PERSONAL INVESTIGADOR - I+D+I En el marco del programa Fondo Social Europeo Plus 2021-2027 de Andalucía (FSE+)",
+  "detalle": {
+   "boe": [],
+   "boja": [
+    [
+     "2026",
+     "234"
+    ]
+   ],
+   "bop": false,
+   "campos": {
+    "Provincia": "SEVILLA",
+    "Tipo de personal": "PERSONAL LABORAL",
+    "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+    "Titulación": "- Técnico de Apoyo I+D+F, Nivel FPII Técnico Superior.",
+    "Ámbito geográfico": "LOCAL",
+    "Órgano convocante": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural"
+   },
+   "web": "https://www.juntadeandalucia.es/agriculturaypesca/ifapa/web/"
+  },
+  "fin": "21/12/2026",
+  "organo": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
+  "plazas": "1 plaza",
+  "publicada": {
+   "texto": "BOJA nº 234 de 2026",
+   "url": null
+  },
+  "ref": "223581",
+  "titulacion": "- Técnico de Apoyo I+D+F, Nivel FPII Técnico Superior.",
+  "ubicacion": "LOCAL - ANDALUCÍA SEVILLA",
+  "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223581&selectorServicio=bolsa_empleo"
  },
  {
   "ambito": "Provincia de Sevilla (ámbito local)",
