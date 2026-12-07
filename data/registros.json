@@ -6208,6 +6208,142 @@
   "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25504",
   "v": 10
  },
+ "BOE-A-2026-25677": {
+  "categoria": "local",
+  "denominacion": "Asesor/a Jurídico/a",
+  "fecha_boe": "2026-12-07",
+  "fecha_publicacion": "2026-12-07",
+  "fuente": "BOE",
+  "grupo": null,
+  "id": "BOE-A-2026-25677",
+  "localidad": "Alcalá de Guadaíra",
+  "lugares_texto": null,
+  "organismo": "Ayuntamiento de Alcalá de Guadaíra (Sevilla)",
+  "orig": {
+   "departamento": "ADMINISTRACIÓN LOCAL",
+   "epigrafe": "Personal funcionario y laboral",
+   "fecha": "2026-12-07",
+   "id": "BOE-A-2026-25677",
+   "titulo": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Alcalá de Guadaíra (Sevilla), referente a la convocatoria para proveer una plaza.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25677"
+  },
+  "personal": "Laboral",
+  "plazas": 1,
+  "plazo": {
+   "boletin": "BOE",
+   "frase": "plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
+   "n": 20,
+   "tipo": "habiles"
+  },
+  "refs_bop": [
+   {
+    "fecha": "2026-10-23",
+    "num": 206
+   }
+  ],
+  "requisitos": null,
+  "sevilla_en_texto": true,
+  "sistema": "Concurso-oposición",
+  "tipo": "Acceso libre",
+  "titulacion": null,
+  "titulo_oficial": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Alcalá de Guadaíra (Sevilla), referente a la convocatoria para proveer una plaza.",
+  "unido_a": [
+   "BOP-SE-2026-206004"
+  ],
+  "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25677",
+  "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25677",
+  "v": 10
+ },
+ "BOE-A-2026-25681": {
+  "categoria": "local",
+  "denominacion": "Técnico/a en Gestión Cultural y Museística",
+  "fecha_boe": "2026-12-07",
+  "fecha_publicacion": "2026-12-07",
+  "fuente": "BOE",
+  "grupo": null,
+  "id": "BOE-A-2026-25681",
+  "localidad": "La Puebla de Cazalla",
+  "lugares_texto": null,
+  "organismo": "Ayuntamiento de La Puebla de Cazalla (Sevilla)",
+  "orig": {
+   "departamento": "ADMINISTRACIÓN LOCAL",
+   "epigrafe": "Personal funcionario y laboral",
+   "fecha": "2026-12-07",
+   "id": "BOE-A-2026-25681",
+   "titulo": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de La Puebla de Cazalla (Sevilla), referente a la convocatoria para proveer una plaza.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25681"
+  },
+  "personal": "Laboral",
+  "plazas": 1,
+  "plazo": {
+   "boletin": "BOE",
+   "frase": "plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
+   "n": 20,
+   "tipo": "habiles"
+  },
+  "refs_bop": [
+   {
+    "fecha": "2026-11-26",
+    "num": 229
+   }
+  ],
+  "requisitos": null,
+  "sevilla_en_texto": true,
+  "sistema": "Concurso-oposición",
+  "tipo": "Acceso libre",
+  "titulacion": null,
+  "titulo_oficial": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de La Puebla de Cazalla (Sevilla), referente a la convocatoria para proveer una plaza.",
+  "unido_a": [
+   "BOP-SE-2026-229023"
+  ],
+  "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25681",
+  "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25681",
+  "v": 10
+ },
+ "BOE-A-2026-25689": {
+  "categoria": "local",
+  "denominacion": "Encargado/a de Obra",
+  "fecha_boe": "2026-12-07",
+  "fecha_publicacion": "2026-12-07",
+  "fuente": "BOE",
+  "grupo": null,
+  "id": "BOE-A-2026-25689",
+  "localidad": "Isla Mayor",
+  "lugares_texto": null,
+  "organismo": "Ayuntamiento de Isla Mayor (Sevilla)",
+  "orig": {
+   "departamento": "ADMINISTRACIÓN LOCAL",
+   "epigrafe": "Personal funcionario y laboral",
+   "fecha": "2026-12-07",
+   "id": "BOE-A-2026-25689",
+   "titulo": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Isla Mayor (Sevilla), referente a la convocatoria para proveer una plaza.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25689"
+  },
+  "personal": "Laboral",
+  "plazas": 1,
+  "plazo": {
+   "boletin": "BOE",
+   "frase": "plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
+   "n": 20,
+   "tipo": "habiles"
+  },
+  "refs_bop": [
+   {
+    "fecha": "2026-11-09",
+    "num": 67
+   }
+  ],
+  "requisitos": null,
+  "sevilla_en_texto": true,
+  "sistema": "Concurso-oposición",
+  "tipo": "Acceso libre",
+  "titulacion": null,
+  "titulo_oficial": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Isla Mayor (Sevilla), referente a la convocatoria para proveer una plaza.",
+  "unido_a": [],
+  "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25689",
+  "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25689",
+  "v": 10
+ },
  "BOE-A-2026-2578": {
   "categoria": "local",
   "denominacion": "Técnico/a de Administración General",
@@ -10071,6 +10207,17 @@
  },
  "BOP-SE-2026-206004": {
   "ambito": "Provincia de Sevilla",
+  "boe": {
+   "fecha": "2026-12-07",
+   "id": "BOE-A-2026-25677",
+   "plazo": {
+    "boletin": "BOE",
+    "frase": "plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
+    "n": 20,
+    "tipo": "habiles"
+   },
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25677"
+  },
   "bop_num": 206,
   "categoria": "ayuntamiento",
   "denominacion": "Asesor Jurídico del Centro Municipal de Información a la Mujer",
@@ -11287,6 +11434,17 @@
  },
  "BOP-SE-2026-229023": {
   "ambito": "Provincia de Sevilla",
+  "boe": {
+   "fecha": "2026-12-07",
+   "id": "BOE-A-2026-25681",
+   "plazo": {
+    "boletin": "BOE",
+    "frase": "plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
+    "n": 20,
+    "tipo": "habiles"
+   },
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25681"
+  },
   "bop_num": 229,
   "categoria": "ayuntamiento",
   "denominacion": "Técnico de Gestión Cultural y Museística",

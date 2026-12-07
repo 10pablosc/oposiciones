@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T01:29+00:00",
+ "actualizado": "2026-12-07T21:00+00:00",
  "comprobacion": {
   "coinciden": 27,
   "excluidas": [
@@ -1876,7 +1876,7 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223526&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-12-07T01:29+00:00",
+  "fecha": "2026-12-07T21:00+00:00",
   "ok": true,
   "por_ambito": {
    "Estado (ámbito nacional)": 126,
@@ -1887,6 +1887,41 @@
   "total": 131
  },
  "convocatorias": [
+  {
+   "abre_plazo": null,
+   "alta": "2026-12-07T21:00+00:00",
+   "ambito": "Provincia de Sevilla",
+   "denominacion": "Encargado/a de Obra",
+   "departamento": "Administración Local",
+   "en_boe": true,
+   "estado": "abierto",
+   "fecha_boe": "2026-12-07",
+   "fecha_publicacion": "2026-12-07",
+   "fin_estimado": true,
+   "fin_oficial": null,
+   "fin_plazo": "2027-01-08",
+   "fin_plazo_max": null,
+   "fuente": "BOE",
+   "grupo": "Sin determinar",
+   "id": "BOE-A-2026-25689",
+   "localidad": "Isla Mayor",
+   "lugares_texto": null,
+   "ocr": false,
+   "organismo": "Ayuntamiento de Isla Mayor (Sevilla)",
+   "personal": "Laboral",
+   "plazas": 1,
+   "plazo_texto": "plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
+   "requisitos": null,
+   "requisitos_generales": null,
+   "sistema": "Concurso-oposición",
+   "tipo": "Acceso libre",
+   "tipo_organismo": "Ayuntamiento",
+   "titulacion": null,
+   "titulo_oficial": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Isla Mayor (Sevilla), referente a la convocatoria para proveer una plaza.",
+   "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25689",
+   "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25689",
+   "url_pdf": null
+  },
   {
    "abre_plazo": null,
    "alta": "2026-12-04T07:24+00:00",
@@ -2798,18 +2833,18 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795737620675-final-580ead4f.pdf"
   },
   {
-   "abre_plazo": null,
+   "abre_plazo": "2026-12-07T21:00+00:00",
    "alta": "2026-11-26T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Técnico de Gestión Cultural y Museística",
    "departamento": "",
-   "en_boe": false,
-   "estado": "pendiente",
-   "fecha_boe": null,
+   "en_boe": true,
+   "estado": "abierto",
+   "fecha_boe": "2026-12-07",
    "fecha_publicacion": "2026-11-26",
-   "fin_estimado": false,
+   "fin_estimado": true,
    "fin_oficial": null,
-   "fin_plazo": null,
+   "fin_plazo": "2027-01-08",
    "fin_plazo_max": null,
    "fuente": "BOP",
    "grupo": "A2",
@@ -2820,7 +2855,7 @@
    "organismo": "Ayuntamiento de La Puebla de Cazalla",
    "personal": "Laboral",
    "plazas": 1,
-   "plazo_texto": "plazo de presentación de solicitudes será de veinte días hábiles, contados a partir del siguiente al de la publicación del extracto de la convocatoria en el «Boletín Oficial del Estado».",
+   "plazo_texto": "plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
    "requisitos": "3. REQUISITOS DE LOS ASPIRANTES.\nPara participar en el proceso selectivo los/as aspirantes deberán reunir, antes de que termine el último día de presentación de solicitudes, y mantenerse durante todo el proceso selectivo hasta el momento de la toma de posesión, los siguientes requisitos:\na) Estar desempeñando puesto de trabajo como personal laboral fijo en el Ayuntamiento de la Puebla de Cazalla.\nb) Poseer una antigüedad de al menos, dos años de servicio activo en el grupo inferior al que se opta.\nc) Tener la nacionalidad española, sin perjuicio de lo dispuesto para los nacionales de otros Estados miembros de la Unión Europea en el art. 57 del RDL 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público.\nd)Poseer las capacidades y aptitudes físicas y psíquicas que sean necesarias para el desempeño de las correspondientes funciones o tareas.\ne) Estar en posesión de titulación universitaria de Licenciatura/Grado en Historia, Historia del Arte / Gestión Cultural o equivalente.\nAyuntamiento de La Puebla de Cazalla Plza. del Cabildo, 1, La Puebla de Cazalla. 41540 Sevilla. Tfno. 954847023. Fax: 955843035 A efectos de equivalencia de titulación sólo se admitirán las reconocidas por el Ministerio competente en la materia como títulos académicos de carácter oficial y validez en todo el territorio nacional, debiendo aportarse la correspondiente declaración oficial de equivalencia, o disposición en la que se establezca la misma y, en su caso, el «Boletín Oficial del Estado» en que se publica.\nf) No haber sido despedido mediante expediente disciplinario de ninguna Administración pública o de los órganos constitucionales o estatutarios de las comunidades autónomas, ni hallarse en la situación de inhabilitación absoluta o especial para el desempeño de empleos o cargos públicos por resolución judicial, cuando se tratara de acceder al mismo grupo profesional al que se pertenecía.\ng) No hallarse incurso/a en causa de incompatibilidad específicas prevista en la legislación Número: 2026-1554 Fecha: 17/11/2026 vigente.\nh) Tener cumplidos 16 años y no exceder, en su caso de la edad máxima de jubilación forzosa.",
    "requisitos_generales": null,
    "sistema": "Oposición",
@@ -2829,7 +2864,7 @@
    "titulacion": null,
    "titulo_oficial": "Bases de la convocatoria para la provisión, por promoción interna, de una plaza de Técnico de Gestión Cultural y Museística, vacante en la plantilla de personal laboral (OEP 2025)",
    "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-provision-por-promocion-interna-de-una-plaza-de-Tecnico-de-Gestion-Cultural-y-Museistica-vacante-en-la-plantilla-de-personal-laboral-OEP-2025/",
-   "url_boe": null,
+   "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25681",
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795651259071-final-603d05b5.pdf"
   },
   {
@@ -4378,18 +4413,18 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1792710020438-final-45d54382.pdf"
   },
   {
-   "abre_plazo": null,
+   "abre_plazo": "2026-12-07T21:00+00:00",
    "alta": "2026-10-23T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Asesor Jurídico del Centro Municipal de Información a la Mujer",
    "departamento": "",
-   "en_boe": false,
-   "estado": "pendiente",
-   "fecha_boe": null,
+   "en_boe": true,
+   "estado": "abierto",
+   "fecha_boe": "2026-12-07",
    "fecha_publicacion": "2026-10-23",
-   "fin_estimado": false,
+   "fin_estimado": true,
    "fin_oficial": null,
-   "fin_plazo": null,
+   "fin_plazo": "2027-01-08",
    "fin_plazo_max": null,
    "fuente": "BOP",
    "grupo": "A1",
@@ -4400,7 +4435,7 @@
    "organismo": "Ayuntamiento de Alcalá de Guadaira",
    "personal": "Laboral",
    "plazas": 1,
-   "plazo_texto": "Plazo de presentación de solicitudes: El plazo de presentación de solicitudes será de veinte días hábiles contados a partir del día siguiente al de la publicación de la convocatoria en el Boletín Oficial del Estado.",
+   "plazo_texto": "plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
    "requisitos": "Cuarta.- Requisitos de los aspirantes.\n4.1. Requisitos generales:\nPara ser admitidos a la realización de las pruebas selectivas los aspirantes deberán reunir los siguientes requisitos:\na) Tener la nacionalidad española o cumplir los requisitos establecidos en el artículo 57 del Texto Refundido de la Ley del Estatuto Básico del Empleado Público aprobado por Real Decreto Legislativo 5/2015 de 30 de octubre, en el supuesto de acceso al empleo público de nacionales de otros estados:\n1. Los nacionales de los Estados miembros de la Unión Europea podrán acceder, como personal funcionario, en igualdad de condiciones que los españoles a los empleos públicos, con excepción de aquellos que directa o indirectamente impliquen una participación en el ejercicio del poder público o en las funciones que tienen por objeto la salvaguardia de los intereses del Estado o de las Administraciones Públicas.\n2. Las previsiones del apartado anterior serán de aplicación, cualquiera que sea su nacionalidad, al cónyuge de los españoles y de los nacionales de otros Estados miembros de la Unión Europea, siempre que no estén separados de derecho y a sus descendientes y a los de su cónyuge siempre que no estén separados de derecho, sean menores de veintiún años o mayores de dicha edad dependientes.\n4. Los extranjeros a los que se refieren los apartados anteriores, así como los extranjeros con residencia legal en España podrán acceder a las Administraciones Públicas, como personal laboral, en igualdad de condiciones que los españoles.\n5. Sólo por ley de las Cortes Generales o de las asambleas legislativas de las comunidades autónomas podrá eximirse del requisito de la nacionalidad por razones de interés general para el acceso a la condición de personal funcionario.\nb) Poseer la capacidad funcional para el desempeño de las tareas.\nc) Tener cumplidos dieciséis años y no exceder, en su caso, de la edad máxima de jubilación forzosa, salvo que la normativa específica determine una diferente.\nd) No haber sido separado mediante expediente disciplinario del servicio de cualquiera de las administraciones públicas o de los órganos constitucionales o estatutarios de las comunidades autónomas, ni hallarse en inhabilitación absoluta o especial para empleos o cargos públicos por resolución judicial, para el acceso al cuerpo o escala de funcionario, o para ejercer funciones similares a las que desempeñaban en el caso del personal laboral, en el que hubiese sido separado o inhabilitado. En el caso de ser nacional de otro Estado, no hallarse inhabilitado o en situación equivalente ni haber sido sometido a sanción disciplinaria o equivalente que impida, en su Estado, en los mismos términos el acceso al Empleo público.\ne) Poseer la titulación que se requiera en los Anexos específicos que rijan en cada convocatoria.\nEn el caso de titulaciones obtenidas en el extranjero se deberá estar en posesión de la correspondiente convalidación o de la credencial que acredite en su caso, la homologación.\nf) Otros requisitos que, en su caso, puedan exigirse en los correspondientes Anexos específicos.\nEstos requisitos estarán referidos a la fecha de finalización del plazo de presentación de solicitudes y deberán mantenerse hasta la contratación como personal laboral.\n4.2. Requisitos específicos para participar por el turno de promoción interna:\nLos requisitos que han de reunir los aspirantes que participen, en su caso, por el turno de promoción interna serán los establecidos para cada convocatoria en los Anexos específicos.\n4.3. Requisitos específicos para participar por el cupo de reserva de discapacidad:\n4.3. Requisitos específicos para participar por el cupo de reserva de discapacidad:\nLos aspirantes que concurran por el cupo de reserva de discapacidad, además de reunir los requisitos generales exigidos en el apartado 4.1, deberán:\na) Tener oficialmente reconocida una discapacidad igual o superior al 33 por ciento, con efectos anteriores a la finalización del plazo de presentación de […]",
    "requisitos_generales": null,
    "sistema": "Sin determinar",
@@ -4409,7 +4444,7 @@
    "titulacion": null,
    "titulo_oficial": "Bases generales y específicas de la convocatoria para la provisión, en turno libre, de una plaza de Asesor Jurídico del Centro Municipal de Información a la Mujer, vacante en la plantilla de personal laboral (OEP 2024)",
    "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-generales-y-especificas-de-la-convocatoria-para-la-provision-en-turno-libre-de-una-plaza-de-Asesor-Juridico-del-Centro-Municipal-de-Informacion-a-la-Mujer-vacante-en-la-plantilla-de-personal/",
-   "url_boe": null,
+   "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25677",
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1792710018422-final-66ca74fb.pdf"
   },
   {
@@ -6400,23 +6435,23 @@
  "fecha_referencia": "2026-12-07",
  "fuentes": {
   "BOE": {
-   "fecha": "2026-12-07T01:29+00:00",
-   "nuevos": 0,
+   "fecha": "2026-12-07T21:00+00:00",
+   "nuevos": 3,
    "ok": true,
-   "segundos": 3
+   "segundos": 5
   },
   "BOJA": {
-   "fecha": "2026-12-07T01:29+00:00",
+   "fecha": "2026-12-07T21:00+00:00",
    "nuevos": 0,
    "ok": true,
-   "segundos": 7
+   "segundos": 5
   },
   "BOP": {
-   "fecha": "2026-12-07T01:29+00:00",
+   "fecha": "2026-12-07T21:00+00:00",
    "nuevos": 1,
    "ok": true,
    "segundos": 7
   }
  },
- "total": 102
+ "total": 103
 }
