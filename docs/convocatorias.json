@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T16:35+00:00",
+ "actualizado": "2026-12-07T01:29+00:00",
  "comprobacion": {
   "coinciden": 27,
   "excluidas": [
@@ -1876,7 +1876,7 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223526&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-12-06T16:35+00:00",
+  "fecha": "2026-12-07T01:29+00:00",
   "ok": true,
   "por_ambito": {
    "Estado (ámbito nacional)": 126,
@@ -5945,48 +5945,6 @@
    "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
    "titulo": "Convocatoria para la provisión, en comisión de servicios, de un puesto de Policía Local",
    "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Convocatoria-para-la-provision-en-comision-de-servicios-de-un-puesto-de-Policia-Local-00007/"
-  },
-  {
-   "anunciante": "Área del Empleado Público",
-   "fecha": "2026-11-06",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Resolución del concurso de traslados del personal laboral correspondiente al Grupo III",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Resolucion-del-concurso-de-traslados-del-personal-laboral-correspondiente-al-Grupo-III/"
-  },
-  {
-   "anunciante": "Área del Empleado Público",
-   "fecha": "2026-11-06",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Resolución del concurso de traslados del personal laboral correspondiente al Grupo III - B",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Resolucion-del-concurso-de-traslados-del-personal-laboral-correspondiente-al-Grupo-III-B/"
-  },
-  {
-   "anunciante": "Servicio de Recursos Humanos",
-   "fecha": "2026-11-06",
-   "motivo": "Lista de admitidos, excluidos o aprobados",
-   "titulo": "Inclusión de los candidatos que se citan en la lista definitiva de personas admitidas y excluidas de la convocatoria para la provisión de cuarenta y seis plazas de Auxiliar Administrativo (OEP 2021, 2022 y 2023)",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Inclusion-de-los-candidatos-que-se-citan-en-la-lista-definitiva-de-personas-admitidas-y-excluidas-de-la-convocatoria-para-la-provision-de-cuarenta-y-seis-plazas-de-Auxiliar-Administrativo-OEP-2021-2/"
-  },
-  {
-   "anunciante": "Las Cabezas de San Juan",
-   "fecha": "2026-11-06",
-   "motivo": "Nombramiento o contratación de las personas aprobadas",
-   "titulo": "Contratación como personal laboral fijo en la categoría de Oficial Primera Fontanero",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Contratacion-como-personal-laboral-fijo-en-la-categoria-de-Oficial-Primera-Fontanero/"
-  },
-  {
-   "anunciante": "Las Cabezas de San Juan",
-   "fecha": "2026-11-06",
-   "motivo": "Nombramiento o contratación de las personas aprobadas",
-   "titulo": "Contratación como personal laboral fijo de las personas que se citan en la categoría de Peón Limpiador",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Contratacion-como-personal-laboral-fijo-de-las-personas-que-se-citan-en-la-categoria-de-Peon-Limpiador/"
-  },
-  {
-   "anunciante": "La Rinconada",
-   "fecha": "2026-11-06",
-   "motivo": "Modificación de las bases o del plazo",
-   "titulo": "Modificación de las bases de la tercera convocatoria del proceso de selección para la contratación laboral temporal en la categoría de Personal de Limpieza de interior de edificios en el marco del programa de empleo social municipal «Impulso La Rinconada 2025-2028­»",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Modificacion-de-las-bases-de-la-tercera-convocatoria-del-proceso-de-seleccion-para-la-contratacion-laboral-temporal-en-la-categoria-de-Personal-de-Limpieza-de-interior-de-edificios-en-el-marco-del-pro/"
   }
  ],
  "descartes_lugar": [
@@ -6439,25 +6397,25 @@
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886"
   }
  ],
- "fecha_referencia": "2026-12-06",
+ "fecha_referencia": "2026-12-07",
  "fuentes": {
   "BOE": {
-   "fecha": "2026-12-06T16:35+00:00",
+   "fecha": "2026-12-07T01:29+00:00",
    "nuevos": 0,
    "ok": true,
    "segundos": 3
   },
   "BOJA": {
-   "fecha": "2026-12-06T16:35+00:00",
+   "fecha": "2026-12-07T01:29+00:00",
    "nuevos": 0,
    "ok": true,
-   "segundos": 6
+   "segundos": 7
   },
   "BOP": {
-   "fecha": "2026-12-06T16:35+00:00",
+   "fecha": "2026-12-07T01:29+00:00",
    "nuevos": 1,
    "ok": true,
-   "segundos": 6
+   "segundos": 7
   }
  },
  "total": 102
