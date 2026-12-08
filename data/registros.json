@@ -1,92 +1,4 @@
 {
- "BOE-A-2025-24395": {
-  "categoria": "local",
-  "denominacion": "Auxiliar Administrativo/a; Turno discapacidad: Auxiliar Administrativo/a",
-  "fecha_boe": "2025-12-02",
-  "fecha_publicacion": "2025-12-02",
-  "fuente": "BOE",
-  "grupo": "C2",
-  "id": "BOE-A-2025-24395",
-  "localidad": "Alcalá de Guadaíra",
-  "lugares_texto": null,
-  "organismo": "Ayuntamiento de Alcalá de Guadaíra (Sevilla)",
-  "orig": {
-   "departamento": "ADMINISTRACIÓN LOCAL",
-   "epigrafe": "",
-   "fecha": "2025-12-02",
-   "id": "BOE-A-2025-24395",
-   "titulo": "Resolución de 24 de noviembre de 2025, del Ayuntamiento de Alcalá de Guadaíra (Sevilla), referente a la convocatoria para proveer varias plazas.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-24395"
-  },
-  "personal": null,
-  "plazas": 13,
-  "plazo": {
-   "boletin": "BOE",
-   "frase": "plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
-   "n": 20,
-   "tipo": "habiles"
-  },
-  "refs_bop": [
-   {
-    "fecha": "2025-10-28",
-    "num": 207
-   }
-  ],
-  "requisitos": null,
-  "sevilla_en_texto": true,
-  "sistema": "Oposición",
-  "tipo": "Acceso libre",
-  "titulacion": null,
-  "titulo_oficial": "Resolución de 24 de noviembre de 2025, del Ayuntamiento de Alcalá de Guadaíra (Sevilla), referente a la convocatoria para proveer varias plazas.",
-  "unido_a": [],
-  "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-24395",
-  "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-24395",
-  "v": 10
- },
- "BOE-A-2025-24402": {
-  "categoria": "local",
-  "denominacion": "Trabajador/a Social",
-  "fecha_boe": "2025-12-02",
-  "fecha_publicacion": "2025-12-02",
-  "fuente": "BOE",
-  "grupo": "A1",
-  "id": "BOE-A-2025-24402",
-  "localidad": "Gines",
-  "lugares_texto": null,
-  "organismo": "Ayuntamiento de Gines (Sevilla)",
-  "orig": {
-   "departamento": "ADMINISTRACIÓN LOCAL",
-   "epigrafe": "",
-   "fecha": "2025-12-02",
-   "id": "BOE-A-2025-24402",
-   "titulo": "Resolución de 24 de noviembre de 2025, del Ayuntamiento de Gines (Sevilla), referente a la convocatoria para proveer una plaza.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-24402"
-  },
-  "personal": null,
-  "plazas": 1,
-  "plazo": {
-   "boletin": "BOE",
-   "frase": "plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
-   "n": 20,
-   "tipo": "habiles"
-  },
-  "refs_bop": [
-   {
-    "fecha": "2025-11-18",
-    "num": 222
-   }
-  ],
-  "requisitos": null,
-  "sevilla_en_texto": true,
-  "sistema": "Oposición",
-  "tipo": "Acceso libre",
-  "titulacion": null,
-  "titulo_oficial": "Resolución de 24 de noviembre de 2025, del Ayuntamiento de Gines (Sevilla), referente a la convocatoria para proveer una plaza.",
-  "unido_a": [],
-  "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-24402",
-  "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-24402",
-  "v": 10
- },
  "BOE-A-2025-24483": {
   "categoria": "local",
   "denominacion": "Administrativo/a de Contabilidad y Gestión Tributaria, Administrativo/a de Recursos Humanos",
@@ -6344,6 +6256,52 @@
   "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25689",
   "v": 10
  },
+ "BOE-A-2026-25772": {
+  "categoria": "local",
+  "denominacion": "Peón/a de Limpieza Viaria",
+  "fecha_boe": "2026-12-08",
+  "fecha_publicacion": "2026-12-08",
+  "fuente": "BOE",
+  "grupo": "AP",
+  "id": "BOE-A-2026-25772",
+  "localidad": "Lora del Río",
+  "lugares_texto": null,
+  "organismo": "Ayuntamiento de Lora del Río (Sevilla)",
+  "orig": {
+   "departamento": "ADMINISTRACIÓN LOCAL",
+   "epigrafe": "Personal funcionario y laboral",
+   "fecha": "2026-12-08",
+   "id": "BOE-A-2026-25772",
+   "titulo": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Lora del Río (Sevilla), referente a la convocatoria para proveer varias plazas.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25772"
+  },
+  "personal": "Laboral",
+  "plazas": 3,
+  "plazo": {
+   "boletin": "BOE",
+   "frase": "plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
+   "n": 20,
+   "tipo": "habiles"
+  },
+  "refs_bop": [
+   {
+    "fecha": "2026-11-06",
+    "num": 215
+   }
+  ],
+  "requisitos": null,
+  "sevilla_en_texto": true,
+  "sistema": "Concurso-oposición",
+  "tipo": "Acceso libre",
+  "titulacion": null,
+  "titulo_oficial": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Lora del Río (Sevilla), referente a la convocatoria para proveer varias plazas.",
+  "unido_a": [
+   "BOP-SE-2026-215019"
+  ],
+  "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25772",
+  "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25772",
+  "v": 10
+ },
  "BOE-A-2026-2578": {
   "categoria": "local",
   "denominacion": "Técnico/a de Administración General",
@@ -10567,6 +10525,17 @@
  },
  "BOP-SE-2026-215019": {
   "ambito": "Provincia de Sevilla",
+  "boe": {
+   "fecha": "2026-12-08",
+   "id": "BOE-A-2026-25772",
+   "plazo": {
+    "boletin": "BOE",
+    "frase": "plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
+    "n": 20,
+    "tipo": "habiles"
+   },
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25772"
+  },
   "bop_num": 215,
   "categoria": "ayuntamiento",
   "denominacion": "Peón de Limpieza Viaria",

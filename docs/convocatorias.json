@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T21:00+00:00",
+ "actualizado": "2026-12-08T19:46+00:00",
  "comprobacion": {
   "coinciden": 27,
   "excluidas": [
@@ -1876,7 +1876,7 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223526&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-12-07T21:00+00:00",
+  "fecha": "2026-12-08T19:46+00:00",
   "ok": true,
   "por_ambito": {
    "Estado (ámbito nacional)": 126,
@@ -4093,18 +4093,18 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1793923277340-final-384e14ff.pdf"
   },
   {
-   "abre_plazo": null,
+   "abre_plazo": "2026-12-08T19:46+00:00",
    "alta": "2026-11-06T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Peón de Limpieza Viaria",
    "departamento": "",
-   "en_boe": false,
-   "estado": "pendiente",
-   "fecha_boe": null,
+   "en_boe": true,
+   "estado": "abierto",
+   "fecha_boe": "2026-12-08",
    "fecha_publicacion": "2026-11-06",
-   "fin_estimado": false,
+   "fin_estimado": true,
    "fin_oficial": null,
-   "fin_plazo": null,
+   "fin_plazo": "2027-01-08",
    "fin_plazo_max": null,
    "fuente": "BOP",
    "grupo": "AP",
@@ -4115,7 +4115,7 @@
    "organismo": "Ayuntamiento de Lora del Río",
    "personal": "Laboral",
    "plazas": 3,
-   "plazo_texto": "plazo de 20 días hábiles contados a partir del día siguiente al de la publicación del anuncio de la convocatoria en el Boletín Oficial del Estado.",
+   "plazo_texto": "plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
    "requisitos": "2. REQUISITOS DE LOS ASPIRANTES Para formar parte en las pruebas de selección, será necesario reunir, antes del día que finalice el plazo de presentación de solicitudes y mantener durante todo el proceso selectivo y hasta el momento de su contratación los requisitos establecidos en el artículo 56 del Texto Refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por Real Decreto Legislativo 5/2015, de 30 de octubre:\na) Tener la nacionalidad española.\nTambién podrán acceder, en virtud de lo dispuesto en el artículo 57 del TREBEP:\n“1. Los nacionales de los Estados miembros de la Unión Europea podrán acceder, como personal funcionario, en igualdad de condiciones que los españoles a los empleos públicos, con excepción de aquellos que directa o indirectamente Número: 2026-3420 Fecha: 04/11/2026 impliquen una participación en el ejercicio del poder público o en las funciones que tienen por objeto la salvaguardia de los intereses del Estado o de las Administraciones Públicas.\nA tal efecto, los órganos de gobierno de las Administraciones Públicas determinarán las agrupaciones de funcionarios contempladas en el artículo 76 a las que no puedan acceder los nacionales de otros Estados.\nNDECRETO\n2. Las previsiones del apartado anterior serán de aplicación, cualquiera que sea su nacionalidad, al cónyuge de los españoles y de los nacionales de otros Estados miembros de la Unión Europea, siempre que no estén separados de derecho y a sus descendientes y a los de su cónyuge siempre que no estén separados de derecho, sean menores de veintiún años o mayores de dicha edad dependientes.",
    "requisitos_generales": null,
    "sistema": "Concurso-oposición",
@@ -4124,7 +4124,7 @@
    "titulacion": null,
    "titulo_oficial": "Bases de la convocatoria para la provisión, en turno libre, de tres plazas de Peón de Limpieza Viaria, vacante en la plantilla de personal laboral (OEP 2025/2026)",
    "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-provision-en-turno-libre-de-tres-plazas-de-Peon-de-Limpieza-Viaria-vacante-en-la-plantilla-de-personal-laboral-OEP-2025-2026/",
-   "url_boe": null,
+   "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25772",
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1793923252879-final-4075fcd.pdf"
   },
   {
@@ -6432,22 +6432,22 @@
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886"
   }
  ],
- "fecha_referencia": "2026-12-07",
+ "fecha_referencia": "2026-12-08",
  "fuentes": {
   "BOE": {
-   "fecha": "2026-12-07T21:00+00:00",
-   "nuevos": 3,
+   "fecha": "2026-12-08T19:46+00:00",
+   "nuevos": 1,
    "ok": true,
-   "segundos": 5
+   "segundos": 4
   },
   "BOJA": {
-   "fecha": "2026-12-07T21:00+00:00",
+   "fecha": "2026-12-08T19:46+00:00",
    "nuevos": 0,
    "ok": true,
-   "segundos": 5
+   "segundos": 6
   },
   "BOP": {
-   "fecha": "2026-12-07T21:00+00:00",
+   "fecha": "2026-12-08T19:46+00:00",
    "nuevos": 1,
    "ok": true,
    "segundos": 7

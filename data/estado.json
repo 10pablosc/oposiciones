@@ -108,6 +108,7 @@
  "altas_iniciadas": true,
  "aperturas": {
   "BOP-SE-2026-206004": "2026-12-07T21:00+00:00",
+  "BOP-SE-2026-215019": "2026-12-08T19:46+00:00",
   "BOP-SE-2026-229023": "2026-12-07T21:00+00:00"
  },
  "bases_generales": {
@@ -150,7 +151,6 @@
  },
  "boe": {
   "procesados": [
-   "2025-12-07",
    "2025-12-08",
    "2025-12-09",
    "2025-12-10",
@@ -515,7 +515,8 @@
    "2026-12-04",
    "2026-12-05",
    "2026-12-06",
-   "2026-12-07"
+   "2026-12-07",
+   "2026-12-08"
   ]
  },
  "boe_scan": 2,
@@ -533,7 +534,8 @@
   "BOE-A-2026-25504": "2026-12-04",
   "BOE-A-2026-25677": "2026-12-07",
   "BOE-A-2026-25681": "2026-12-07",
-  "BOE-A-2026-25689": "2026-12-07"
+  "BOE-A-2026-25689": "2026-12-07",
+  "BOE-A-2026-25772": "2026-12-08"
  },
  "boja": {
   "inicio_2026_2026-06": 120,
@@ -651,7 +653,8 @@
     230,
     231,
     232,
-    233
+    233,
+    234
    ]
   }
  },
@@ -664,7 +667,6 @@
  },
  "bop": {
   "procesados": [
-   "2025-12-07",
    "2025-12-08",
    "2025-12-09",
    "2025-12-10",
@@ -1497,8 +1499,6 @@
  },
  "bop_descartes_v": 3,
  "bop_vistos": {
-  "BOP-SE-2026-230005": "2026-11-27",
-  "BOP-SE-2026-230019": "2026-11-27",
   "BOP-SE-2026-231001": "2026-11-30",
   "BOP-SE-2026-231003": "2026-11-30",
   "BOP-SE-2026-231016": "2026-11-30",
@@ -3393,7 +3393,7 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223526&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-12-07T21:00+00:00",
+  "fecha": "2026-12-08T19:46+00:00",
   "ok": true,
   "por_ambito": {
    "Estado (ámbito nacional)": 126,
@@ -6586,7 +6586,17 @@
    "tipo": "provision",
    "titulo": "Orden PJC/1333/2026, de 1 de diciembre, por la que se convoca concurso específico para la provisión de puestos de trabajo para el Cuerpo de Letrados de la Administración de Justicia.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25588",
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
+  },
+  "BOE-A-2026-25760": {
+   "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+   "fecha": "2026-12-08",
+   "id": "BOE-A-2026-25760",
+   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
+   "tipo": "provision",
+   "titulo": "Resolución de 30 de noviembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puestos de trabajo por el sistema de libre designación.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25760",
+   "visto": "2026-12-08"
   },
   "BOJA-2026-127-27": {
    "departamento": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
@@ -7061,7 +7071,7 @@
   "BOP-SE-2026-212007": "sin_determinar",
   "BOP-SE-2026-212011": "pendiente",
   "BOP-SE-2026-212014": "sin_determinar",
-  "BOP-SE-2026-215019": "pendiente",
+  "BOP-SE-2026-215019": "abierto",
   "BOP-SE-2026-215033": "sin_determinar",
   "BOP-SE-2026-216017": "pendiente",
   "BOP-SE-2026-216022": "sin_determinar",
@@ -7107,19 +7117,19 @@
  },
  "fuentes": {
   "BOE": {
-   "fecha": "2026-12-07T21:00+00:00",
-   "nuevos": 3,
+   "fecha": "2026-12-08T19:46+00:00",
+   "nuevos": 1,
    "ok": true,
-   "segundos": 5
+   "segundos": 4
   },
   "BOJA": {
-   "fecha": "2026-12-07T21:00+00:00",
+   "fecha": "2026-12-08T19:46+00:00",
    "nuevos": 0,
    "ok": true,
-   "segundos": 5
+   "segundos": 6
   },
   "BOP": {
-   "fecha": "2026-12-07T21:00+00:00",
+   "fecha": "2026-12-08T19:46+00:00",
    "nuevos": 1,
    "ok": true,
    "segundos": 7
