@@ -1,52 +1,4 @@
 {
- "BOE-A-2025-24483": {
-  "categoria": "local",
-  "denominacion": "Administrativo/a de Contabilidad y Gestión Tributaria, Administrativo/a de Recursos Humanos",
-  "fecha_boe": "2025-12-03",
-  "fecha_publicacion": "2025-12-03",
-  "fuente": "BOE",
-  "grupo": "C1",
-  "id": "BOE-A-2025-24483",
-  "localidad": "Pedrera",
-  "lugares_texto": null,
-  "organismo": "Ayuntamiento de Pedrera (Sevilla)",
-  "orig": {
-   "departamento": "ADMINISTRACIÓN LOCAL",
-   "epigrafe": "",
-   "fecha": "2025-12-03",
-   "id": "BOE-A-2025-24483",
-   "titulo": "Resolución de 25 de noviembre de 2025, del Ayuntamiento de Pedrera (Sevilla), referente a la convocatoria para proveer varias plazas.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-24483"
-  },
-  "personal": null,
-  "plazas": 1,
-  "plazo": {
-   "boletin": "BOE",
-   "frase": "plazo de presentación de solicitudes será de diez días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
-   "n": 10,
-   "tipo": "habiles"
-  },
-  "refs_bop": [
-   {
-    "fecha": "2025-11-05",
-    "num": 213
-   },
-   {
-    "fecha": "2025-11-17",
-    "num": 221
-   }
-  ],
-  "requisitos": null,
-  "sevilla_en_texto": true,
-  "sistema": "Concurso-oposición",
-  "tipo": "Promoción interna",
-  "titulacion": null,
-  "titulo_oficial": "Resolución de 25 de noviembre de 2025, del Ayuntamiento de Pedrera (Sevilla), referente a la convocatoria para proveer varias plazas.",
-  "unido_a": [],
-  "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-24483",
-  "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-24483",
-  "v": 10
- },
  "BOE-A-2025-24617": {
   "categoria": "local",
   "denominacion": "Monitor/a de Cultura",
@@ -6350,6 +6302,52 @@
   "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-2578",
   "v": 10
  },
+ "BOE-A-2026-25882": {
+  "categoria": "local",
+  "denominacion": "Administrativo/a del área de Intervención",
+  "fecha_boe": "2026-12-09",
+  "fecha_publicacion": "2026-12-09",
+  "fuente": "BOE",
+  "grupo": "C1",
+  "id": "BOE-A-2026-25882",
+  "localidad": "El Coronil",
+  "lugares_texto": null,
+  "organismo": "Ayuntamiento de El Coronil (Sevilla)",
+  "orig": {
+   "departamento": "ADMINISTRACIÓN LOCAL",
+   "epigrafe": "Personal funcionario y laboral",
+   "fecha": "2026-12-09",
+   "id": "BOE-A-2026-25882",
+   "titulo": "Resolución de 3 de diciembre de 2026, del Ayuntamiento de El Coronil (Sevilla), referente a la convocatoria para proveer una plaza.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25882"
+  },
+  "personal": "Funcionario / Laboral",
+  "plazas": 1,
+  "plazo": {
+   "boletin": "BOE",
+   "frase": "plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
+   "n": 20,
+   "tipo": "habiles"
+  },
+  "refs_bop": [
+   {
+    "fecha": "2026-11-26",
+    "num": 229
+   }
+  ],
+  "requisitos": null,
+  "sevilla_en_texto": true,
+  "sistema": "Concurso-oposición",
+  "tipo": "Acceso libre",
+  "titulacion": null,
+  "titulo_oficial": "Resolución de 3 de diciembre de 2026, del Ayuntamiento de El Coronil (Sevilla), referente a la convocatoria para proveer una plaza.",
+  "unido_a": [
+   "BOP-SE-2026-229008"
+  ],
+  "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25882",
+  "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25882",
+  "v": 10
+ },
  "BOE-A-2026-2757": {
   "categoria": "local",
   "denominacion": "Sepulturero",
@@ -11370,6 +11368,17 @@
  },
  "BOP-SE-2026-229008": {
   "ambito": "Provincia de Sevilla",
+  "boe": {
+   "fecha": "2026-12-09",
+   "id": "BOE-A-2026-25882",
+   "plazo": {
+    "boletin": "BOE",
+    "frase": "plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
+    "n": 20,
+    "tipo": "habiles"
+   },
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25882"
+  },
   "bop_num": 229,
   "categoria": "ayuntamiento",
   "denominacion": "Administrativo",
@@ -12150,6 +12159,267 @@
   "titulo_oficial": "Bases de la convocatoria para la provisión, por promoción interna, de una plaza de Técnico de Gestión en Contratación, vacante en la plantilla de personal funcionario (OEP 2025)",
   "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-provision-por-promocion-interna-de-una-plaza-de-Tecnico-de-Gestion-en-Contratacion-vacante-en-la-plantilla-de-personal-funcionario-OEP-2025/",
   "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1796342522235-final-712368aa.pdf",
+  "v": 10
+ },
+ "BOP-SE-2026-236017": {
+  "ambito": "Provincia de Sevilla",
+  "bop_num": 236,
+  "categoria": "ayuntamiento",
+  "denominacion": "Responsable de Archivo y Biblioteca",
+  "fecha_publicacion": "2026-12-09",
+  "fuente": "BOP",
+  "grupo": "A1",
+  "id": "BOP-SE-2026-236017",
+  "localidad": "Marchena",
+  "ocr": false,
+  "organismo": "Ayuntamiento de Marchena",
+  "orig": {
+   "anunciante": "Marchena",
+   "cve": "BOP-SE-2026-236017",
+   "fecha": "2026-12-09",
+   "titulo": "Bases de la convocatoria para la provisión, en turno libre, de una plaza de Responsable de Archivo y Biblioteca, vacante en la plantilla de personal funcionario (OEP 2025)",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-provision-en-turno-libre-de-una-plaza-de-Responsable-de-Archivo-y-Biblioteca-vacante-en-la-plantilla-de-personal-funcionario-OEP-2025/"
+  },
+  "personal": "Funcionario",
+  "plazas": 1,
+  "plazo": {
+   "boletin": "BOE",
+   "frase": "plazo de veinte días hábiles contados a partir del día siguiente al de la publicación del anuncio de la convocatoria en el Boletín Oficial del Estado.",
+   "n": 20,
+   "tipo": "habiles"
+  },
+  "requisitos": "TERCERA. - REQUISITOS DE LOS ASPIRANTES.\n3.1. Para poder participar en los procesos selectivos, los aspirantes deberán reunir los requisitos que a continuación se indican, de acuerdo con las condiciones generales de capacidad que, para el ingreso al servicio de la Administración Local, establecen las disposiciones vigentes:\na. Tener la nacionalidad española, sin perjuicio de la posibilidad de participación de las personas de nacionalidad de otros Estados, de acuerdo con lo establecido en el artículo 57 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el Texto Refundido del Estatuto Básico del Empleado Público, con el alcance y efectos en él previstos.\nb. Poseer la capacidad funcional para el desempeño de las tareas.\nc. Tener cumplidos dieciséis años y no exceder, en su caso, de la edad máxima de jubilación forzosa.\nSólo por ley podrá establecerse otra edad máxima, distinta de la edad de jubilación forzosa, para el acceso al empleo público.\nd. No haber sido separado mediante expediente disciplinario del servicio de cualquiera de las Administraciones Públicas o de los órganos constitucionales o estatutarios de las Comunidades Autónomas, ni hallarse en inhabilitación absoluta o especial para empleos o cargos públicos por resolución judicial, para el acceso al cuerpo o escala de funcionario, o para ejercer funciones similares a las que desempeñaban en el caso del personal laboral, en el que hubiese sido separado o inhabilitado. En el caso de ser nacional de otro Estado, no hallarse inhabilitado o en situación equivalente ni haber sido sometido a sanción disciplinaria o equivalente que impida, en su Estado, en los mismos términos el acceso al empleo público.\ne. Poseer la titulación exigida o en condiciones de obtenerla en la fecha de expiración del plazo de admisión de instancias.\nEstar en posesión de Título Universitario Oficial de Licenciado/a en Documentación, Licenciado/a en Historia, o Grados equivalentes.\nf. Haber abonado la tasa correspondiente.\n3.2. Quien se encuentre en condiciones de obtener el Título habilitante para el acceso antes de que termine el plazo de presentación de instancias, deberá presentar Certificado acreditativo de haber superado los estudios conducentes a la obtención del mismo y del abono de los derechos de su expedición.\n3.3. A efectos de equivalencia de titulación, sólo se admitirán las establecidas por el Ministerio de Educación y Formación Profesional con carácter general (títulos oficiales y extranjeros debidamente legalizados y homologados), debiendo citarse por el/la aspirante, en el caso de equivalencia de titulación, la disposición en la que se establece la misma y, en su caso, el B.O.E en que se publica.\n3.4. En el de titulaciones obtenidas en el extranjero se deberá estar en posesión de la correspondiente convalidación o de la credencial que acredite, en su caso, la homologación del correspondiente certificado de equivalencia conforme a la normativa que resulte de aplicación a tal efecto. Este requisito no será de aplicación a los aspirantes que hubieran obtenido el reconocimiento de su cualificación profesional, en el ámbito de las profesiones reguladas, al amparo de las disposiciones de derecho comunitario.\n3.5. Todos estos requisitos deberán poseerse como fecha límite el último día del plazo de presentación de instancias y deberán mantenerse a la fecha del nombramiento como personal funcionario.\nCódigo Seguro De Verificación   UXPMJEsKMf93Zz5xWJJxnA==   Estado   Fecha y hora Maria Carmen Simon Nicolas   02/12/2026 10:45:48 Joaquin Sanchez Baco   02/12/2026 09:15:12 Observaciones   Página   6/24 Url De Verificación Normativa   Este informe tiene carácter de copia electrónica auténtica con validez y eficacia administrativa de ORIGINAL (art. 27 Ley 39/2015).\nAYUNTAMIENTO DE MARCHENA RECURSOS HUMANOS GENERALES",
+  "requisitos_generales": null,
+  "sin_texto": false,
+  "sistema": "Concurso-oposición",
+  "tipo": "Acceso libre",
+  "titulacion": "Licenciado/a Documentación, Licenciado/a en Historia, o Grados",
+  "titulo_oficial": "Bases de la convocatoria para la provisión, en turno libre, de una plaza de Responsable de Archivo y Biblioteca, vacante en la plantilla de personal funcionario (OEP 2025)",
+  "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-provision-en-turno-libre-de-una-plaza-de-Responsable-de-Archivo-y-Biblioteca-vacante-en-la-plantilla-de-personal-funcionario-OEP-2025/",
+  "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1796774452376-final-107055e6.pdf",
+  "v": 10
+ },
+ "BOP-SE-2026-236029": {
+  "ambito": "Provincia de Sevilla",
+  "bop_num": 236,
+  "categoria": "ayuntamiento",
+  "denominacion": "Oficial de Fontanería",
+  "fecha_publicacion": "2026-12-09",
+  "fuente": "BOP",
+  "grupo": "C2",
+  "id": "BOP-SE-2026-236029",
+  "localidad": "San Juan de Aznalfarache",
+  "ocr": false,
+  "organismo": "Ayuntamiento de San Juan de Aznalfarache",
+  "orig": {
+   "anunciante": "San Juan de Aznalfarache",
+   "cve": "BOP-SE-2026-236029",
+   "fecha": "2026-12-09",
+   "titulo": "Bases específicas de la convocatoria para la provisión, en turno libre, de una plaza de Oficial de Fontanería, vacante en la plantilla de personal laboral (OEP 2023)",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-especificas-de-la-convocatoria-para-la-provision-en-turno-libre-de-una-plaza-de-Oficial-de-Fontaneria-vacante-en-la-plantilla-de-personal-laboral-OEP-2023/"
+  },
+  "personal": "Laboral",
+  "plazas": 1,
+  "plazo": {
+   "boletin": "BOP",
+   "frase": "plazo improrrogable de diez días hábiles, contados a partir del día siguiente al de la publicación de la resolución en el Boletín Oficial de la Provincia, para subsanar los defectos que hayan motivado la exclusión o la omisión.",
+   "n": 10,
+   "tipo": "habiles"
+  },
+  "requisitos": "TERCERA. - REQUISITOS DE ADMISIÓN DE LOS ASPIRANTES Para ser admitidos a la realización de las pruebas selectivas, los aspirantes deberán reunir los siguientes requisitos el último día del plazo de presentación de solicitudes y mantenerlos hasta la formalización del correspondiente contrato de trabajo:\n•   a) Nacionalidad: Tener la nacionalidad española o encontrarse en alguno de los supuestos previstos en el artículo 57 del Texto Refundido de la Ley del Estatuto Básico del Empleado Público respecto al acceso al empleo público de nacionales de otros Estados.\n•   b) Capacidad: Poseer la capacidad funcional necesaria para el desempeño de las tareas propias del puesto.\n•   c) Edad: Tener cumplidos dieciséis (16) años y no exceder de la edad máxima de jubilación forzosa legalmente establecida\n•   d) Habilitación: No haber sido separado mediante expediente disciplinario del servicio de cualquiera de las Administraciones Públicas o de los órganos constitucionales o estatutarios de las Comunidades Autónomas, ni hallarse en inhabilitación absoluta o especial para empleos o cargos públicos por resolución judicial. En el caso de nacionales de otros Estados, no hallarse inhabilitado o en situación equivalente, ni haber sido sometido a sanción disciplinaria o equivalente que impida en su Estado, en los mismos términos, el acceso al empleo público.\n•   e) Titulación: Estar en posesión del título de Graduado en educación secundaria obligatoria, Graduado Escolar acompañado del Certificado de Profesionalidad de Fontanería (Nivel 2), FP I o Grado Medio de FP en especialidades de la familia de Instalación y Mantenimiento o Edificación y obra civil o equivalente.\nEn caso de titulaciones obtenidas en el extranjero, se deberá aportar la correspondiente credencial de homologación o el certificado de equivalencia expedido por el ministerio competente.\n▪   f) Méritos En su caso, documentos que acrediten los méritos de baremación correspondientes a lo dispuesto con la Base Séptima.\nLos requisitos establecidos en las presentes Bases deberán cumplirse el último día del plazo de presentación de solicitudes y mantenerse durante todo el proceso selectivo.\nEl aspirante propuesto para su contratación deberá someterse a un reconocimiento médico previo por los servicios competentes para acreditar el cumplimiento del requisito recogido en el apartado b).",
+  "requisitos_generales": null,
+  "sin_texto": false,
+  "sistema": "Concurso-oposición",
+  "tipo": "Acceso libre",
+  "titulacion": "Estar en posesión del título de Graduado en educación secundaria",
+  "titulo_oficial": "Bases específicas de la convocatoria para la provisión, en turno libre, de una plaza de Oficial de Fontanería, vacante en la plantilla de personal laboral (OEP 2023)",
+  "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-especificas-de-la-convocatoria-para-la-provision-en-turno-libre-de-una-plaza-de-Oficial-de-Fontaneria-vacante-en-la-plantilla-de-personal-laboral-OEP-2023/",
+  "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1796774475761-final-44b568bb.pdf",
+  "v": 10
+ },
+ "BOP-SE-2026-236030": {
+  "ambito": "Provincia de Sevilla",
+  "bop_num": 236,
+  "categoria": "ayuntamiento",
+  "denominacion": "Peón de Obras/Mantenimiento",
+  "fecha_publicacion": "2026-12-09",
+  "fuente": "BOP",
+  "grupo": "AP",
+  "id": "BOP-SE-2026-236030",
+  "localidad": "San Juan de Aznalfarache",
+  "ocr": false,
+  "organismo": "Ayuntamiento de San Juan de Aznalfarache",
+  "orig": {
+   "anunciante": "San Juan de Aznalfarache",
+   "cve": "BOP-SE-2026-236030",
+   "fecha": "2026-12-09",
+   "titulo": "Bases específicas de la convocatoria para la provisión, en turno libre, de tres plazas de Peón de Obras/Mantenimiento, vacantes en la plantilla de personal laboral (OEP 2023 y 2025)",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-especificas-de-la-convocatoria-para-la-provision-en-turno-libre-de-tres-plazas-de-Peon-de-Obras-Mantenimiento-vacantes-en-la-plantilla-de-personal-laboral-OEP-2023-y-2025/"
+  },
+  "personal": "Laboral",
+  "plazas": 3,
+  "plazo": {
+   "boletin": "BOP",
+   "frase": "plazo improrrogable de diez días hábiles, contados a partir del día siguiente al de la publicación de la resolución en el Boletín Oficial de la Provincia, para subsanar los defectos que hayan motivado la exclusión o la omisión.",
+   "n": 10,
+   "tipo": "habiles"
+  },
+  "requisitos": "TERCERA. - REQUISITOS DE ADMISIÓN DE LOS ASPIRANTES Para ser admitidos a la realización de las pruebas selectivas, los aspirantes deberán reunir los siguientes requisitos el último día del plazo de presentación de solicitudes y mantenerlos hasta la formalización del correspondiente contrato de trabajo:\n▪   a) Nacionalidad: Tener la nacionalidad española o encontrarse en alguno de los supuestos previstos en el artículo 57 del Texto Refundido de la Ley del Estatuto Básico del Empleado Público respecto al acceso al empleo público de nacionales de otros Estados.\n▪   b) Capacidad: Poseer la capacidad funcional necesaria para el desempeño de las tareas propias del puesto.\n▪   c) Edad: Tener cumplidos dieciséis (16) años y no exceder de la edad máxima de jubilación forzosa legalmente establecida ▪   d) Habilitación: No haber sido separado mediante expediente disciplinario del servicio de cualquiera de las Administraciones Públicas o de los órganos constitucionales o estatutarios de las Comunidades Autónomas, ni hallarse en inhabilitación absoluta o especial para empleos o cargos públicos por resolución judicial. En el caso de nacionales de otros Estados, no hallarse inhabilitado o en situación equivalente, ni haber sido sometido a sanción disciplinaria o equivalente que impida en su Estado, en los mismos términos, el acceso al empleo público.\n▪   e) Titulación: De conformidad con lo establecido en la Disposición Adicional Sexta del Texto Refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por Real Decreto Legislativo 5/2015, de 30 de octubre, no se exige estar en posesión de ninguna titulación académica de las previstas en el sistema educativo.\n▪   f) Méritos En su caso, documentos que acrediten los méritos de baremación correspondientes a lo dispuesto con la Base Séptima.\nLos requisitos establecidos en las presentes Bases deberán cumplirse el último día del plazo de presentación de solicitudes y mantenerse durante todo el proceso selectivo.\nEl aspirante propuesto para su contratación deberá someterse a un reconocimiento médico previo por los servicios competentes para acreditar el cumplimiento del requisito recogido en el apartado b).",
+  "requisitos_generales": null,
+  "sin_texto": false,
+  "sistema": "Concurso-oposición",
+  "tipo": "Acceso libre",
+  "titulacion": null,
+  "titulo_oficial": "Bases específicas de la convocatoria para la provisión, en turno libre, de tres plazas de Peón de Obras/Mantenimiento, vacantes en la plantilla de personal laboral (OEP 2023 y 2025)",
+  "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-especificas-de-la-convocatoria-para-la-provision-en-turno-libre-de-tres-plazas-de-Peon-de-Obras-Mantenimiento-vacantes-en-la-plantilla-de-personal-laboral-OEP-2023-y-2025/",
+  "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1796774477828-final-2662cf49.pdf",
+  "v": 10
+ },
+ "BOP-SE-2026-236031": {
+  "ambito": "Provincia de Sevilla",
+  "bop_num": 236,
+  "categoria": "ayuntamiento",
+  "denominacion": "Técnico Medio de Recursos Humanos",
+  "fecha_publicacion": "2026-12-09",
+  "fuente": "BOP",
+  "grupo": "C1",
+  "id": "BOP-SE-2026-236031",
+  "localidad": "San Juan de Aznalfarache",
+  "ocr": false,
+  "organismo": "Ayuntamiento de San Juan de Aznalfarache",
+  "orig": {
+   "anunciante": "San Juan de Aznalfarache",
+   "cve": "BOP-SE-2026-236031",
+   "fecha": "2026-12-09",
+   "titulo": "Bases específicas de la convocatoria para la provisión, por promoción interna, de una plaza de Técnico Medio de Recursos Humanos, vacante en la plantilla de personal funcionario (OEP 2023)",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-especificas-de-la-convocatoria-para-la-provision-por-promocion-interna-de-una-plaza-de-Tecnico-Medio-de-Recursos-Humanos-vacante-en-la-plantilla-de-personal-funcionario-OEP-2023/"
+  },
+  "personal": "Funcionario",
+  "plazas": 1,
+  "plazo": null,
+  "requisitos": "TERCERA. - REQUISITOS DE ADMISIÓN DE LOS ASPIRANTES Para ser admitidos a la realización de las pruebas selectivas, los aspirantes deberán reunir los siguientes requisitos el último día del plazo de presentación de solicitudes y mantenerlos hasta la formalización de la correspondiente toma de posesión como funcionario de carrera:\n•   a) Nacionalidad: Tener la nacionalidad española o encontrarse en alguno de los supuestos previstos en el artículo 57 del Texto Refundido de la Ley del Estatuto Básico del Empleado Público respecto al acceso al empleo público de nacionales de otros Estados.\n•   b) Capacidad: Poseer la capacidad funcional necesaria para el desempeño de las tareas propias del puesto.\n•   c) Edad: Tener cumplidos dieciséis (16) años y no exceder de la edad máxima de jubilación forzosa legalmente establecida.\n•   d) Habilitación: No haber sido separado mediante expediente disciplinario del servicio de cualquiera de las Administraciones Públicas o de los órganos constitucionales o estatutarios de las Comunidades Autónomas, ni hallarse inhabilitación absoluta o especial para empleos o cargos públicos por resolución judicial. En el caso de nacionales de otros Estados, no hallarse inhabilitado o en situación equivalente, ni haber sido sometido a sanción disciplinaria o equivalente que impida en su Estado, en los mismos términos, el acceso al empleo público.\ne) Titulación: Estar en posesión del título de Grado Universitario, en Derecho, Relaciones Laborales, Ciencias del Trabajo, Psicología, o Administración y Dirección de Empresas. O equivalente.\nEn caso de titulaciones obtenidas en el extranjero, se deberá aportar la correspondiente credencial de homologación o el certificado de equivalencia expedido por el ministerio competente.\n•   f) Requisitos específicos de promoción interna:\n• Pertenecer a la plantilla del personal del Excmo. Ayuntamiento de San Juan de Aznalfarache con la condición de personal laboral fijo o personal funcionario de carrera en los términos establecidos en la Disposición Transitoria Segunda del TRLEBEP.\n• Ostentar la categoría profesional de Administrativo/a (Grupo C, Subgrupo C1).\n• Hallarse en situación administrativa de servicio activo o en cualquier otra situación que legalmente contemple el derecho a la promoción interna.\n• Acreditar un periodo mínimo de dos años de servicios efectivos prestados en la citada categoría profesional de Administrativo/a (Grupo C Subgrupo C-1) en este Excmo. Ayuntamiento.\n•   g) Méritos: En su caso, documentos que acrediten los méritos de baremación correspondientes a lo dispuesto con la Base Séptima.\nLos requisitos establecidos en las presentes Bases deberán cumplirse el último día del plazo de presentación de solicitudes y mantenerse durante todo el proceso selectivo.\nEl aspirante propuesto para su nombramiento deberá someterse a un reconocimiento médico previo por los servicios competentes para acreditar el cumplimiento del requisito recogido en el apartado b).",
+  "requisitos_generales": null,
+  "sin_texto": false,
+  "sistema": "Concurso-oposición",
+  "tipo": "Promoción interna",
+  "titulacion": "Estar en posesión del título de Grado Universitario, en Derecho,",
+  "titulo_oficial": "Bases específicas de la convocatoria para la provisión, por promoción interna, de una plaza de Técnico Medio de Recursos Humanos, vacante en la plantilla de personal funcionario (OEP 2023)",
+  "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-especificas-de-la-convocatoria-para-la-provision-por-promocion-interna-de-una-plaza-de-Tecnico-Medio-de-Recursos-Humanos-vacante-en-la-plantilla-de-personal-funcionario-OEP-2023/",
+  "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1796774479737-final-4e1dd5a7.pdf",
+  "v": 10
+ },
+ "BOP-SE-2026-236032": {
+  "ambito": "Provincia de Sevilla",
+  "bop_num": 236,
+  "categoria": "ayuntamiento",
+  "denominacion": "Administrativo",
+  "fecha_publicacion": "2026-12-09",
+  "fuente": "BOP",
+  "grupo": "C1",
+  "id": "BOP-SE-2026-236032",
+  "localidad": "San Juan de Aznalfarache",
+  "ocr": false,
+  "organismo": "Ayuntamiento de San Juan de Aznalfarache",
+  "orig": {
+   "anunciante": "San Juan de Aznalfarache",
+   "cve": "BOP-SE-2026-236032",
+   "fecha": "2026-12-09",
+   "titulo": "Bases específicas de la convocatoria para la provisión, por promoción interna, de seis plazas de Administrativo, vacantes en la plantilla de personal funcionario (OEP 2023 y 2025)",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-especificas-de-la-convocatoria-para-la-provision-por-promocion-interna-de-seis-plazas-de-Administrativo-vacantes-en-la-plantilla-de-personal-funcionario-OEP-2023-y-2025/"
+  },
+  "personal": "Funcionario",
+  "plazas": 6,
+  "plazo": {
+   "boletin": "BOP",
+   "frase": "plazo improrrogable de diez días hábiles, contados a partir del día siguiente al de la publicación de la resolución en el Boletín Oficial de la Provincia, para subsanar los defectos que hayan motivado la exclusión o la omisión.",
+   "n": 10,
+   "tipo": "habiles"
+  },
+  "requisitos": "TERCERA. - REQUISITOS DE ADMISIÓN DE LOS ASPIRANTES Para ser admitidos/as a la realización de las pruebas selectivas, los/as aspirantes deberán reunir los siguientes requisitos el último día del plazo de presentación de solicitudes y mantenerlos hasta la correspondiente toma de posesión:\na) Nacionalidad: Tener la nacionalidad española o encontrarse en alguno de los supuestos previstos en el artículo 57 del Texto Refundido de la Ley del Estatuto Básico del Empleado Público respecto al acceso al empleo público de nacionales de otros Estados.\nb) Capacidad: Poseer la capacidad funcional necesaria para el desempeño de las tareas propias del puesto.\nc) Edad: Tener cumplidos dieciséis (16) años y no exceder de la edad máxima de jubilación forzosa legalmente establecida.\nd) Habilitación: No haber sido separado mediante expediente disciplinario del servicio de cualquiera de las Administraciones Públicas o de los órganos constitucionales o estatutarios de las Comunidades Autónomas, ni hallarse en inhabilitación absoluta o especial para empleos o cargos públicos por resolución judicial. En el caso de nacionales de otros Estados, no hallarse inhabilitado o en situación equivalente, ni haber sido sometido a sanción disciplinaria o equivalente que impida en su Estado, en los mismos términos, el acceso al empleo público.\ne) Titulación: Estar en posesión o en condiciones de obtener, a fecha de finalización de solicitudes, del título de Bachiller o equivalente.\nf) Requisitos específicos de promoción interna:\n1. Pertenecer a la plantilla del personal del Excmo. Ayuntamiento de San Juan de Aznalfarache, perteneciendo a la Escala de Administración General y Grupo de Clasificación C2, de conformidad con el artículo 76 del Texto Refundido de la Ley del Estatuto Básico del Empleado Público aprobado por el Real Decreto Legislativo 5/2015, de 30 de octubre.\n2. Hallarse en situación administrativa de servicio activo o en cualquier otra situación que legalmente contemple el derecho a la promoción interna.\n3. Acreditar un periodo mínimo de dos años de servicios efectivos prestados como personal funcionario o personal laboral fijo, según lo dispuesto en el artículo 18.2 del Texto Refundido de la Ley del Estatuto Básico del Empleado Público aprobado por el Real Decreto Legislativo 5/2015, de 30 de octubre, en relación con el artículo 76 del Reglamento General de Ingreso del Personal al Servicio de la Administración General del Estado y de Provisión de Puestos de Trabajo y Promoción Profesional de los Funcionarios Civiles de la Administración General del Estado aprobado por el Real Decreto 364/1995, de 10 de marzo.\ng) Méritos En su caso, documentos que acrediten los méritos de   baremación correspondientes a lo dispuesto con la Base Séptima.\nLos requisitos establecidos en las presentes Bases deberán cumplirse el último día del plazo de presentación de solicitudes y mantenerse durante todo el proceso selectivo.",
+  "requisitos_generales": null,
+  "sin_texto": false,
+  "sistema": "Concurso-oposición",
+  "tipo": "Promoción interna",
+  "titulacion": null,
+  "titulo_oficial": "Bases específicas de la convocatoria para la provisión, por promoción interna, de seis plazas de Administrativo, vacantes en la plantilla de personal funcionario (OEP 2023 y 2025)",
+  "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-especificas-de-la-convocatoria-para-la-provision-por-promocion-interna-de-seis-plazas-de-Administrativo-vacantes-en-la-plantilla-de-personal-funcionario-OEP-2023-y-2025/",
+  "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1796774481559-final-5a161edb.pdf",
+  "v": 10
+ },
+ "BOP-SE-2026-236033": {
+  "ambito": "Provincia de Sevilla",
+  "bop_num": 236,
+  "categoria": "ayuntamiento",
+  "denominacion": "Encargado General",
+  "fecha_publicacion": "2026-12-09",
+  "fuente": "BOP",
+  "grupo": null,
+  "id": "BOP-SE-2026-236033",
+  "localidad": "San Juan de Aznalfarache",
+  "ocr": false,
+  "organismo": "Ayuntamiento de San Juan de Aznalfarache",
+  "orig": {
+   "anunciante": "San Juan de Aznalfarache",
+   "cve": "BOP-SE-2026-236033",
+   "fecha": "2026-12-09",
+   "titulo": "Bases específicas de la convocatoria para la provisión, por promoción interna, de una plaza de Encargado General, vacante en la plantilla de personal laboral (OEP 2023)",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-especificas-de-la-convocatoria-para-la-provision-por-promocion-interna-de-una-plaza-de-Encargado-General-vacante-en-la-plantilla-de-personal-laboral-OEP-2023/"
+  },
+  "personal": "Laboral",
+  "plazas": 1,
+  "plazo": {
+   "boletin": "BOP",
+   "frase": "plazo improrrogable de diez días hábiles, contados a partir del día siguiente al de la publicación de la resolución en el Boletín Oficial de la Provincia, para subsanar los defectos que hayan motivado la exclusión o la omisión.",
+   "n": 10,
+   "tipo": "habiles"
+  },
+  "requisitos": "TERCERA. - REQUISITOS DE ADMISIÓN DE LOS ASPIRANTES Para ser admitidos a la realización de las pruebas selectivas, los aspirantes deberán reunir los siguientes requisitos el último día del plazo de presentación de solicitudes y mantenerlos hasta la formalización del correspondiente contrato de trabajo:\n•   a) Nacionalidad: Tener la nacionalidad española o encontrarse en alguno de los supuestos previstos en el artículo 57 del Texto Refundido de la Ley del Estatuto Básico del Empleado Público respecto al acceso al empleo público de nacionales de otros Estados.\n•   b) Capacidad: Poseer la capacidad funcional necesaria para el desempeño de las tareas propias del puesto.\n•   c) Edad: Tener cumplidos dieciséis (16) años y no exceder de la edad máxima de jubilación forzosa legalmente establecida\n•   d) Habilitación: No haber sido separado mediante expediente disciplinario del servicio de cualquiera de las Administraciones Públicas o de los órganos constitucionales o estatutarios de las Comunidades Autónomas, ni hallarse en inhabilitación absoluta o especial para empleos o cargos públicos por resolución judicial. En el caso de nacionales de otros Estados, no hallarse inhabilitado o en situación equivalente, ni haber sido sometido a sanción disciplinaria o equivalente que impida en su Estado, en los mismos términos, el acceso al empleo público.\n•   e) Titulación:    Estar en posesión del título de Graduado en educación secundaria obligatoria, Graduado Escolar, FP I, Grado Medio de FP o equivalente. En caso de titulaciones obtenidas en el extranjero, se deberá aportar la correspondiente credencial de homologación o el certificado de equivalencia expedido por el ministerio competente.\n•   f) Requisitos específicos de promoción interna:\n1. Pertenecer a la plantilla del personal del Excmo. Ayuntamiento de San Juan de Aznalfarache con la condición de personal laboral fijo.\n2. Hallarse en situación administrativa de servicio activo o en cualquier otra situación que legalmente contemple el derecho a la promoción interna.\n3. Acreditar un periodo mínimo de dos años de servicios efectivos prestados en el Área y/o Servicio respectivo, ostentando la categoría profesional laboral inmediatamente inferior a la de la plaza objeto de la presente convocatoria (Grupo Profesional inmediatamente inferior y mismo Grupo funcional y Área en la Relación de Puestos de Trabajo) incluidos los comprendidos en la atribución temporal de funciones.\n▪   g) Méritos En su caso, documentos que acrediten los méritos de baremación correspondientes a lo dispuesto con la Base Séptima.\nLos requisitos establecidos en las presentes Bases deberán cumplirse el último día del plazo de presentación de solicitudes y mantenerse durante todo el proceso selectivo.\nEl aspirante propuesto para su contratación deberá someterse a un reconocimiento médico previo por los servicios competentes para acreditar el cumplimiento del requisito recogido en el apartado b).",
+  "requisitos_generales": null,
+  "sin_texto": false,
+  "sistema": "Concurso-oposición",
+  "tipo": "Promoción interna",
+  "titulacion": "Estar en posesión del título de Graduado en educación",
+  "titulo_oficial": "Bases específicas de la convocatoria para la provisión, por promoción interna, de una plaza de Encargado General, vacante en la plantilla de personal laboral (OEP 2023)",
+  "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-especificas-de-la-convocatoria-para-la-provision-por-promocion-interna-de-una-plaza-de-Encargado-General-vacante-en-la-plantilla-de-personal-laboral-OEP-2023/",
+  "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1796774483427-final-95caec9.pdf",
+  "v": 10
+ },
+ "BOP-SE-2026-236034": {
+  "ambito": "Provincia de Sevilla",
+  "bop_num": 236,
+  "categoria": "ayuntamiento",
+  "denominacion": "Oficial de Servicios Especialistas",
+  "fecha_publicacion": "2026-12-09",
+  "fuente": "BOP",
+  "grupo": "C2",
+  "id": "BOP-SE-2026-236034",
+  "localidad": "San Juan de Aznalfarache",
+  "ocr": false,
+  "organismo": "Ayuntamiento de San Juan de Aznalfarache",
+  "orig": {
+   "anunciante": "San Juan de Aznalfarache",
+   "cve": "BOP-SE-2026-236034",
+   "fecha": "2026-12-09",
+   "titulo": "Bases específicas de la convocatoria para la provisión, por promoción interna, de cuatro plazas de Oficial de Servicios Especialistas, vacantes en la plantilla de personal laboral (OEP 2023 y 2025)",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-especificas-de-la-convocatoria-para-la-provision-por-promocion-interna-de-cuatro-plazas-de-Oficial-de-Servicios-Especialistas-vacantes-en-la-plantilla-de-personal-laboral-OEP-2023-y-2025/"
+  },
+  "personal": "Laboral",
+  "plazas": 4,
+  "plazo": {
+   "boletin": "BOP",
+   "frase": "plazo improrrogable de diez días hábiles, contados a partir del día siguiente al de la publicación de la resolución en el Boletín Oficial de la Provincia, para subsanar los defectos que hayan motivado la exclusión o la omisión.",
+   "n": 10,
+   "tipo": "habiles"
+  },
+  "requisitos": "TERCERA. - REQUISITOS DE ADMISIÓN DE LOS ASPIRANTES Para ser admitidos a la realización de las pruebas selectivas, los aspirantes deberán reunir los siguientes requisitos el último día del plazo de presentación de solicitudes y mantenerlos hasta la formalización del correspondiente contrato de trabajo:\n•   a) Nacionalidad: Tener la nacionalidad española o encontrarse en alguno de los supuestos previstos en el artículo 57 del Texto Refundido de la Ley del Estatuto Básico del Empleado Público respecto al acceso al empleo público de nacionales de otros Estados.\n•   b) Capacidad: Poseer la capacidad funcional necesaria para el desempeño de las tareas propias del puesto.\n•   c) Edad: Tener cumplidos dieciséis (16) años y no exceder de la edad máxima de jubilación forzosa legalmente establecida\n•   d) Habilitación: No haber sido separado mediante expediente disciplinario del servicio de cualquiera de las Administraciones Públicas o de los órganos constitucionales o estatutarios de las Comunidades Autónomas, ni hallarse en inhabilitación absoluta o especial para empleos o cargos públicos por resolución judicial. En el caso de nacionales de otros Estados, no hallarse inhabilitado o en situación equivalente, ni haber sido sometido a sanción disciplinaria o equivalente que impida en su Estado, en los mismos términos, el acceso al empleo público.\n•   e) Titulación: Estar en posesión del título de Graduado en educación secundaria obligatoria, Graduado Escolar, FP I, Grado Medio de FP o equivalente. En caso de titulaciones obtenidas en el extranjero, se deberá aportar la correspondiente credencial de homologación o el certificado de equivalencia expedido por el ministerio competente.\n•   f) Requisitos específicos de promoción interna:\n1. Pertenecer a la plantilla del personal del Excmo. Ayuntamiento de San Juan de Aznalfarache con la condición de personal laboral fijo.\n2. Hallarse en situación administrativa de servicio activo o en cualquier otra situación que legalmente contemple el derecho a la promoción interna.\n3. Acreditar un periodo mínimo de dos años de servicios efectivos prestados en el Área y/o Servicio respectivo, ostentando la categoría profesional laboral inmediatamente inferior a la de la plaza objeto de la presente convocatoria. (Grupo Profesional inmediatamente inferior y mismo Grupo funcional y Área en la Relación de Puestos de Trabajo).\n4. g) Méritos En su caso, documentos que acrediten los méritos de baremación correspondientes a lo dispuesto con la Base Séptima.\nLos requisitos establecidos en las presentes Bases deberán cumplirse el último día del plazo de presentación de solicitudes y mantenerse durante todo el proceso selectivo.\nEl aspirante propuesto para su contratación deberá someterse a un reconocimiento médico previo por los servicios competentes para acreditar el cumplimiento del requisito recogido en el apartado b).",
+  "requisitos_generales": null,
+  "sin_texto": false,
+  "sistema": "Concurso-oposición",
+  "tipo": "Promoción interna",
+  "titulacion": "Estar en posesión del título de Graduado en educación secundaria",
+  "titulo_oficial": "Bases específicas de la convocatoria para la provisión, por promoción interna, de cuatro plazas de Oficial de Servicios Especialistas, vacantes en la plantilla de personal laboral (OEP 2023 y 2025)",
+  "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-especificas-de-la-convocatoria-para-la-provision-por-promocion-interna-de-cuatro-plazas-de-Oficial-de-Servicios-Especialistas-vacantes-en-la-plantilla-de-personal-laboral-OEP-2023-y-2025/",
+  "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1796774485298-final-658266d6.pdf",
   "v": 10
  }
 }
