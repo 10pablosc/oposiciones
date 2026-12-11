@@ -1,6 +1,37 @@
 [
  {
   "ambito": "Estado (ámbito nacional)",
+  "coincide_con": "BOE-A-2026-25504",
+  "denominacion": "TITULADOS DE ESCUELAS TÉCNICAS DE GRADO MEDIO - Titulados de Escuelas Técnicas de Grado Medio de Organismos del Ministerio de Transportes, Movilidad y Agenda Urbana, especialidad Seguridad e Interoperabilidad Ferroviaria",
+  "detalle": {
+   "boe": [
+    "BOE-A-2026-25504"
+   ],
+   "boja": [],
+   "bop": false,
+   "campos": {
+    "Tipo de personal": "PERSONAL FUNCIONARIO",
+    "Tipo de vía": "INGRESO LIBRE",
+    "Titulación": "Diplomado Universitario, Ingeniero Técnico, Arquitecto Técnico o Grado",
+    "Ámbito geográfico": "NACIONAL",
+    "Órgano convocante": "Ministerio de Transportes y Movilidad Sostenible"
+   },
+   "web": "https://www.transportes.gob.es/informacion-para-el-ciudadano/empleo-publico/procesos-selectivos/convocatorias-2026/personal-funcionario"
+  },
+  "fin": "08/01/2027",
+  "organo": "Ministerio de Transportes y Movilidad Sostenible",
+  "plazas": "22 plazas",
+  "publicada": {
+   "texto": "BOE-A-2026-25504",
+   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25504"
+  },
+  "ref": "223597",
+  "titulacion": "Diplomado Universitario, Ingeniero Técnico, Arquitecto Técnico o Grado",
+  "ubicacion": "NACIONAL",
+  "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223597&selectorServicio=bolsa_empleo"
+ },
+ {
+  "ambito": "Estado (ámbito nacional)",
   "coincide_con": "BOE-A-2026-25303",
   "denominacion": "ASTRÓNOMOS",
   "detalle": {
@@ -1778,7 +1809,7 @@
    },
    "web": "https://www.defensa.gob.es/portalservicios/"
   },
-  "fin": "30/12/2026",
+  "fin": "04/01/2027",
   "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
   "organo": "Ministerio de Defensa",
   "plazas": "8 plazas",
@@ -4095,105 +4126,6 @@
   "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223201&selectorServicio=bolsa_empleo"
  },
  {
-  "ambito": "Estado (ámbito nacional)",
-  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23546",
-  "coincide_con": null,
-  "denominacion": "TÉCNICO/A SUPERIOR - Técnico/a Superior Oficios, Jefe/a de Taller y Encargado/a.",
-  "detalle": {
-   "boe": [
-    "BOE-A-2026-23546"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "PROMOCIÓN INTERNA",
-    "Titulación": "Bachiller o Formación Profesional de Grado Superior",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA.html"
-  },
-  "fin": "09/12/2026",
-  "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-  "organo": "Ministerio de Sanidad",
-  "plazas": "3 plazas",
-  "publicada": {
-   "texto": "BOE-A-2026-23546",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23546"
-  },
-  "ref": "223181",
-  "titulacion": "Bachiller o Formación Profesional de Grado Superior",
-  "ubicacion": "NACIONAL",
-  "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223181&selectorServicio=bolsa_empleo"
- },
- {
-  "ambito": "Estado (ámbito nacional)",
-  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23546",
-  "coincide_con": null,
-  "denominacion": "TÉCNICO/A SUPERIOR - Técnico/a Superior Oficios, Jefe/a de Taller y Encargado/a.",
-  "detalle": {
-   "boe": [
-    "BOE-A-2026-23546"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Bachiller o Formación Profesional de Grado Superior",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA.html"
-  },
-  "fin": "09/12/2026",
-  "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-  "organo": "Ministerio de Sanidad",
-  "plazas": "2 plazas",
-  "publicada": {
-   "texto": "BOE-A-2026-23546",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23546"
-  },
-  "ref": "223180",
-  "titulacion": "Bachiller o Formación Profesional de Grado Superior",
-  "ubicacion": "NACIONAL",
-  "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223180&selectorServicio=bolsa_empleo"
- },
- {
-  "ambito": "Estado (ámbito nacional)",
-  "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23545",
-  "coincide_con": null,
-  "denominacion": "INGENIERO SUPERIOR",
-  "detalle": {
-   "boe": [
-    "BOE-A-2026-23545"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Ingeniero Industrial",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA.html"
-  },
-  "fin": "09/12/2026",
-  "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-  "organo": "Ministerio de Sanidad",
-  "plazas": "1 plaza",
-  "publicada": {
-   "texto": "BOE-A-2026-23545",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23545"
-  },
-  "ref": "223179",
-  "titulacion": "Título de Ingeniero Industrial",
-  "ubicacion": "NACIONAL",
-  "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223179&selectorServicio=bolsa_empleo"
- },
- {
   "ambito": "Junta de Andalucía (ámbito autonómico)",
   "coincide_con": "BOJA-2026-227-37",
   "denominacion": "PERSONAL CIENTIFICO-TECNICO - Titulado/a Superior de Apoyo a la Investigación.",
@@ -4227,41 +4159,6 @@
   "titulacion": "Graduado/a en Ciencias Ambientales, o equivalente según el sistema educativo. Certificación Académica Oficial.",
   "ubicacion": "AUTONÓMICO - ANDALUCÍA",
   "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223415&selectorServicio=bolsa_empleo"
- },
- {
-  "ambito": "Junta de Andalucía (ámbito autonómico)",
-  "coincide_con": "BOJA-2026-227-31",
-  "denominacion": "MONITOR SOCIOSANITARIO",
-  "detalle": {
-   "boe": [],
-   "boja": [
-    [
-     "2026",
-     "227"
-    ]
-   ],
-   "bop": false,
-   "campos": {
-    "Comunidad Autónoma": "ANDALUCÍA",
-    "Tipo de personal": "PERSONAL LABORAL",
-    "Tipo de vía": "CONTRATACIÓN FIJA",
-    "Titulación": "Formación Profesional de Grado Superior o Bachiller o titulación equivalente",
-    "Ámbito geográfico": "AUTONÓMICO",
-    "Órgano convocante": "Consejería de Inclusión Social, Juventud, Familias e Igualdad"
-   },
-   "web": "https://www.juntadeandalucia.es/agenciadeserviciossocialesydependencia/index.php/m-la-agencia/seleccionpersonal"
-  },
-  "fin": "10/12/2026",
-  "organo": "Consejería de Inclusión Social, Juventud, Familias e Igualdad",
-  "plazas": "9 plazas",
-  "publicada": {
-   "texto": "BOJA nº 227 de 2026",
-   "url": null
-  },
-  "ref": "223414",
-  "titulacion": "Formación Profesional de Grado Superior o Bachiller o titulación equivalente",
-  "ubicacion": "AUTONÓMICO - ANDALUCÍA",
-  "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223414&selectorServicio=bolsa_empleo"
  },
  {
   "ambito": "Provincia de Sevilla (ámbito local)",

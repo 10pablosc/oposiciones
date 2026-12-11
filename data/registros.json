@@ -1,48 +1,4 @@
 {
- "BOE-A-2025-24617": {
-  "categoria": "local",
-  "denominacion": "Monitor/a de Cultura",
-  "fecha_boe": "2025-12-04",
-  "fecha_publicacion": "2025-12-04",
-  "fuente": "BOE",
-  "grupo": null,
-  "id": "BOE-A-2025-24617",
-  "localidad": "Carmona",
-  "lugares_texto": null,
-  "organismo": "Ayuntamiento de Carmona (Sevilla)",
-  "orig": {
-   "departamento": "ADMINISTRACIÓN LOCAL",
-   "epigrafe": "",
-   "fecha": "2025-12-04",
-   "id": "BOE-A-2025-24617",
-   "titulo": "Resolución de 26 de noviembre de 2025, del Ayuntamiento de Carmona (Sevilla), referente a la convocatoria para proveer una plaza.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-24617"
-  },
-  "personal": "Laboral",
-  "plazas": 1,
-  "plazo": {
-   "boletin": "BOE",
-   "frase": "plazo de presentación de solicitudes será de veinte días naturales a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
-   "n": 20,
-   "tipo": "naturales"
-  },
-  "refs_bop": [
-   {
-    "fecha": "2025-10-20",
-    "num": 201
-   }
-  ],
-  "requisitos": null,
-  "sevilla_en_texto": true,
-  "sistema": "Concurso-oposición",
-  "tipo": "Acceso libre",
-  "titulacion": null,
-  "titulo_oficial": "Resolución de 26 de noviembre de 2025, del Ayuntamiento de Carmona (Sevilla), referente a la convocatoria para proveer una plaza.",
-  "unido_a": [],
-  "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-24617",
-  "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-24617",
-  "v": 10
- },
  "BOE-A-2025-25182": {
   "categoria": "local",
   "denominacion": "Subinspector/a de Policía Local",
@@ -6040,6 +5996,7 @@
   "denominacion": "Escala de Titulados de Escuelas Técnicas de Grado Medio de Organismos del Ministerio de Transportes, Movilidad y Agenda Urbana, especialidad Seguridad e Interoperabilidad Ferroviaria",
   "fecha_boe": "2026-12-04",
   "fecha_publicacion": "2026-12-04",
+  "fin_oficial": "2027-01-08",
   "fuente": "BOE",
   "grupo": null,
   "id": "BOE-A-2026-25504",
@@ -6346,6 +6303,52 @@
   ],
   "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25882",
   "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25882",
+  "v": 10
+ },
+ "BOE-A-2026-25960": {
+  "categoria": "local",
+  "denominacion": "Peón/a de mantenimiento-oficios múltiples",
+  "fecha_boe": "2026-12-10",
+  "fecha_publicacion": "2026-12-10",
+  "fuente": "BOE",
+  "grupo": "AP",
+  "id": "BOE-A-2026-25960",
+  "localidad": "San Nicolás del Puerto",
+  "lugares_texto": null,
+  "organismo": "Ayuntamiento de San Nicolás del Puerto (Sevilla)",
+  "orig": {
+   "departamento": "ADMINISTRACIÓN LOCAL",
+   "epigrafe": "Personal funcionario y laboral",
+   "fecha": "2026-12-10",
+   "id": "BOE-A-2026-25960",
+   "titulo": "Resolución de 4 de diciembre de 2026, del Ayuntamiento de San Nicolás del Puerto (Sevilla), referente a la convocatoria para proveer varias plazas.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25960"
+  },
+  "personal": "Laboral",
+  "plazas": 2,
+  "plazo": {
+   "boletin": "BOE",
+   "frase": "plazo de presentación de solicitudes será de diez días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
+   "n": 10,
+   "tipo": "habiles"
+  },
+  "refs_bop": [
+   {
+    "fecha": "2026-11-13",
+    "num": 220
+   }
+  ],
+  "requisitos": null,
+  "sevilla_en_texto": true,
+  "sistema": "Concurso-oposición",
+  "tipo": "Acceso libre",
+  "titulacion": null,
+  "titulo_oficial": "Resolución de 4 de diciembre de 2026, del Ayuntamiento de San Nicolás del Puerto (Sevilla), referente a la convocatoria para proveer varias plazas.",
+  "unido_a": [
+   "BOP-SE-2026-220016"
+  ],
+  "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25960",
+  "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25960",
   "v": 10
  },
  "BOE-A-2026-2757": {
@@ -8890,39 +8893,6 @@
   "url_bases": "https://www.juntadeandalucia.es/boja/2026/227/25",
   "v": 10
  },
- "BOJA-2026-227-31": {
-  "ambito": "Provincia de Sevilla",
-  "categoria": "junta",
-  "denominacion": "Monitora o Monitor Sociosanitario fijos discontinuos",
-  "fecha_publicacion": "2026-11-24",
-  "fuente": "BOJA",
-  "grupo": "C1",
-  "id": "BOJA-2026-227-31",
-  "localidad": "Los Palacios y Villafranca",
-  "lugares_texto": "Los Palacios y Villafranca · también hay plazas en Cádiz y Huelva",
-  "organismo": "Agencia de Servicios Sociales y Dependencia de Andalucía",
-  "orig": {
-   "fecha": "2026-11-24",
-   "organismo_seccion": "Consejería de Servicios Sociales, Familias e Igualdad",
-   "titulo": "Resolución de 18 de noviembre de 2026, de la Dirección Gerencia de la Agencia de Servicios Sociales y Dependencia de Andalucía, por la que se anuncia convocatoria externa definitiva para la cobertura de nueve puestos de Monitora o Monitor Sociosanitario fijos discontinuos para la Jefatura de Atención Social y Sanitaria de la Agencia de Servicios Sociales y Dependencia de Andalucía.",
-   "url": "https://www.juntadeandalucia.es/boja/2026/227/31"
-  },
-  "personal": null,
-  "plazas": null,
-  "plazo": {
-   "boletin": "BOJA",
-   "frase": "plazo de diez días hábiles a contar a partir del día siguiente a la publicación de esta convocatoria en el Boletín Oficial de la Junta de Andalucía.",
-   "n": 10,
-   "tipo": "habiles"
-  },
-  "requisitos": "2. Requisitos de las personas aspirantes para su participación en este proceso selectivo.\nRNE. Tener la nacionalidad española (DNI vigente o pasaporte en vigor). También podrán participar:\n1. Las personas nacionales de los Estados miembros de la Unión Europea.\n2. El/la cónyuge de las personas con nacionalidad española y de otros Estados miembros de la Unión Europea, cualquiera que sea su nacionalidad, siempre que no estén separadas de derecho.\nAsimismo, con las mismas condiciones, podrán participar sus descendientes y de su cónyuge, que vivan a su cargo menores de veintiún años o mayores de dicha edad dependientes.",
-  "sistema": "Concurso",
-  "tipo": "Acceso libre",
-  "titulacion": "Formación Profesional de Grado Superior o Bachiller o titulación equivalente, reconocido u homologado por la Administración Educativa competente o certificado de profesionalidad de nivel 3 que acredit",
-  "titulo_oficial": "Resolución de 18 de noviembre de 2026, de la Dirección Gerencia de la Agencia de Servicios Sociales y Dependencia de Andalucía, por la que se anuncia convocatoria externa definitiva para la cobertura de nueve puestos de Monitora o Monitor Sociosanitario fijos discontinuos para la Jefatura de Atención Social y Sanitaria de la Agencia de Servicios Sociales y Dependencia de Andalucía.",
-  "url_bases": "https://www.juntadeandalucia.es/boja/2026/227/31",
-  "v": 10
- },
  "BOJA-2026-227-37": {
   "ambito": "Provincia de Sevilla",
   "categoria": "universidad",
@@ -9104,6 +9074,72 @@
   "titulacion": null,
   "titulo_oficial": "Resolución de 27 de noviembre de 2026, de la Agencia de Vivienda y Rehabilitación de Andalucía, Dirección de Administración General, por la que se da publicidad a la convocatoria para la cobertura de la Jefatura de Equipo de Supervisión Técnica de Gerencia en Servicios Centrales.",
   "url_bases": "https://www.juntadeandalucia.es/boja/2026/235/26",
+  "v": 10
+ },
+ "BOJA-2026-238-23": {
+  "ambito": "Andalucía",
+  "categoria": "junta",
+  "denominacion": "Cuerpo técnico, escala de técnicos, especialidad ayudantes de biblioteca, documentación y archivo, del Parlamento de Andalucía",
+  "fecha_publicacion": "2026-12-11",
+  "fuente": "BOJA",
+  "grupo": null,
+  "id": "BOJA-2026-238-23",
+  "localidad": "Andalucía",
+  "lugares_texto": null,
+  "organismo": "Parlamento de Andalucía.",
+  "orig": {
+   "fecha": "2026-12-11",
+   "organismo_seccion": "Parlamento de Andalucía",
+   "titulo": "Acuerdo de 25 de noviembre de 2026, de la Mesa del Parlamento de Andalucía, por el que se convocan pruebas selectivas para el ingreso, por el sistema de oposición libre, en el cuerpo técnico, escala de técnicos, especialidad ayudantes de biblioteca, documentación y archivo, del Parlamento de Andalucía.",
+   "url": "https://www.juntadeandalucia.es/boja/2026/238/23"
+  },
+  "personal": null,
+  "plazas": 3,
+  "plazo": {
+   "boletin": "BOJA",
+   "frase": "plazo de presentación de solicitudes será de veinte días hábiles, contados a partir del siguiente al de la publicación de esta convocatoria en el Boletín Oficial de la Junta de Andalucía.",
+   "n": 20,
+   "tipo": "habiles"
+  },
+  "requisitos": "2. Requisitos de los aspirantes.\n2.1. Las personas interesadas en participar en el presente proceso selectivo deberán reunir los siguientes requisitos:\n2.1.1. Nacionalidad.\nPodrán participar en el proceso selectivo:\na) Las personas con nacionalidad española.\nb) Los nacionales de los Estados miembros de la Unión Europea, del Reino de Noruega y de la República de Islandia.\nc) El cónyuge de las personas españolas y de los nacionales de otros Estados miembros de la Unión Europea, cualquiera que sea su nacionalidad, siempre que no estén separados de derecho. Asimismo, con las mismas condiciones, podrán participar los descendientes menores de veintiún años o mayores de dicha edad que vivan a expensas o estén a cargo de la persona nacional de la Unión Europea con la que tengan dicho vínculo.\nd) Las personas incluidas en el ámbito de aplicación de los tratados internacionales celebrados por la Unión Europea y ratificados por España en los que sea de aplicación la libre circulación de trabajadores.\n2.1.2. Tener cumplidos los dieciocho años de edad y no exceder de la edad máxima de jubilación forzosa.\n2.1.3. Estar en posesión o en condiciones de obtener el título universitario de diplomatura, ingeniería técnica, arquitectura técnica, grado u otro título equivalente.\nAsimismo, a estos efectos, se considera equivalente al título de diplomado o diplomada universitario el haber superado tres cursos completos de licenciatura, conforme a lo dispuesto en la disposición adicional primera del Real Decreto 1272/2003, de 10 de octubre.\nLos aspirantes con titulaciones obtenidas en el extranjero deberán acreditar que están en posesión de la correspondiente convalidación o de la credencial que acredite, en su caso, la homologación del título.\n2.1.4. Poseer la capacidad funcional para el desempeño de las tareas habituales del cuerpo técnico, escala de técnicos, especialidad ayudantes de biblioteca, documentación y archivo, del Parlamento de Andalucía.\n2.1.5. No haber sido separado, mediante expediente disciplinario, del servicio de cualquiera de las Administraciones públicas o de los órganos constitucionales o estatutarios de las comunidades autónomas, ni hallarse en inhabilitación absoluta o especial para el ejercicio de empleos o cargos públicos por resolución judicial.\nLos aspirantes que no posean la nacionalidad española no deberán hallarse inhabilitados o en situación equivalente ni haber sido sometidos a sanción disciplinaria o equivalente que impida en su Estado, en los mismos términos, el acceso al empleo público.\n2.1.6. Haber abonado los correspondientes derechos de examen en los términos previstos en el apartado 4 de la base 3.\n2.2. Los requisitos establecidos en las normas anteriores estarán referidos a la fecha de finalización del plazo de presentación de solicitudes y deberán mantenerse hasta el nombramiento como personal funcionario de carrera.\n2.3. Para la admisión en las pruebas selectivas bastará con que quienes soliciten su participación declaren en su solicitud que reúnen todos y cada uno de los requisitos exigidos, que se acreditarán en el momento y con la documentación establecidos en el apartado 1 de la base 8 de esta convocatoria.",
+  "sistema": "Oposición",
+  "tipo": "Acceso libre",
+  "titulacion": "diplomatura, ingeniería técnica, arquitectura técnica, grado u otro título equivalente",
+  "titulo_oficial": "Acuerdo de 25 de noviembre de 2026, de la Mesa del Parlamento de Andalucía, por el que se convocan pruebas selectivas para el ingreso, por el sistema de oposición libre, en el cuerpo técnico, escala de técnicos, especialidad ayudantes de biblioteca, documentación y archivo, del Parlamento de Andalucía.",
+  "url_bases": "https://www.juntadeandalucia.es/boja/2026/238/23",
+  "v": 10
+ },
+ "BOJA-2026-238-46": {
+  "ambito": "Provincia de Sevilla",
+  "categoria": "universidad",
+  "denominacion": "Un contrato de actividades científico-técnicas",
+  "fecha_publicacion": "2026-12-11",
+  "fuente": "BOJA",
+  "grupo": null,
+  "id": "BOJA-2026-238-46",
+  "localidad": "Sevilla",
+  "lugares_texto": null,
+  "organismo": "Universidad Pablo de Olavide",
+  "orig": {
+   "fecha": "2026-12-11",
+   "organismo_seccion": "Universidades",
+   "titulo": "Resolución de 3 de diciembre de 2026, de la Universidad Pablo de Olavide, por la que se establecen las bases reguladoras para la contratación laboral prevista en la Ley 14/2011, de 1 de junio, de la Ciencia, la Tecnología y la Innovación, y se convoca a concurso público un contrato de actividades científico-técnicas.",
+   "url": "https://www.juntadeandalucia.es/boja/2026/238/46"
+  },
+  "personal": "Laboral",
+  "plazas": null,
+  "plazo": {
+   "boletin": "BOJA",
+   "frase": "presentar su solicitud en los quince días siguientes a la publicación de la presente convocatoria en el Boletín Oficial de la Junta de Andalucía (BOJA).",
+   "n": 15,
+   "tipo": "habiles"
+  },
+  "requisitos": "Podrán solicitar tomar parte en la presente convocatoria las personas solicitantes que reúnan los siguientes requisitos:\n2.1.a) Ser de nacionalidad española o nacional de un Estado miembro de la Unión Europea o nacional de aquellos Estados a los que, en virtud de Tratados Internacionales celebrados por la Unión Europea y ratificados por España, sea de aplicación la libre circulación de personas trabajadoras en los términos en que ésta se halle definida en el Tratado constitutivo de la Unión Europea.\nb) También podrán participar el/la cónyuge, los/las descendientes del o de la cónyuge, de los/las españoles/las y también de los/las nacionales de otros Estados miembros de la Unión Europea, siempre que no se estén separados/as de derecho, menores de veintiún años o mayores de dicha edad que vivan a sus expensas.\nEste último beneficio será igualmente de aplicación a familiares de nacionales de otros Estados cuando así se prevea en los Tratados Internacionales celebrados por la Comunidad Europea y ratificados por España.\nc) Quienes no estando incluidos/as en los apartados anteriores se encuentren residiendo en España en situación de legalidad, siendo titulares de un documento que les habilite a residir y a poder acceder sin limitaciones al mercado laboral. En consecuencia, podrán participar quienes se encuentren en situación de residencia temporal, quienes se encuentren en situación de residencia permanente y quienes se encuentren en situación de autorización para residir y trabajar, así como los que tengan la condición de personas refugiadas.\nd) Las personas que no se encuentren en situaciones descritas en los apartados a), b) y c), podrán participar en los procesos selectivos, siempre y cuando reúnan y acrediten los requisitos mínimos establecidos en la convocatoria. No obstante, su incorporación efectiva, en el supuesto de ser seleccionadas, sólo se podrá realizar cuando obtengan la correspondiente autorización administrativa que les permita residir y trabajar en España, dentro de los plazos y términos establecidos en la base 4.\n2.2. Tener cumplidos los dieciocho años y no haber cumplido la edad de jubilación. Estas dos circunstancias deberán estar acreditadas durante todo el periodo de contratación.\n2.3. Estar en posesión de las condiciones académicas o de titulación requeridas en el Anexo II de esta resolución. La documentación deberá estar traducida al español. Los títulos conseguidos en el extranjero o en Centros Españoles no estatales, deberán estar homologados o reconocidos. Los títulos de Grado expedidos por universidades en los Estados miembros de la Unión Europea serán equivalentes, a todos los efectos, a aquellos expedidos por universidades españolas.\n2.4. No padecer enfermedad ni estar afectado/a por limitación física o psíquica que sea incompatible con el desempeño de las correspondientes funciones.\n2.5. No haber sido separado/a, mediante expediente disciplinario, del servicio de cualquiera de las Administraciones Públicas, ni hallarse inhabilitado/a para el desempeño de las correspondientes funciones. Las personas aspirantes cuya nacionalidad no sea la española deberán igualmente no estar sometidas a sanción disciplinaria o condena penal que impida, en su Estado, el acceso a la función pública.\n2.6. Las personas aspirantes que no posean la nacionalidad española deberán acreditar un conocimiento adecuado del castellano.\n2.7. Todos los requisitos anteriores deberán poseerse en el día de finalización del plazo de presentación de solicitudes y mantenerse hasta el momento de la adjudicación de los correspondientes contratos.",
+  "sistema": "Concurso",
+  "tipo": "Acceso libre",
+  "titulacion": null,
+  "titulo_oficial": "Resolución de 3 de diciembre de 2026, de la Universidad Pablo de Olavide, por la que se establecen las bases reguladoras para la contratación laboral prevista en la Ley 14/2011, de 1 de junio, de la Ciencia, la Tecnología y la Innovación, y se convoca a concurso público un contrato de actividades científico-técnicas.",
+  "url_bases": "https://www.juntadeandalucia.es/boja/2026/238/46",
   "v": 10
  },
  "BOP-SE-2026-062006": {
@@ -10998,6 +11034,17 @@
  },
  "BOP-SE-2026-220016": {
   "ambito": "Provincia de Sevilla",
+  "boe": {
+   "fecha": "2026-12-10",
+   "id": "BOE-A-2026-25960",
+   "plazo": {
+    "boletin": "BOE",
+    "frase": "plazo de presentación de solicitudes será de diez días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
+    "n": 10,
+    "tipo": "habiles"
+   },
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25960"
+  },
   "bop_num": 220,
   "categoria": "ayuntamiento",
   "denominacion": "Peón de Mantenimiento",
@@ -11328,44 +11375,6 @@
   "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795392031874-final-6c2a157c.pdf",
   "v": 10
  },
- "BOP-SE-2026-226016": {
-  "ambito": "Provincia de Sevilla",
-  "bop_num": 226,
-  "categoria": "ayuntamiento",
-  "denominacion": "Bases de la convocatoria para la contratación laboral temporal dentro del Programa de Prevención de la Exclusión Social 2026, incluido en el Plan Provincial de ",
-  "fecha_publicacion": "2026-11-23",
-  "fuente": "BOP",
-  "grupo": null,
-  "id": "BOP-SE-2026-226016",
-  "localidad": "Mairena del Alcor",
-  "ocr": false,
-  "organismo": "Ayuntamiento de Mairena del Alcor",
-  "orig": {
-   "anunciante": "Mairena del Alcor",
-   "cve": "BOP-SE-2026-226016",
-   "fecha": "2026-11-23",
-   "titulo": "Bases de la convocatoria para la contratación laboral temporal dentro del Programa de Prevención de la Exclusión Social 2026, incluido en el Plan Provincial de Cohesión Social e Igualdad 2024-2027",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-contratacion-laboral-temporal-dentro-del-Programa-de-Prevencion-de-la-Exclusion-Social-2026-incluido-en-el-Plan-Provincial-de-Cohesion-Social-e-Igualdad-2024-2027-00019/"
-  },
-  "personal": "Laboral",
-  "plazas": null,
-  "plazo": {
-   "boletin": "BOP",
-   "frase": "plazo para la presentación de solicitudes será de 10 días hábiles a partir del día siguiente de la publicación de las presentes bases en el BOP, sin perjuicio del día en que se publique en el Tablón de Anuncios del Ayuntamiento y en la web municipal.",
-   "n": 10,
-   "tipo": "habiles"
-  },
-  "requisitos": "Las personas destinatarias finales de estas subvenciones deberán cumplir los siguientes requisitos:\n-Estar empadronados en Mairena del Alcor a 1 de enero de 2026.\n- Acreditar la situación de desempleo.\n-Pertenecer a una unidad familiar en los siguientes umbrales económicos referidos al Indicador Público de Renta de Efectos Múltiples (IPREM), vigente en el momento de aprobación de esta convocatoria:\n- Familias de 1 solo miembro hasta 1,5 veces IPREM.\n- Familias de 2 miembros hasta 1,8 veces IPREM.\nNúmero: 2026-4320 Fecha: 18/11/2026\n- Familias de 3 miembros hasta 2,1 veces IPREM.\n- Familias de 4 miembros hasta 2,4 veces IPREM.\n- Familias de 5 miembros hasta 2,7 veces IPREM.\n- Por cada miembro de la unidad familiar a partir del 6º incluido: aumentar 0,30 veces el IPREM",
-  "requisitos_generales": null,
-  "sin_texto": false,
-  "sistema": "Oposición",
-  "tipo": "Bolsa o empleo temporal",
-  "titulacion": null,
-  "titulo_oficial": "Bases de la convocatoria para la contratación laboral temporal dentro del Programa de Prevención de la Exclusión Social 2026, incluido en el Plan Provincial de Cohesión Social e Igualdad 2024-2027",
-  "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-contratacion-laboral-temporal-dentro-del-Programa-de-Prevencion-de-la-Exclusion-Social-2026-incluido-en-el-Plan-Provincial-de-Cohesion-Social-e-Igualdad-2024-2027-00019/",
-  "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795392039306-final-6325b88.pdf",
-  "v": 10
- },
  "BOP-SE-2026-229008": {
   "ambito": "Provincia de Sevilla",
   "boe": {
@@ -11571,44 +11580,6 @@
   "titulo_oficial": "Bases de la convocatoria para la contratación laboral temporal dentro del Programa de Prevención de la Exclusión Social 2026, incluido en el Plan Provincial de Cohesión Social e Igualdad 2024-2027",
   "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-contratacion-laboral-temporal-dentro-del-Programa-de-Prevencion-de-la-Exclusion-Social-2026-incluido-en-el-Plan-Provincial-de-Cohesion-Social-e-Igualdad-2024-2027-00021/",
   "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795996810945-final-47d4d67e.pdf",
-  "v": 10
- },
- "BOP-SE-2026-231003": {
-  "ambito": "Provincia de Sevilla",
-  "bop_num": 231,
-  "categoria": "ayuntamiento",
-  "denominacion": "Categoría de Técnico Especialista en Educación Infantil para la guardería municipal",
-  "fecha_publicacion": "2026-11-30",
-  "fuente": "BOP",
-  "grupo": "C1",
-  "id": "BOP-SE-2026-231003",
-  "localidad": "Badolatosa",
-  "ocr": false,
-  "organismo": "Ayuntamiento de Badolatosa",
-  "orig": {
-   "anunciante": "Badolatosa",
-   "cve": "BOP-SE-2026-231003",
-   "fecha": "2026-11-30",
-   "titulo": "Bases de la convocatoria para la creación de una bolsa de trabajo para la contratación laboral temporal en la categoría de Técnico Especialista en Educación Infantil para la guardería municipal y para la residencia temporera",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-creacion-de-una-bolsa-de-trabajo-para-la-contratacion-laboral-temporal-en-la-categoria-de-Tecnico-Especialista-en-Educacion-Infantil-para-la-guarderia-municipal-y-para/"
-  },
-  "personal": "Laboral",
-  "plazas": null,
-  "plazo": {
-   "boletin": "BOP",
-   "frase": "plazo de presentación de solicitudes será de 5 días hábiles, atendiendo a las razones de urgencia e inaplazable necesidad de cobertura del servicio, contados a partir del día siguiente al de la publicación del anuncio de la convocatoria en el Boletín Oficial de la Provincia de Sevilla (BOP).",
-   "n": 5,
-   "tipo": "habiles"
-  },
-  "requisitos": "CUARTA. - REQUISITOS DE LAS PERSONAS ASPIRANTES.\nPara ser admitidas en el proceso selectivo, las personas aspirantes deberán reunir, en la fecha de finalización del plazo de presentación de solicitudes, y mantener durante toda la vigencia de la bolsa, los siguientes requisitos:\n1-Tener la nacionalidad española o cumplir los requisitos establecidos en el artículo 57 del TREBEP para el acceso al empleo público de nacionales de otros Estados.\n2-Tener cumplidos dieciocho años y no exceder, en su caso, de la edad máxima de jubilación forzosa.\n3-Estar en posesión, o en condiciones de obtener antes de finalizar el plazo de presentación de instancias, del título de Técnico/a Superior en Educación Infantil (FP de Grado Superior), titulación equivalente a efectos profesionales (Técnico/a Especialista en Jardín de Infancia - FP2), o titulación universitaria superior habilitante en la misma área (Grado en Educación Infantil o Diplomatura en Magisterio, especialidad Educación Infantil). En caso de titulaciones obtenidas en el extranjero, deberá aportarse la correspondiente credencial de homologación o equivalencia.\n4-Poseer la capacidad funcional para el desempeño de las tareas habituales del puesto de trabajo.\n5-No haber sido separada mediante expediente disciplinario del servicio de cualquiera de las Administraciones Públicas o de los órganos constitucionales o estatutarios de las Comunidades Autónomas, ni hallarse en inhabilitación absoluta o especial para empleos o cargos públicos por resolución judicial, o para el acceso al cuerpo o escala de funcionario, o para ejercer funciones similares a las que desempeñaban en el caso del personal laboral, en el que hubiese sido separada o inhabilitada. En el caso de ser nacional de otro Estado, no hallarse inhabilitada o en situación equivalente ni haber sido sometida a sanción disciplinaria o equivalente que impida, en su Estado, en los mismos términos el acceso al empleo público.\nCódigo Seguro De Verificación   sE0Sq57wf/Vh1piDAGlu4A==   Estado   Fecha y hora Antonio Manuel Gonzalez Graciano   26/11/2026 09:15:01 Observaciones   Página   2/12 Url De Verificación Normativa   Este informe tiene carácter de copia electrónica auténtica con validez y eficacia administrativa de ORIGINAL (art. 27 Ley 39/2015).\n6-No haber sido condenada por sentencia firme por algún delito contra la libertad e indemnidad sexual, así como por trata de seres humanos, conforme a lo exigido en el artículo 57 de la Ley Orgánica 8/2021, de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia. Este extremo se acreditará mediante certificación negativa del Registro Central de Delincuentes Sexuales y de Trata de Seres Humanos, que deberá aportarse junto con la solicitud o, en todo caso, actualizarse con carácter previo a la formalización del contrato).",
-  "requisitos_generales": null,
-  "sin_texto": false,
-  "sistema": "Oposición",
-  "tipo": "Bolsa o empleo temporal",
-  "titulacion": null,
-  "titulo_oficial": "Bases de la convocatoria para la creación de una bolsa de trabajo para la contratación laboral temporal en la categoría de Técnico Especialista en Educación Infantil para la guardería municipal y para la residencia temporera",
-  "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-creacion-de-una-bolsa-de-trabajo-para-la-contratacion-laboral-temporal-en-la-categoria-de-Tecnico-Especialista-en-Educacion-Infantil-para-la-guarderia-municipal-y-para/",
-  "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795996814017-final-2754cdef.pdf",
   "v": 10
  },
  "BOP-SE-2026-231016": {
@@ -12420,6 +12391,110 @@
   "titulo_oficial": "Bases específicas de la convocatoria para la provisión, por promoción interna, de cuatro plazas de Oficial de Servicios Especialistas, vacantes en la plantilla de personal laboral (OEP 2023 y 2025)",
   "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-especificas-de-la-convocatoria-para-la-provision-por-promocion-interna-de-cuatro-plazas-de-Oficial-de-Servicios-Especialistas-vacantes-en-la-plantilla-de-personal-laboral-OEP-2023-y-2025/",
   "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1796774485298-final-658266d6.pdf",
+  "v": 10
+ },
+ "BOP-SE-2026-237001": {
+  "ambito": "Provincia de Sevilla",
+  "bop_num": 237,
+  "categoria": "diputacion",
+  "denominacion": "Capataz",
+  "fecha_publicacion": "2026-12-10",
+  "fuente": "BOP",
+  "grupo": null,
+  "id": "BOP-SE-2026-237001",
+  "localidad": "Sevilla",
+  "ocr": false,
+  "organismo": "Diputación de Sevilla · Área del Empleado Público",
+  "orig": {
+   "anunciante": "Área del Empleado Público",
+   "cve": "BOP-SE-2026-237001",
+   "fecha": "2026-12-10",
+   "titulo": "Bases específicas de la convocatoria para la provisión, por promoción interna, de dos plazas de Capataz, vacantes en la plantilla de personal laboral (OEP 2022 y 2024)",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-especificas-de-la-convocatoria-para-la-provision-por-promocion-interna-de-dos-plazas-de-Capataz-vacantes-en-la-plantilla-de-personal-laboral-OEP-2022-y-2024/"
+  },
+  "personal": "Laboral",
+  "plazas": 2,
+  "plazo": null,
+  "requisitos": null,
+  "requisitos_generales": null,
+  "sin_texto": false,
+  "sistema": null,
+  "tipo": "Promoción interna",
+  "titulacion": null,
+  "titulo_oficial": "Bases específicas de la convocatoria para la provisión, por promoción interna, de dos plazas de Capataz, vacantes en la plantilla de personal laboral (OEP 2022 y 2024)",
+  "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-especificas-de-la-convocatoria-para-la-provision-por-promocion-interna-de-dos-plazas-de-Capataz-vacantes-en-la-plantilla-de-personal-laboral-OEP-2022-y-2024/",
+  "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1796860819172-final-6163fabe.pdf",
+  "v": 10
+ },
+ "BOP-SE-2026-237017": {
+  "ambito": "Provincia de Sevilla",
+  "bop_num": 237,
+  "categoria": "ayuntamiento",
+  "denominacion": "Subinspector de la Policía Local",
+  "fecha_publicacion": "2026-12-10",
+  "fuente": "BOP",
+  "grupo": "A2",
+  "id": "BOP-SE-2026-237017",
+  "localidad": "Ecija",
+  "ocr": false,
+  "organismo": "Ayuntamiento de Ecija",
+  "orig": {
+   "anunciante": "Ecija",
+   "cve": "BOP-SE-2026-237017",
+   "fecha": "2026-12-10",
+   "titulo": "Bases de la convocatoria para la provisión, por promoción interna, de dos plazas de Subinspector de la Policía Local, vacantes en la plantilla de personal funcionario (OEP 2026)",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-provision-por-promocion-interna-de-dos-plazas-de-Subinspector-de-la-Policia-Local-vacantes-en-la-plantilla-de-personal-funcionario-OEP-2026/"
+  },
+  "personal": "Funcionario",
+  "plazas": 2,
+  "plazo": {
+   "boletin": "BOE",
+   "frase": "plazo de veinte días hábiles contados a partir del siguiente al de la publicación del extracto de la convocatoria de las plazas en el Boletín Oficial del Estado (B.O.E.) Cuando se produzca una incidencia técnica que imposibilite el funcionamiento ordinario del sistema o de la aplicación correspondiente, y hasta que se solucione",
+   "n": 20,
+   "tipo": "habiles"
+  },
+  "requisitos": "II.- REQUISITOS DE LOS/AS ASPIRANTES SEGUNDA.- Para ser admitidos/as a la realización de las pruebas selectivas los/as aspirantes deberán reunir los siguientes requisitos, debiendo mantenerse los mismos durante el desarrollo de todo el proceso selectivo:\n1. Encontrarse en situación de servicio activo en la categoría inmediatamente inferior a la que se pretende acceder en el Excmo. Ayuntamiento de Écija o en una situación administrativa en la que, conforme a la legislación básica en materia de función pública, se ostente el derecho a participar en convocatorias por promoción interna.\n2. Haber permanecido, como mínimo, dos años en la categoría inmediatamente inferior en los cuerpos de la Policía Local de Andalucía como personal funcionario de carrera. A estos efectos, se computará el tiempo en el que se haya permanecido en la situación de segunda actividad por causa de embarazo o riesgo durante la lactancia natural.\n3. Estar en posesión del título de Doctor/a, Máster universitario o título de Grado, Ingeniero/a Técnico/a, Arquitecto/a Técnico/a, Diplomado/a Universitario/a o equivalente (deberá acreditarse la equivalencia) o la justificación acreditativa de haberlo solicitado y abonado los correspondientes derechos para su obtención.\n4. Las personas aspirantes con titulaciones obtenidas en el extranjero deberán acreditar que están en posesión de la correspondiente convalidación o de la credencial de homologación a título habilitante español, o certificado de su equivalencia a titulación y a nivel académico universitario oficial.\n5. Carecer de anotaciones por faltas graves o muy graves en su expediente personal, en virtud de resolución firme. A estos efectos, no se tendrán en cuenta las canceladas.\n6. No hallarse en la situación administrativa de segunda actividad, salvo que sea por causa de embarazo o riesgo durante la lactancia natural.\n7. Poseer la capacidad funcional para el desempeño de las tareas de Subinspector de la Policía Local.\nTERCERA.- Los requisitos establecidos en la base segunda deberán poseerse en el momento de finalizar el plazo de presentación de solicitudes, debiendo mantenerse los mismos durante el desarrollo de todo el proceso selectivo.",
+  "requisitos_generales": null,
+  "sin_texto": false,
+  "sistema": "Concurso-oposición",
+  "tipo": "Promoción interna",
+  "titulacion": null,
+  "titulo_oficial": "Bases de la convocatoria para la provisión, por promoción interna, de dos plazas de Subinspector de la Policía Local, vacantes en la plantilla de personal funcionario (OEP 2026)",
+  "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-provision-por-promocion-interna-de-dos-plazas-de-Subinspector-de-la-Policia-Local-vacantes-en-la-plantilla-de-personal-funcionario-OEP-2026/",
+  "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1796860866181-final-687b8906.pdf",
+  "v": 10
+ },
+ "BOP-SE-2026-238008": {
+  "ambito": "Provincia de Sevilla",
+  "bop_num": 238,
+  "categoria": "ayuntamiento",
+  "denominacion": "Categoría de Auxiliar de Ayuda a Domicilio",
+  "fecha_publicacion": "2026-12-11",
+  "fuente": "BOP",
+  "grupo": null,
+  "id": "BOP-SE-2026-238008",
+  "localidad": "Carrión de Los Céspedes",
+  "ocr": false,
+  "organismo": "Ayuntamiento de Carrión de Los Céspedes",
+  "orig": {
+   "anunciante": "Carrión de Los Céspedes",
+   "cve": "BOP-SE-2026-238008",
+   "fecha": "2026-12-11",
+   "titulo": "Bases de la convocatoria para la ampliación y actualización de la bolsa de trabajo para la contratación laboral temporal en la categoría de Auxiliar de Ayuda a Domicilio",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-ampliacion-y-actualizacion-de-la-bolsa-de-trabajo-para-la-contratacion-laboral-temporal-en-la-categoria-de-Auxiliar-de-Ayuda-a-Domicilio/"
+  },
+  "personal": "Laboral",
+  "plazas": null,
+  "plazo": null,
+  "requisitos": null,
+  "requisitos_generales": null,
+  "sin_texto": false,
+  "sistema": null,
+  "tipo": "Bolsa o empleo temporal",
+  "titulacion": null,
+  "titulo_oficial": "Bases de la convocatoria para la ampliación y actualización de la bolsa de trabajo para la contratación laboral temporal en la categoría de Auxiliar de Ayuda a Domicilio",
+  "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-ampliacion-y-actualizacion-de-la-bolsa-de-trabajo-para-la-contratacion-laboral-temporal-en-la-categoria-de-Auxiliar-de-Ayuda-a-Domicilio/",
+  "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1796947227148-final-18305dd5.pdf",
   "v": 10
  }
 }
