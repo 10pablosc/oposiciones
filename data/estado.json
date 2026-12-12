@@ -12,6 +12,7 @@
   "BOE-A-2026-25303": "2026-12-03T09:26+00:00",
   "BOE-A-2026-25504": "2026-12-04T07:24+00:00",
   "BOE-A-2026-25689": "2026-12-07T21:00+00:00",
+  "BOE-A-2026-26057": "2026-12-12T00:49+00:00",
   "BOJA-2026-127-35": "2026-07-03T00:00+00:00",
   "BOJA-2026-147-31": "2026-07-31T00:00+00:00",
   "BOJA-2026-192-42": "2026-10-02T00:00+00:00",
@@ -58,7 +59,6 @@
   "BOP-SE-2026-208002": "2026-10-27T00:00+00:00",
   "BOP-SE-2026-209033": "2026-10-28T00:00+00:00",
   "BOP-SE-2026-211007": "2026-10-30T00:00+00:00",
-  "BOP-SE-2026-211010": "2026-10-30T00:00+00:00",
   "BOP-SE-2026-212007": "2026-11-03T00:00+00:00",
   "BOP-SE-2026-212011": "2026-11-03T00:00+00:00",
   "BOP-SE-2026-212014": "2026-11-03T00:00+00:00",
@@ -161,7 +161,6 @@
  },
  "boe": {
   "procesados": [
-   "2025-12-11",
    "2025-12-12",
    "2025-12-13",
    "2025-12-14",
@@ -525,18 +524,12 @@
    "2026-12-07",
    "2026-12-08",
    "2026-12-09",
-   "2026-12-10"
+   "2026-12-10",
+   "2026-12-11"
   ]
  },
  "boe_scan": 2,
  "boe_vistos": {
-  "BOE-A-2026-25207": "2026-12-01",
-  "BOE-A-2026-25208": "2026-12-01",
-  "BOE-A-2026-25209": "2026-12-01",
-  "BOE-A-2026-25210": "2026-12-01",
-  "BOE-A-2026-25211": "2026-12-01",
-  "BOE-A-2026-25212": "2026-12-01",
-  "BOE-A-2026-25213": "2026-12-01",
   "BOE-A-2026-25303": "2026-12-02",
   "BOE-A-2026-25504": "2026-12-04",
   "BOE-A-2026-25677": "2026-12-07",
@@ -544,7 +537,8 @@
   "BOE-A-2026-25689": "2026-12-07",
   "BOE-A-2026-25772": "2026-12-08",
   "BOE-A-2026-25882": "2026-12-09",
-  "BOE-A-2026-25960": "2026-12-10"
+  "BOE-A-2026-25960": "2026-12-10",
+  "BOE-A-2026-26057": "2026-12-11"
  },
  "boja": {
   "inicio_2026_2026-06": 120,
@@ -669,7 +663,6 @@
   }
  },
  "boja_vistos": {
-  "https://www.juntadeandalucia.es/boja/2026/232/23": "2026-12-01",
   "https://www.juntadeandalucia.es/boja/2026/234/26": "2026-12-03",
   "https://www.juntadeandalucia.es/boja/2026/234/28": "2026-12-03",
   "https://www.juntadeandalucia.es/boja/2026/235/26": "2026-12-04",
@@ -678,7 +671,6 @@
  },
  "bop": {
   "procesados": [
-   "2025-12-11",
    "2025-12-12",
    "2025-12-13",
    "2025-12-14",
@@ -1039,19 +1031,14 @@
    "2026-12-04",
    "2026-12-05",
    "2026-12-06",
+   "2026-12-07",
    "2026-12-09",
    "2026-12-10",
-   "2026-12-11"
+   "2026-12-11",
+   "2026-12-12"
   ]
  },
  "bop_descartes": {
-  "BOP-SE-2026-218003": {
-   "anunciante": "Bollullos de la Mitación",
-   "fecha": "2026-11-11",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Bases y convocatoria para la provisión, por libre designación, del puesto de Oficial Jefe de la Policía Local",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-y-convocatoria-para-la-provision-por-libre-designacion-del-puesto-de-Oficial-Jefe-de-la-Policia-Local/"
-  },
   "BOP-SE-2026-219002": {
    "anunciante": "Área del Empleado Público",
    "fecha": "2026-11-12",
@@ -1552,9 +1539,6 @@
  },
  "bop_descartes_v": 3,
  "bop_vistos": {
-  "BOP-SE-2026-232002": "2026-12-01",
-  "BOP-SE-2026-232027": "2026-12-01",
-  "BOP-SE-2026-232037": "2026-12-01",
   "BOP-SE-2026-233002": "2026-12-02",
   "BOP-SE-2026-233003": "2026-12-02",
   "BOP-SE-2026-233004": "2026-12-02",
@@ -1579,42 +1563,6 @@
  "comprobacion": {
   "coinciden": 27,
   "excluidas": [
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23691",
-    "coincide_con": null,
-    "denominacion": "TITULADO SUPERIOR - Asesor/a en técnicas de evaluación de políticas públicas.",
-    "fin": "11/12/2026",
-    "motivo": "El organismo solo tiene sede en Madrid",
-    "organo": "Ministerio de Hacienda",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "BOE-A-2026-23691",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23691"
-    },
-    "ref": "223201",
-    "titulacion": "Asesor/a en técnicas de evaluación de políticas públicas.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223201&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23694",
-    "coincide_con": null,
-    "denominacion": "TITULADO SUPERIOR - Titulado/a Superior Función Administrativa Administración Sanitaria",
-    "fin": "11/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "2 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23694",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23694"
-    },
-    "ref": "223202",
-    "titulacion": "Grado, Licenciatura universitaria, Ingeniero/a, Arquitecto/a o equivalente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223202&selectorServicio=bolsa_empleo"
-   },
    {
     "ambito": "Estado (ámbito nacional)",
     "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23922",
@@ -3398,15 +3346,15 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223518&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-12-11T00:39+00:00",
+  "fecha": "2026-12-12T00:49+00:00",
   "ok": true,
   "por_ambito": {
-   "Estado (ámbito nacional)": 124,
+   "Estado (ámbito nacional)": 122,
    "Junta de Andalucía (ámbito autonómico)": 1,
    "Provincia de Sevilla (ámbito local)": 3
   },
   "posibles_omisiones": [],
-  "total": 128
+  "total": 126
  },
  "descartes": {
   "BOE-A-2025-26886": {
@@ -3418,14 +3366,6 @@
    "titulo": "Resolución 430/38551/2025, de 9 de diciembre, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, a la condición de personal estatutario fijo en plazas de la categoría de Ingeniero/a Superior, Técnico/a Titulado Superior, Ingeniero/a Técnico, Técnico/a Titulado Medio, Cocinero/a, Delineante, Técnico/a Especialista de Sistemas y Tecnologías de la Información, Técnico/a Nivel Intermedio Prevención Riesgos Laborales, Técnico/a Superior Oficios y Titulado/a Administrativo Administración Sanitaria, en la Red Sanitaria Militar.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
    "visto": "2026-12-02"
-  },
-  "BOE-A-2026-17635": {
-   "departamento": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
-   "fecha": "2026-08-13",
-   "id": "BOE-A-2026-17635",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Resolución de 4 de agosto de 2026, de la Dirección General de la Función Pública, por la que se publica la convocatoria para la provisión de puesto de trabajo reservado al personal funcionario de administración local con habilitación de carácter nacional, por el sistema de libre designación.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-17635"
   },
   "BOE-A-2026-17770": {
    "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
@@ -6555,7 +6495,7 @@
    "tipo": "provision",
    "titulo": "Acuerdo de 1 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se convoca concurso para la provisión de puestos de trabajo en sus órganos técnicos.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25849",
-   "visto": "2026-12-11"
+   "visto": "2026-12-12"
   },
   "BOE-A-2026-25948": {
    "departamento": "MINISTERIO DE HACIENDA",
@@ -6565,7 +6505,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 30 de noviembre de 2026, de la Presidencia de la Agencia Estatal de Administración Tributaria, por la que se convoca concurso general para la provisión de puestos de trabajo.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25948",
-   "visto": "2026-12-11"
+   "visto": "2026-12-12"
   },
   "BOE-A-2026-25950": {
    "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
@@ -6575,7 +6515,37 @@
    "tipo": "provision",
    "titulo": "Resolución de 25 de noviembre de 2026, de la Agencia Estatal de Seguridad Aérea, por la que se convoca concurso específico para la provisión de puestos de trabajo.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25950",
-   "visto": "2026-12-11"
+   "visto": "2026-12-12"
+  },
+  "BOE-A-2026-26053": {
+   "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+   "fecha": "2026-12-11",
+   "id": "BOE-A-2026-26053",
+   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
+   "tipo": "provision",
+   "titulo": "Resolución de 4 de diciembre de 2026, de la Subsecretaría, por la que se convoca concurso general para la provisión de puestos de trabajo.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26053",
+   "visto": "2026-12-12"
+  },
+  "BOE-A-2026-26056": {
+   "departamento": "MINISTERIO DEL INTERIOR",
+   "fecha": "2026-12-11",
+   "id": "BOE-A-2026-26056",
+   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
+   "tipo": "provision",
+   "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se convoca concurso general para la provisión de puestos de trabajo.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26056",
+   "visto": "2026-12-12"
+  },
+  "BOE-A-2026-26060": {
+   "departamento": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
+   "fecha": "2026-12-11",
+   "id": "BOE-A-2026-26060",
+   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
+   "tipo": "provision",
+   "titulo": "Resolución de 4 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26060",
+   "visto": "2026-12-12"
   },
   "BOJA-2026-127-27": {
    "departamento": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
@@ -7001,6 +6971,7 @@
   "BOE-A-2026-25303": "abierto",
   "BOE-A-2026-25504": "abierto",
   "BOE-A-2026-25689": "abierto",
+  "BOE-A-2026-26057": "abierto",
   "BOJA-2026-127-35": "pendiente",
   "BOJA-2026-147-31": "pendiente",
   "BOJA-2026-192-42": "pendiente",
@@ -7047,7 +7018,6 @@
   "BOP-SE-2026-208002": "pendiente_sin_plazo",
   "BOP-SE-2026-209033": "pendiente",
   "BOP-SE-2026-211007": "sin_determinar",
-  "BOP-SE-2026-211010": "abierto",
   "BOP-SE-2026-212007": "sin_determinar",
   "BOP-SE-2026-212011": "pendiente",
   "BOP-SE-2026-212014": "sin_determinar",
@@ -7105,55 +7075,25 @@
  },
  "fuentes": {
   "BOE": {
-   "fecha": "2026-12-11T00:38+00:00",
+   "fecha": "2026-12-12T00:49+00:00",
    "nuevos": 1,
    "ok": true,
-   "segundos": 4
+   "segundos": 6
   },
   "BOJA": {
-   "fecha": "2026-12-11T00:39+00:00",
-   "nuevos": 2,
+   "fecha": "2026-12-12T00:49+00:00",
+   "nuevos": 0,
    "ok": true,
-   "segundos": 64
+   "segundos": 9
   },
   "BOP": {
-   "fecha": "2026-12-11T00:39+00:00",
-   "nuevos": 4,
+   "fecha": "2026-12-12T00:49+00:00",
+   "nuevos": 1,
    "ok": true,
-   "segundos": 18
+   "segundos": 13
   }
  },
  "pag_detalles": {
-  "223201": {
-   "boe": [
-    "BOE-A-2026-23691"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL LABORAL",
-    "Tipo de vía": "CONTRATACIÓN FIJA",
-    "Titulación": "Asesor/a en técnicas de evaluación de políticas públicas.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Hacienda"
-   },
-   "web": "http://www.airef.es/"
-  },
-  "223202": {
-   "boe": [
-    "BOE-A-2026-23694"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Grado, Licenciatura universitaria, Ingeniero/a, Arquitecto/a o equivalente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es"
-  },
   "223227": {
    "boe": [
     "BOE-A-2026-23921"
