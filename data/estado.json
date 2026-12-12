@@ -13,6 +13,8 @@
   "BOE-A-2026-25504": "2026-12-04T07:24+00:00",
   "BOE-A-2026-25689": "2026-12-07T21:00+00:00",
   "BOE-A-2026-26057": "2026-12-12T00:49+00:00",
+  "BOE-A-2026-26122": "2026-12-12T23:22+00:00",
+  "BOE-A-2026-26123": "2026-12-12T23:22+00:00",
   "BOJA-2026-127-35": "2026-07-03T00:00+00:00",
   "BOJA-2026-147-31": "2026-07-31T00:00+00:00",
   "BOJA-2026-192-42": "2026-10-02T00:00+00:00",
@@ -161,7 +163,6 @@
  },
  "boe": {
   "procesados": [
-   "2025-12-12",
    "2025-12-13",
    "2025-12-14",
    "2025-12-15",
@@ -525,12 +526,13 @@
    "2026-12-08",
    "2026-12-09",
    "2026-12-10",
-   "2026-12-11"
+   "2026-12-11",
+   "2026-12-12",
+   "2026-12-13"
   ]
  },
  "boe_scan": 2,
  "boe_vistos": {
-  "BOE-A-2026-25303": "2026-12-02",
   "BOE-A-2026-25504": "2026-12-04",
   "BOE-A-2026-25677": "2026-12-07",
   "BOE-A-2026-25681": "2026-12-07",
@@ -538,7 +540,9 @@
   "BOE-A-2026-25772": "2026-12-08",
   "BOE-A-2026-25882": "2026-12-09",
   "BOE-A-2026-25960": "2026-12-10",
-  "BOE-A-2026-26057": "2026-12-11"
+  "BOE-A-2026-26057": "2026-12-11",
+  "BOE-A-2026-26122": "2026-12-12",
+  "BOE-A-2026-26123": "2026-12-12"
  },
  "boja": {
   "inicio_2026_2026-06": 120,
@@ -671,7 +675,6 @@
  },
  "bop": {
   "procesados": [
-   "2025-12-12",
    "2025-12-13",
    "2025-12-14",
    "2025-12-15",
@@ -1032,41 +1035,15 @@
    "2026-12-05",
    "2026-12-06",
    "2026-12-07",
+   "2026-12-08",
    "2026-12-09",
    "2026-12-10",
    "2026-12-11",
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-13"
   ]
  },
  "bop_descartes": {
-  "BOP-SE-2026-219002": {
-   "anunciante": "Área del Empleado Público",
-   "fecha": "2026-11-12",
-   "motivo": "Nombramiento o contratación de las personas aprobadas",
-   "titulo": "Nombramiento de funcionaria de carrera en la categoría de Ingeniero Técnico de Obras Públicas",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-funcionaria-de-carrera-en-la-categoria-de-Ingeniero-Tecnico-de-Obras-Publicas/"
-  },
-  "BOP-SE-2026-219003": {
-   "anunciante": "Área del Empleado Público",
-   "fecha": "2026-11-12",
-   "motivo": "Nombramiento o contratación de las personas aprobadas",
-   "titulo": "Contratación como personal laboral fijo en la categoría de Director Técnico",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Contratacion-como-personal-laboral-fijo-en-la-categoria-de-Director-Tecnico/"
-  },
-  "BOP-SE-2026-219015": {
-   "anunciante": "El Pedroso",
-   "fecha": "2026-11-12",
-   "motivo": "Nombramiento o contratación de las personas aprobadas",
-   "titulo": "Provisión y nombramiento del puesto de Jefatura de la Policía Local",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Provision-y-nombramiento-del-puesto-de-Jefatura-de-la-Policia-Local/"
-  },
-  "BOP-SE-2026-219019": {
-   "anunciante": "La Roda de Andalucia",
-   "fecha": "2026-11-12",
-   "motivo": "Corrección de errores",
-   "titulo": "Corrección de errores del anuncio de las bases de la convocatoria del proceso de selección para el nombramiento como funcionario interino en la categoría de Administrativo y creación de bolsa de trabajo",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Correccion-de-errores-del-anuncio-de-las-bases-de-la-convocatoria-del-proceso-de-seleccion-para-el-nombramiento-como-funcionario-interino-en-la-categoria-de-Administrativo-y-creacion-de-bolsa-de-traba-00001/"
-  },
   "BOP-SE-2026-220006": {
    "anunciante": "Gines",
    "fecha": "2026-11-13",
@@ -1539,11 +1516,6 @@
  },
  "bop_descartes_v": 3,
  "bop_vistos": {
-  "BOP-SE-2026-233002": "2026-12-02",
-  "BOP-SE-2026-233003": "2026-12-02",
-  "BOP-SE-2026-233004": "2026-12-02",
-  "BOP-SE-2026-233006": "2026-12-02",
-  "BOP-SE-2026-233011": "2026-12-02",
   "BOP-SE-2026-235007": "2026-12-04",
   "BOP-SE-2026-235008": "2026-12-04",
   "BOP-SE-2026-235030": "2026-12-04",
@@ -3346,7 +3318,7 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223518&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-12-12T00:49+00:00",
+  "fecha": "2026-12-12T23:22+00:00",
   "ok": true,
   "por_ambito": {
    "Estado (ámbito nacional)": 122,
@@ -6547,6 +6519,36 @@
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26060",
    "visto": "2026-12-12"
   },
+  "BOE-A-2026-26124": {
+   "departamento": "MINISTERIO DEL INTERIOR",
+   "fecha": "2026-12-12",
+   "id": "BOE-A-2026-26124",
+   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
+   "tipo": "provision",
+   "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26124",
+   "visto": "2026-12-12"
+  },
+  "BOE-A-2026-26126": {
+   "departamento": "MINISTERIO DE TRABAJO Y ECONOMÍA SOCIAL",
+   "fecha": "2026-12-12",
+   "id": "BOE-A-2026-26126",
+   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
+   "tipo": "provision",
+   "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo en el Instituto Nacional de Seguridad y Salud en el Trabajo.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26126",
+   "visto": "2026-12-12"
+  },
+  "BOE-A-2026-26128": {
+   "departamento": "MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES",
+   "fecha": "2026-12-12",
+   "id": "BOE-A-2026-26128",
+   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
+   "tipo": "provision",
+   "titulo": "Resolución de 1 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26128",
+   "visto": "2026-12-12"
+  },
   "BOJA-2026-127-27": {
    "departamento": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
    "fecha": "2026-07-03",
@@ -6972,6 +6974,8 @@
   "BOE-A-2026-25504": "abierto",
   "BOE-A-2026-25689": "abierto",
   "BOE-A-2026-26057": "abierto",
+  "BOE-A-2026-26122": "abierto",
+  "BOE-A-2026-26123": "abierto",
   "BOJA-2026-127-35": "pendiente",
   "BOJA-2026-147-31": "pendiente",
   "BOJA-2026-192-42": "pendiente",
@@ -7075,22 +7079,22 @@
  },
  "fuentes": {
   "BOE": {
-   "fecha": "2026-12-12T00:49+00:00",
-   "nuevos": 1,
+   "fecha": "2026-12-12T23:22+00:00",
+   "nuevos": 2,
+   "ok": true,
+   "segundos": 4
+  },
+  "BOJA": {
+   "fecha": "2026-12-12T23:22+00:00",
+   "nuevos": 0,
    "ok": true,
    "segundos": 6
   },
-  "BOJA": {
-   "fecha": "2026-12-12T00:49+00:00",
-   "nuevos": 0,
-   "ok": true,
-   "segundos": 9
-  },
   "BOP": {
-   "fecha": "2026-12-12T00:49+00:00",
+   "fecha": "2026-12-12T23:22+00:00",
    "nuevos": 1,
    "ok": true,
-   "segundos": 13
+   "segundos": 9
   }
  },
  "pag_detalles": {
