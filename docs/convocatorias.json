@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T23:22+00:00",
+ "actualizado": "2026-12-13T23:07+00:00",
  "comprobacion": {
   "coinciden": 27,
   "excluidas": [
@@ -1786,7 +1786,7 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223518&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-12-12T23:22+00:00",
+  "fecha": "2026-12-13T23:07+00:00",
   "ok": true,
   "por_ambito": {
    "Estado (ámbito nacional)": 122,
@@ -1797,6 +1797,41 @@
   "total": 126
  },
  "convocatorias": [
+  {
+   "abre_plazo": null,
+   "alta": "2026-12-13T23:07+00:00",
+   "ambito": "Provincia de Sevilla",
+   "denominacion": "Contratos de actividades científico-técnicas",
+   "departamento": "Universidades",
+   "en_boe": false,
+   "estado": "abierto",
+   "fecha_boe": null,
+   "fecha_publicacion": "2026-12-14",
+   "fin_estimado": false,
+   "fin_oficial": null,
+   "fin_plazo": "2027-01-07",
+   "fin_plazo_max": null,
+   "fuente": "BOJA",
+   "grupo": "Sin determinar",
+   "id": "BOJA-2026-239-11",
+   "localidad": "Sevilla",
+   "lugares_texto": null,
+   "ocr": false,
+   "organismo": "Universidad Pablo de Olavide",
+   "personal": "Laboral",
+   "plazas": null,
+   "plazo_texto": "presentar su solicitud en los quince días siguientes a la publicación de la presente convocatoria en el Boletín Oficial de la Junta de Andalucía (BOJA).",
+   "requisitos": "Podrán solicitar tomar parte en la presente convocatoria las personas solicitantes que reúnan los siguientes requisitos:\n2.1. a) Ser de nacionalidad española o nacional de un Estado miembro de la Unión Europea o nacional de aquellos Estados a los que, en virtud de Tratados Internacionales celebrados por la Unión Europea y ratificados por España, sea de aplicación la libre circulación de personas trabajadoras en los términos en que ésta se halle definida en el Tratado constitutivo de la Unión Europea.\nb) También podrán participar el/la cónyuge, los/las descendientes del o de la cónyuge, de los/las españoles/las y también de los/las nacionales de otros Estados miembros de la Unión Europea, siempre que no se estén separados/as de derecho, menores de veintiún años o mayores de dicha edad que vivan a sus expensas.\nEste último beneficio será igualmente de aplicación a familiares de nacionales de otros Estados cuando así se prevea en los Tratados Internacionales celebrados por la Comunidad Europea y ratificados por España.\nc) Quienes no estando incluidos/as en los apartados anteriores se encuentren residiendo en España en situación de legalidad, siendo titulares de un documento que les habilite a residir y a poder acceder sin limitaciones al mercado laboral. En consecuencia, podrán participar quienes se encuentren en situación de residencia temporal, quienes se encuentren en situación de residencia permanente y quienes se encuentren en situación de autorización para residir y trabajar, así como los que tengan la condición de personas refugiadas.\nd) Las personas que no se encuentren en situaciones descritas en los apartados a), b) y c), podrán participar en los procesos selectivos, siempre y cuando reúnan y acrediten los requisitos mínimos establecidos en la convocatoria. No obstante, su incorporación efectiva, en el supuesto de ser seleccionadas, sólo se podrá realizar cuando obtengan la correspondiente autorización administrativa que les permita residir y trabajar en España, dentro de los plazos y términos establecidos en la base 4.\n2.2. Tener cumplidos los dieciocho años y no haber cumplido la edad de jubilación. Estas dos circunstancias deberán estar acreditadas durante todo el periodo de contratación.\n2.3. Estar en posesión de las condiciones académicas o de titulación requeridas en el Anexo II de esta resolución. La documentación deberá estar traducida al español. Los títulos conseguidos en el extranjero o en centros españoles no estatales, deberán estar homologados o reconocidos. Los títulos de grado expedidos por universidades en los Estados miembros de la Unión Europea serán equivalentes, a todos los efectos, a aquellos expedidos por universidades españolas.\n2.4. No padecer enfermedad ni estar afectado/a por limitación física o psíquica que sea incompatible con el desempeño de las correspondientes funciones.\n2.5. No haber sido separado/a, mediante expediente disciplinario, del servicio de cualquiera de las Administraciones Públicas, ni hallarse inhabilitado/a para el desempeño de las correspondientes funciones. Las personas aspirantes cuya nacionalidad no sea la española deberán igualmente no estar sometidas a sanción disciplinaria o condena penal que impida, en su Estado, el acceso a la función pública.\n2.6. Las personas aspirantes que no posean la nacionalidad española deberán acreditar un conocimiento adecuado del castellano.\n2.7. Todos los requisitos anteriores deberán poseerse en el día de finalización del plazo de presentación de solicitudes y mantenerse hasta el momento de la adjudicación de los correspondientes contratos.",
+   "requisitos_generales": null,
+   "sistema": "Concurso",
+   "tipo": "Acceso libre",
+   "tipo_organismo": "Universidad",
+   "titulacion": null,
+   "titulo_oficial": "Resolución de 26 de noviembre de 2026, de la Universidad Pablo de Olavide, por la que se establecen las bases reguladoras para la contratación laboral prevista en la Ley 14/2011, de 1 de junio, de la Ciencia, la Tecnología y la Innovación y se convocan a concurso público contratos de actividades científico-técnicas.",
+   "url_bases": "https://www.juntadeandalucia.es/boja/2026/239/11",
+   "url_boe": null,
+   "url_pdf": null
+  },
   {
    "abre_plazo": null,
    "alta": "2026-12-12T23:22+00:00",
@@ -6268,20 +6303,6 @@
    "motivo": "Nombramiento o contratación de las personas aprobadas",
    "titulo": "Nombramiento de funcionario de carrera en la categoría de Subinspector del Cuerpo de la Policía Local",
    "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-funcionario-de-carrera-en-la-categoria-de-Subinspector-del-Cuerpo-de-la-Policia-Local-00002/"
-  },
-  {
-   "anunciante": "Isla Mayor",
-   "fecha": "2026-11-13",
-   "motivo": "Oferta de empleo público (todavía no es la convocatoria)",
-   "titulo": "Modificación de la oferta de empleo público 2023",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Modificacion-de-la-oferta-de-empleo-publico-2023-00004/"
-  },
-  {
-   "anunciante": "Gines",
-   "fecha": "2026-11-13",
-   "motivo": "Oferta de empleo público (todavía no es la convocatoria)",
-   "titulo": "Oferta de empleo público 2026",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Oferta-de-empleo-publico-2026-00042/"
   }
  ],
  "descartes_lugar": [
@@ -6734,26 +6755,26 @@
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886"
   }
  ],
- "fecha_referencia": "2026-12-13",
+ "fecha_referencia": "2026-12-14",
  "fuentes": {
   "BOE": {
-   "fecha": "2026-12-12T23:22+00:00",
-   "nuevos": 2,
-   "ok": true,
-   "segundos": 4
-  },
-  "BOJA": {
-   "fecha": "2026-12-12T23:22+00:00",
+   "fecha": "2026-12-13T23:06+00:00",
    "nuevos": 0,
    "ok": true,
-   "segundos": 6
+   "segundos": 3
+  },
+  "BOJA": {
+   "fecha": "2026-12-13T23:06+00:00",
+   "nuevos": 1,
+   "ok": true,
+   "segundos": 11
   },
   "BOP": {
-   "fecha": "2026-12-12T23:22+00:00",
+   "fecha": "2026-12-13T23:07+00:00",
    "nuevos": 1,
    "ok": true,
    "segundos": 9
   }
  },
- "total": 114
+ "total": 115
 }

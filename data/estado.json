@@ -29,6 +29,7 @@
   "BOJA-2026-235-26": "2026-12-04T07:24+00:00",
   "BOJA-2026-238-23": "2026-12-11T00:39+00:00",
   "BOJA-2026-238-46": "2026-12-11T00:39+00:00",
+  "BOJA-2026-239-11": "2026-12-13T23:07+00:00",
   "BOP-SE-2026-062006": "2026-03-31T00:00+00:00",
   "BOP-SE-2026-067007": "2026-04-09T00:00+00:00",
   "BOP-SE-2026-072017": "2026-04-16T00:00+00:00",
@@ -163,7 +164,6 @@
  },
  "boe": {
   "procesados": [
-   "2025-12-13",
    "2025-12-14",
    "2025-12-15",
    "2025-12-16",
@@ -662,20 +662,19 @@
     232,
     233,
     234,
-    235
+    235,
+    236
    ]
   }
  },
  "boja_vistos": {
-  "https://www.juntadeandalucia.es/boja/2026/234/26": "2026-12-03",
-  "https://www.juntadeandalucia.es/boja/2026/234/28": "2026-12-03",
   "https://www.juntadeandalucia.es/boja/2026/235/26": "2026-12-04",
   "https://www.juntadeandalucia.es/boja/2026/238/23": "2026-12-11",
-  "https://www.juntadeandalucia.es/boja/2026/238/46": "2026-12-11"
+  "https://www.juntadeandalucia.es/boja/2026/238/46": "2026-12-11",
+  "https://www.juntadeandalucia.es/boja/2026/239/11": "2026-12-14"
  },
  "bop": {
   "procesados": [
-   "2025-12-13",
    "2025-12-14",
    "2025-12-15",
    "2025-12-16",
@@ -1044,20 +1043,6 @@
   ]
  },
  "bop_descartes": {
-  "BOP-SE-2026-220006": {
-   "anunciante": "Gines",
-   "fecha": "2026-11-13",
-   "motivo": "Oferta de empleo público (todavía no es la convocatoria)",
-   "titulo": "Oferta de empleo público 2026",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Oferta-de-empleo-publico-2026-00042/"
-  },
-  "BOP-SE-2026-220008": {
-   "anunciante": "Isla Mayor",
-   "fecha": "2026-11-13",
-   "motivo": "Oferta de empleo público (todavía no es la convocatoria)",
-   "titulo": "Modificación de la oferta de empleo público 2023",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Modificacion-de-la-oferta-de-empleo-publico-2023-00004/"
-  },
   "BOP-SE-2026-221007": {
    "anunciante": "Marchena",
    "fecha": "2026-11-16",
@@ -3318,7 +3303,7 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223518&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-12-12T23:22+00:00",
+  "fecha": "2026-12-13T23:07+00:00",
   "ok": true,
   "por_ambito": {
    "Estado (ámbito nacional)": 122,
@@ -3338,14 +3323,6 @@
    "titulo": "Resolución 430/38551/2025, de 9 de diciembre, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, a la condición de personal estatutario fijo en plazas de la categoría de Ingeniero/a Superior, Técnico/a Titulado Superior, Ingeniero/a Técnico, Técnico/a Titulado Medio, Cocinero/a, Delineante, Técnico/a Especialista de Sistemas y Tecnologías de la Información, Técnico/a Nivel Intermedio Prevención Riesgos Laborales, Técnico/a Superior Oficios y Titulado/a Administrativo Administración Sanitaria, en la Red Sanitaria Militar.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
    "visto": "2026-12-02"
-  },
-  "BOE-A-2026-17770": {
-   "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
-   "fecha": "2026-08-15",
-   "id": "BOE-A-2026-17770",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Resolución de 5 de agosto de 2026, de la Subsecretaría, por la que se convoca la provisión de puestos de trabajo por el sistema de libre designación.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-17770"
   },
   "BOE-A-2026-17847": {
    "departamento": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
@@ -6497,7 +6474,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 4 de diciembre de 2026, de la Subsecretaría, por la que se convoca concurso general para la provisión de puestos de trabajo.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26053",
-   "visto": "2026-12-12"
+   "visto": "2026-12-13"
   },
   "BOE-A-2026-26056": {
    "departamento": "MINISTERIO DEL INTERIOR",
@@ -6507,7 +6484,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se convoca concurso general para la provisión de puestos de trabajo.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26056",
-   "visto": "2026-12-12"
+   "visto": "2026-12-13"
   },
   "BOE-A-2026-26060": {
    "departamento": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
@@ -6517,7 +6494,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 4 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26060",
-   "visto": "2026-12-12"
+   "visto": "2026-12-13"
   },
   "BOE-A-2026-26124": {
    "departamento": "MINISTERIO DEL INTERIOR",
@@ -6527,7 +6504,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26124",
-   "visto": "2026-12-12"
+   "visto": "2026-12-13"
   },
   "BOE-A-2026-26126": {
    "departamento": "MINISTERIO DE TRABAJO Y ECONOMÍA SOCIAL",
@@ -6537,7 +6514,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo en el Instituto Nacional de Seguridad y Salud en el Trabajo.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26126",
-   "visto": "2026-12-12"
+   "visto": "2026-12-13"
   },
   "BOE-A-2026-26128": {
    "departamento": "MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES",
@@ -6547,7 +6524,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 1 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26128",
-   "visto": "2026-12-12"
+   "visto": "2026-12-13"
   },
   "BOJA-2026-127-27": {
    "departamento": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
@@ -6990,6 +6967,7 @@
   "BOJA-2026-235-26": "sin_determinar",
   "BOJA-2026-238-23": "abierto",
   "BOJA-2026-238-46": "abierto",
+  "BOJA-2026-239-11": "abierto",
   "BOP-SE-2026-062006": "pendiente",
   "BOP-SE-2026-067007": "abierto",
   "BOP-SE-2026-072017": "pendiente",
@@ -7079,19 +7057,19 @@
  },
  "fuentes": {
   "BOE": {
-   "fecha": "2026-12-12T23:22+00:00",
-   "nuevos": 2,
-   "ok": true,
-   "segundos": 4
-  },
-  "BOJA": {
-   "fecha": "2026-12-12T23:22+00:00",
+   "fecha": "2026-12-13T23:06+00:00",
    "nuevos": 0,
    "ok": true,
-   "segundos": 6
+   "segundos": 3
+  },
+  "BOJA": {
+   "fecha": "2026-12-13T23:06+00:00",
+   "nuevos": 1,
+   "ok": true,
+   "segundos": 11
   },
   "BOP": {
-   "fecha": "2026-12-12T23:22+00:00",
+   "fecha": "2026-12-13T23:07+00:00",
    "nuevos": 1,
    "ok": true,
    "segundos": 9
