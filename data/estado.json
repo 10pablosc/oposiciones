@@ -53,7 +53,6 @@
   "BOP-SE-2026-176010": "2026-09-10T00:00+00:00",
   "BOP-SE-2026-184023": "2026-09-22T00:00+00:00",
   "BOP-SE-2026-194035": "2026-10-06T00:00+00:00",
-  "BOP-SE-2026-198008": "2026-10-13T00:00+00:00",
   "BOP-SE-2026-203012": "2026-10-20T00:00+00:00",
   "BOP-SE-2026-203031": "2026-10-20T00:00+00:00",
   "BOP-SE-2026-203032": "2026-10-20T00:00+00:00",
@@ -61,7 +60,6 @@
   "BOP-SE-2026-206005": "2026-10-23T00:00+00:00",
   "BOP-SE-2026-208002": "2026-10-27T00:00+00:00",
   "BOP-SE-2026-209033": "2026-10-28T00:00+00:00",
-  "BOP-SE-2026-211007": "2026-10-30T00:00+00:00",
   "BOP-SE-2026-212007": "2026-11-03T00:00+00:00",
   "BOP-SE-2026-212011": "2026-11-03T00:00+00:00",
   "BOP-SE-2026-212014": "2026-11-03T00:00+00:00",
@@ -75,7 +73,6 @@
   "BOP-SE-2026-218011": "2026-11-11T00:00+00:00",
   "BOP-SE-2026-218013": "2026-11-11T00:00+00:00",
   "BOP-SE-2026-218014": "2026-11-11T00:00+00:00",
-  "BOP-SE-2026-219011": "2026-11-12T00:00+00:00",
   "BOP-SE-2026-219014": "2026-11-12T00:00+00:00",
   "BOP-SE-2026-220016": "2026-11-13T00:00+00:00",
   "BOP-SE-2026-222008": "2026-11-17T00:00+00:00",
@@ -115,7 +112,18 @@
   "BOP-SE-2026-236034": "2026-12-09T22:46+00:00",
   "BOP-SE-2026-237001": "2026-12-11T00:39+00:00",
   "BOP-SE-2026-237017": "2026-12-11T00:39+00:00",
-  "BOP-SE-2026-238008": "2026-12-11T00:39+00:00"
+  "BOP-SE-2026-238008": "2026-12-11T00:39+00:00",
+  "BOP-SE-2026-239008": "2026-12-15T04:02+00:00",
+  "BOP-SE-2026-239012": "2026-12-15T04:02+00:00",
+  "BOP-SE-2026-239013": "2026-12-15T04:02+00:00",
+  "BOP-SE-2026-240001": "2026-12-15T04:02+00:00",
+  "BOP-SE-2026-240016": "2026-12-15T04:02+00:00",
+  "BOP-SE-2026-240017": "2026-12-15T04:02+00:00",
+  "BOP-SE-2026-240018": "2026-12-15T04:02+00:00",
+  "BOP-SE-2026-240019": "2026-12-15T04:02+00:00",
+  "BOP-SE-2026-240020": "2026-12-15T04:02+00:00",
+  "BOP-SE-2026-240021": "2026-12-15T04:02+00:00",
+  "BOP-SE-2026-240022": "2026-12-15T04:02+00:00"
  },
  "altas_iniciadas": true,
  "aperturas": {
@@ -164,7 +172,6 @@
  },
  "boe": {
   "procesados": [
-   "2025-12-14",
    "2025-12-15",
    "2025-12-16",
    "2025-12-17",
@@ -528,12 +535,12 @@
    "2026-12-10",
    "2026-12-11",
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-14"
   ]
  },
  "boe_scan": 2,
  "boe_vistos": {
-  "BOE-A-2026-25504": "2026-12-04",
   "BOE-A-2026-25677": "2026-12-07",
   "BOE-A-2026-25681": "2026-12-07",
   "BOE-A-2026-25689": "2026-12-07",
@@ -663,19 +670,18 @@
     233,
     234,
     235,
-    236
+    236,
+    237
    ]
   }
  },
  "boja_vistos": {
-  "https://www.juntadeandalucia.es/boja/2026/235/26": "2026-12-04",
   "https://www.juntadeandalucia.es/boja/2026/238/23": "2026-12-11",
   "https://www.juntadeandalucia.es/boja/2026/238/46": "2026-12-11",
   "https://www.juntadeandalucia.es/boja/2026/239/11": "2026-12-14"
  },
  "bop": {
   "procesados": [
-   "2025-12-14",
    "2025-12-15",
    "2025-12-16",
    "2025-12-17",
@@ -1039,7 +1045,9 @@
    "2026-12-10",
    "2026-12-11",
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-14",
+   "2026-12-15"
   ]
  },
  "bop_descartes": {
@@ -1497,15 +1505,66 @@
    "motivo": "Lista de admitidos, excluidos o aprobados",
    "titulo": "Lista provisional de personas admitidas y excluidas de la convocatoria para la creación de una bolsa de trabajo en la categoría de Auxiliar del Servicio de Ayuda a Domicilio",
    "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Lista-provisional-de-personas-admitidas-y-excluidas-de-la-convocatoria-para-la-creacion-de-una-bolsa-de-trabajo-en-la-categoria-de-Auxiliar-del-Servicio-de-Ayuda-a-Domicilio/"
+  },
+  "BOP-SE-2026-239005": {
+   "anunciante": "Aznalcázar",
+   "fecha": "2026-12-14",
+   "motivo": "Nombramiento o contratación de las personas aprobadas",
+   "titulo": "Nombramiento de funcionario de carrera de las personas que se citan en la categoría de Policía Local",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-funcionario-de-carrera-de-las-personas-que-se-citan-en-la-categoria-de-Policia-Local-00010/"
+  },
+  "BOP-SE-2026-239006": {
+   "anunciante": "Bollullos de la Mitación",
+   "fecha": "2026-12-14",
+   "motivo": "No es una convocatoria con plazo de solicitud",
+   "titulo": "Aprobación inicial de las bases para la adhesión de establecimientos colaboradores al programa municipal de tarjetas monedero para la adquisición de alimentos y productos de higiene de primera necesidad",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Aprobacion-inicial-de-las-bases-para-la-adhesion-de-establecimientos-colaboradores-al-programa-municipal-de-tarjetas-monedero-para-la-adquisicion-de-alimentos-y-productos-de-higiene-de-primera-necesid/"
+  },
+  "BOP-SE-2026-240005": {
+   "anunciante": "Sociedad Ayuda a Domicilio de El Cuervo, SLU",
+   "fecha": "2026-12-15",
+   "motivo": "Oferta de empleo público (todavía no es la convocatoria)",
+   "titulo": "Oferta de empleo público 2026",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Oferta-de-empleo-publico-2026-00048/"
+  },
+  "BOP-SE-2026-240010": {
+   "anunciante": "Isla Mayor",
+   "fecha": "2026-12-15",
+   "motivo": "Nombramiento o contratación de las personas aprobadas",
+   "titulo": "Nombramiento de funcionario de carrera de las personas que se citan en la categoría de Auxiliar Administrativo y creación de bolsa de trabajo con el resto de aspirantes a las plazas",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-funcionario-de-carrera-de-las-personas-que-se-citan-en-la-categoria-de-Auxiliar-Administrativo-y-creacion-de-bolsa-de-trabajo-con-el-resto-de-aspirantes-a-las-plazas-00001/"
+  },
+  "BOP-SE-2026-240024": {
+   "anunciante": "Santiponce",
+   "fecha": "2026-12-15",
+   "motivo": "Nombramiento o contratación de las personas aprobadas",
+   "titulo": "Nombramiento de funcionario de carrera de las personas que se citan en la categoría de Oficial de la Policía Local",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-funcionario-de-carrera-de-las-personas-que-se-citan-en-la-categoria-de-Oficial-de-la-Policia-Local-00001/"
+  },
+  "BOP-SE-2026-240025": {
+   "anunciante": "Servicio de Recursos Humanos",
+   "fecha": "2026-12-15",
+   "motivo": "Tribunal",
+   "titulo": "Modificación de la composición del tribunal de la convocatoria para la provisión, en turno libre, de siete plazas de Trabajador Social (OEP 2022 y 2023)",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Modificacion-de-la-composicion-del-tribunal-de-la-convocatoria-para-la-provision-en-turno-libre-de-siete-plazas-de-Trabajador-Social-OEP-2022-y-2023/"
+  },
+  "BOP-SE-2026-240027": {
+   "anunciante": "Utrera",
+   "fecha": "2026-12-15",
+   "motivo": "Nombramiento o contratación de las personas aprobadas",
+   "titulo": "Nombramiento de funcionario de carrera de las personas que se citan en la categoría de Policía Local",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-funcionario-de-carrera-de-las-personas-que-se-citan-en-la-categoria-de-Policia-Local-00011/"
+  },
+  "BOP-SE-2026-240028": {
+   "anunciante": "Villanueva de San Juan",
+   "fecha": "2026-12-15",
+   "motivo": "Nombramiento o contratación de las personas aprobadas",
+   "titulo": "Nombramiento de funcionario de carrera de las personas que se citan en la categoría de Policía Local",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-funcionario-de-carrera-de-las-personas-que-se-citan-en-la-categoria-de-Policia-Local-00012/"
   }
  },
  "bop_descartes_v": 3,
  "bop_vistos": {
-  "BOP-SE-2026-235007": "2026-12-04",
-  "BOP-SE-2026-235008": "2026-12-04",
-  "BOP-SE-2026-235030": "2026-12-04",
-  "BOP-SE-2026-235032": "2026-12-04",
-  "BOP-SE-2026-235042": "2026-12-04",
   "BOP-SE-2026-236017": "2026-12-09",
   "BOP-SE-2026-236029": "2026-12-09",
   "BOP-SE-2026-236030": "2026-12-09",
@@ -1515,7 +1574,18 @@
   "BOP-SE-2026-236034": "2026-12-09",
   "BOP-SE-2026-237001": "2026-12-10",
   "BOP-SE-2026-237017": "2026-12-10",
-  "BOP-SE-2026-238008": "2026-12-11"
+  "BOP-SE-2026-238008": "2026-12-11",
+  "BOP-SE-2026-239008": "2026-12-14",
+  "BOP-SE-2026-239012": "2026-12-14",
+  "BOP-SE-2026-239013": "2026-12-14",
+  "BOP-SE-2026-240001": "2026-12-15",
+  "BOP-SE-2026-240016": "2026-12-15",
+  "BOP-SE-2026-240017": "2026-12-15",
+  "BOP-SE-2026-240018": "2026-12-15",
+  "BOP-SE-2026-240019": "2026-12-15",
+  "BOP-SE-2026-240020": "2026-12-15",
+  "BOP-SE-2026-240021": "2026-12-15",
+  "BOP-SE-2026-240022": "2026-12-15"
  },
  "comprobacion": {
   "coinciden": 27,
@@ -3303,7 +3373,7 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223518&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-12-13T23:07+00:00",
+  "fecha": "2026-12-15T04:02+00:00",
   "ok": true,
   "por_ambito": {
    "Estado (ámbito nacional)": 122,
@@ -6504,7 +6574,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26124",
-   "visto": "2026-12-13"
+   "visto": "2026-12-15"
   },
   "BOE-A-2026-26126": {
    "departamento": "MINISTERIO DE TRABAJO Y ECONOMÍA SOCIAL",
@@ -6514,7 +6584,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo en el Instituto Nacional de Seguridad y Salud en el Trabajo.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26126",
-   "visto": "2026-12-13"
+   "visto": "2026-12-15"
   },
   "BOE-A-2026-26128": {
    "departamento": "MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES",
@@ -6524,7 +6594,17 @@
    "tipo": "provision",
    "titulo": "Resolución de 1 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26128",
-   "visto": "2026-12-13"
+   "visto": "2026-12-15"
+  },
+  "BOE-A-2026-26190": {
+   "departamento": "CONSEJO DE SEGURIDAD NUCLEAR",
+   "fecha": "2026-12-14",
+   "id": "BOE-A-2026-26190",
+   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
+   "tipo": "provision",
+   "titulo": "Resolución de 4 de diciembre de 2026, del Consejo de Seguridad Nuclear, por la que se convoca concurso específico para la provisión de puestos de trabajo.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26190",
+   "visto": "2026-12-15"
   },
   "BOJA-2026-127-27": {
    "departamento": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
@@ -6991,7 +7071,6 @@
   "BOP-SE-2026-176010": "pendiente",
   "BOP-SE-2026-184023": "pendiente",
   "BOP-SE-2026-194035": "pendiente",
-  "BOP-SE-2026-198008": "abierto",
   "BOP-SE-2026-203012": "abierto",
   "BOP-SE-2026-203031": "pendiente",
   "BOP-SE-2026-203032": "pendiente",
@@ -6999,7 +7078,6 @@
   "BOP-SE-2026-206005": "abierto",
   "BOP-SE-2026-208002": "pendiente_sin_plazo",
   "BOP-SE-2026-209033": "pendiente",
-  "BOP-SE-2026-211007": "sin_determinar",
   "BOP-SE-2026-212007": "sin_determinar",
   "BOP-SE-2026-212011": "pendiente",
   "BOP-SE-2026-212014": "sin_determinar",
@@ -7013,7 +7091,6 @@
   "BOP-SE-2026-218011": "sin_determinar",
   "BOP-SE-2026-218013": "pendiente",
   "BOP-SE-2026-218014": "abierto",
-  "BOP-SE-2026-219011": "abierto",
   "BOP-SE-2026-219014": "sin_determinar",
   "BOP-SE-2026-220016": "abierto",
   "BOP-SE-2026-222008": "sin_determinar",
@@ -7053,26 +7130,37 @@
   "BOP-SE-2026-236034": "abierto",
   "BOP-SE-2026-237001": "sin_determinar",
   "BOP-SE-2026-237017": "pendiente",
-  "BOP-SE-2026-238008": "sin_determinar"
+  "BOP-SE-2026-238008": "sin_determinar",
+  "BOP-SE-2026-239008": "abierto",
+  "BOP-SE-2026-239012": "pendiente",
+  "BOP-SE-2026-239013": "pendiente",
+  "BOP-SE-2026-240001": "pendiente",
+  "BOP-SE-2026-240016": "abierto",
+  "BOP-SE-2026-240017": "abierto",
+  "BOP-SE-2026-240018": "abierto",
+  "BOP-SE-2026-240019": "abierto",
+  "BOP-SE-2026-240020": "abierto",
+  "BOP-SE-2026-240021": "abierto",
+  "BOP-SE-2026-240022": "abierto"
  },
  "fuentes": {
   "BOE": {
-   "fecha": "2026-12-13T23:06+00:00",
+   "fecha": "2026-12-15T04:02+00:00",
    "nuevos": 0,
    "ok": true,
-   "segundos": 3
+   "segundos": 2
   },
   "BOJA": {
-   "fecha": "2026-12-13T23:06+00:00",
-   "nuevos": 1,
+   "fecha": "2026-12-15T04:02+00:00",
+   "nuevos": 0,
    "ok": true,
-   "segundos": 11
+   "segundos": 7
   },
   "BOP": {
-   "fecha": "2026-12-13T23:07+00:00",
-   "nuevos": 1,
+   "fecha": "2026-12-15T04:02+00:00",
+   "nuevos": 12,
    "ok": true,
-   "segundos": 9
+   "segundos": 29
   }
  },
  "pag_detalles": {
