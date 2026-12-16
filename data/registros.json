@@ -12949,5 +12949,81 @@
   "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-especificas-de-la-convocatoria-para-la-provision-por-promocion-interna-de-once-plazas-de-Peon-de-Limpieza-de-dependencias-municipales-fijo-discontinuo-a-tiempo-parcial-9333-de-la-jornada/",
   "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1797292865526-final-3671a754.pdf",
   "v": 10
+ },
+ "BOP-SE-2026-241009": {
+  "ambito": "Provincia de Sevilla",
+  "bop_num": 241,
+  "categoria": "ayuntamiento",
+  "denominacion": "Inspector de la Policía Local",
+  "fecha_publicacion": "2026-12-16",
+  "fuente": "BOP",
+  "grupo": "A2",
+  "id": "BOP-SE-2026-241009",
+  "localidad": "Dos Hermanas",
+  "ocr": false,
+  "organismo": "Ayuntamiento de Dos Hermanas",
+  "orig": {
+   "anunciante": "Dos Hermanas",
+   "cve": "BOP-SE-2026-241009",
+   "fecha": "2026-12-16",
+   "titulo": "Bases de la convocatoria para la provisión, por promoción interna, de una plaza de Inspector de la Policía Local, vacante en la plantilla de personal funcionario (OEP 2026)",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-provision-por-promocion-interna-de-una-plaza-de-Inspector-de-la-Policia-Local-vacante-en-la-plantilla-de-personal-funcionario-OEP-2026/"
+  },
+  "personal": "Funcionario",
+  "plazas": 1,
+  "plazo": {
+   "boletin": "BOE",
+   "frase": "plazo de 20 días hábiles contados a partir del día siguiente al de la publicación del anuncio de la convocatoria en el «Boletín Oficial del Estado».",
+   "n": 20,
+   "tipo": "habiles"
+  },
+  "requisitos": "3. REQUISITOS DE LAS PERSONAS ASPIRANTES Para participar en el proceso selectivo las personas aspirantes deberán reunir, antes de que termine el último día de presentación de solicitudes y mantenerlo hasta la finalización del proceso selectivo que se verá culminado con la Toma de Posesión, los siguientes requisitos:\na) Encontrarse en situación de servicio activo en la plantilla del Cuerpo de la Policía Local del Ayuntamiento de Dos Hermanas, en la categoría de Subinspector/a, o en una situación administrativa que, conforme a la legislación básica en materia de función pública, otorgue derecho a participar en convocatorias de promoción interna.\nb) Haber permanecido, como mínimo, dos años en la categoría de Subinspector/a como personal funcionario de carrera de los Cuerpos de la Policía Local de Andalucía. A estos efectos se computará el tiempo de permanencia en situación de segunda actividad por causa de embarazo o riesgo durante la lactancia natural.\nc) Estar en posesión de titulación universitaria de Grado, Diplomatura, Ingeniería Técnica, Arquitectura Técnica o equivalente, correspondiente al Subgrupo A2, conforme al artículo 19 del Decreto 8/2026.\nd) Carecer de anotaciones por faltas graves o muy graves en su expediente personal en virtud de resolución firme, no computándose a estos efectos las que hayan sido canceladas.\ne) No hallarse en situación administrativa de segunda actividad, salvo que sea por causa de embarazo o riesgo durante la lactancia natural.\nEn el supuesto de estar en posesión de un título equivalente al exigido en la Convocatoria, habrá de alegarse documentalmente la norma que establezca la equivalencia o, en su defecto, acompañar certificado expedido por el órgano competente que acredite dicha equivalencia.\ncomprobada mediante el CSV: 16340630627164141530 en https://sede.doshermanas.es/validacion Los requisitos anteriores deberán poseerse el día de finalización del plazo de presentación de solicitudes y mantenerse hasta el momento de la toma de posesión, debiendo acreditarse documentalmente antes del inicio del curso de capacitación, sin perjuicio de que el presente Ayuntamiento determine que alguno de ellos deba acreditarse ya en el momento de presentación de solicitudes.",
+  "requisitos_generales": null,
+  "sin_texto": false,
+  "sistema": "Concurso-oposición",
+  "tipo": "Promoción interna",
+  "titulacion": null,
+  "titulo_oficial": "Bases de la convocatoria para la provisión, por promoción interna, de una plaza de Inspector de la Policía Local, vacante en la plantilla de personal funcionario (OEP 2026)",
+  "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-provision-por-promocion-interna-de-una-plaza-de-Inspector-de-la-Policia-Local-vacante-en-la-plantilla-de-personal-funcionario-OEP-2026/",
+  "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1797379228565-final-27918286.pdf",
+  "v": 10
+ },
+ "BOP-SE-2026-241015": {
+  "ambito": "Provincia de Sevilla",
+  "bop_num": 241,
+  "categoria": "ayuntamiento",
+  "denominacion": "Oficial 1.ª Electricista",
+  "fecha_publicacion": "2026-12-16",
+  "fuente": "BOP",
+  "grupo": "Laboral (grupo III)",
+  "id": "BOP-SE-2026-241015",
+  "localidad": "Mairena del Aljarafe",
+  "ocr": false,
+  "organismo": "Ayuntamiento de Mairena del Aljarafe",
+  "orig": {
+   "anunciante": "Mairena del Aljarafe",
+   "cve": "BOP-SE-2026-241015",
+   "fecha": "2026-12-16",
+   "titulo": "Bases de la convocatoria para la provisión, por promoción interna, de dos plazas de Oficial 1.ª Electricista, vacantes en la plantilla de personal laboral (OEP 2023)",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-provision-por-promocion-interna-de-dos-plazas-de-Oficial-1-Electricista-vacantes-en-la-plantilla-de-personal-laboral-OEP-2023/"
+  },
+  "personal": "Laboral",
+  "plazas": 2,
+  "plazo": {
+   "boletin": "BOE",
+   "frase": "plazo de presentación de solicitudes será de veinte (20) días hábiles contados a partir del día siguiente a la publicación del anuncio del extracto de la convocatoria en el «Boletín Oficial del Estado».",
+   "n": 20,
+   "tipo": "habiles"
+  },
+  "requisitos": "CUARTA.- REQUISITOS DE LAS PERSONAS ASPIRANTES.\nPara par cipar en el proceso selec vo las personas aspirantes deberán reunir, antes de que termine el úl mo día de presentación de solicitudes, los siguientes requisitos:\n•   Tener la nacionalidad española, sin perjuicio de la posibilidad de par cipación de las personas de nacionalidad de otros Estados, de acuerdo con lo establecido en el ar culo 57 del Real Decreto Legisla vo 5/2015, de 30 de octubre, por el que se aprueba el Texto Refundido del Estatuto Básico del Empleado Público, con el alcance y efectos en él previstos.\n•   Poseer la capacidad funcional para el desempeño de las tareas.\n•   Tener cumplidos dieciséis años y no exceder, en su caso, de la edad máxima de jubilación forzosa.\n•   No haber sido separado mediante expediente disciplinario del servicio de cualquiera de las Administraciones Públicas o de los órganos cons tucionales o estatutarios de las Comunidades Autónomas, ni hallarse en inhabilitación absoluta o especial para empleos o cargos públicos por resolución judicial, para el acceso al cuerpo o escala de funcionario, o para ejercer funciones similares a las que desempeñaban en el caso del personal laboral, en el que hubiese sido separado o inhabilitado. En el caso de ser nacional de otro Estado, no hallarse inhabilitado o en situación equivalente ni haber sido some do a sanción disciplinaria o equivalente que impida, en su Estado, en los mismos términos el acceso al empleo público.\n•   Estar en posesión de la siguiente tulación: tulo de Bachiller, Formación Profesional de Segundo Grado (Técnico o Técnica Especialista o Técnica o Técnico Superior) o cer ﬁcado de profesionalidad de nivel 3 que acredite la cualiﬁcación profesional para cada una de las categorías profesionales de este Grupo, o equivalente (deberá acreditarse equivalencia). No obstante lo anterior, no se exigirá el requisito de la tulación cuando se trate de personal laboral ﬁjo/a, con cuatro años de permanencia en el mismo grupo profesional, pudiendo promocionar en dicho grupo al grupo profesional inmediatamente superior, sin necesidad de tener la tulación exigida, siempre que cuenten con la exigida en el grupo profesional desde el que acceden.\nLas personas aspirantes con tulaciones obtenidas en el extranjero deberán acreditar que están en posesión de la correspondiente convalidación o de la credencial de homologación a tulo habilitante español o equivalente.\n•    Tener la condición de personal laboral ﬁjo del Ayuntamiento de Mairena del Aljarafe, y contar con una an güedad mínima de 2 años en el mismo o dis nto grupo, con un máximo de dos Grupos Profesionales.",
+  "requisitos_generales": null,
+  "sin_texto": false,
+  "sistema": "Concurso-oposición",
+  "tipo": "Promoción interna",
+  "titulacion": null,
+  "titulo_oficial": "Bases de la convocatoria para la provisión, por promoción interna, de dos plazas de Oficial 1.ª Electricista, vacantes en la plantilla de personal laboral (OEP 2023)",
+  "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-provision-por-promocion-interna-de-dos-plazas-de-Oficial-1-Electricista-vacantes-en-la-plantilla-de-personal-laboral-OEP-2023/",
+  "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1797379238240-final-74d9ee5f.pdf",
+  "v": 10
  }
 }
