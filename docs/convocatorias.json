@@ -1,656 +1,8 @@
 {
- "actualizado": "2026-12-15T04:02+00:00",
+ "actualizado": "2026-12-16T03:38+00:00",
  "comprobacion": {
   "coinciden": 27,
   "excluidas": [
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23922",
-    "coincide_con": null,
-    "denominacion": "ENFERMERIA - Obstétrico-Ginecológico (Matrón/a).",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "4 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23922",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23922"
-    },
-    "ref": "223263",
-    "titulacion": "Enfermero/a Especialista en Enfermería Obstétrico-Ginecológica, o equivalente.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223263&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Alergología",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "2 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223227",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223227&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Anatomía Patológica",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223228",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223228&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Anestesiología y Reanimación",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "3 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223229",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223229&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Aparato Digestivo",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "3 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223230",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223230&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Cardiología",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "5 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223231",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223231&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Cirugía General y del Aparato Digestivo",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "4 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223232",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223232&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Cirugía Ortopédica y Traumatología",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "4 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223233",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223233&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Dermatología Médico-Quirúrgica y Venereología",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "2 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223235",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223235&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Endocrinología y Nutrición",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "2 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223236",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223236&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Farmacia Hospitalaria",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "2 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223237",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223237&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Medicina Familiar y Comunitaria",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "13 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223239",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223239&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Medicina Física y Rehabilitación",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "4 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223240",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223240&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Medicina Interna",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "2 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223241",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223241&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Medicina Preventiva y Salud Pública",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223242",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223242&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Medicina del Trabajo",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "2 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223238",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223238&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Microbiología y Parasitología",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223243",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223243&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Nefrología",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223244",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223244&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Neumología",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "3 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223245",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223245&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Neurofisiología Clínica",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223246",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223246&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Neurología",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "3 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223247",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223247&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Obstetricia y Ginecología",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223248",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223248&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Oftalmología",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "2 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223249",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223249&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Oncología Médica",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "2 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223250",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223250&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Pediatría de Atención Primaria",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "9 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223251",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223251&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Pediatría y sus Áreas Específicas",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223252",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223252&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Psicología Clínica",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "7 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223253",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223253&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Psiquiatría",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "6 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223254",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223254&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Radiodiagnóstico",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "4 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223255",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223255&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Radiofísica Hospitalaria",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "8 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223256",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223256&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Reumatología",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223257",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223257&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Urología",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "3 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223258",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223258&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO SANITARIO - Médico/a de Admisión y Documentación Clínica",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "2 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223260",
-    "titulacion": "Título de Licenciado/a en Medicina y Cirugía o Graduado/a en Medicina.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223260&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO SANITARIO - Médico/a de Emergencias",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "2 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223261",
-    "titulacion": "Título de Médico/a Especialista o poseer la certificación habilitadora prevista en el artículo 3 del Real Decreto 853/1993, de 4 de junio.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223261&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO SANITARIO - Médico/a de Urgencia Hospitalaria",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "7 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223259",
-    "titulacion": "Título de Médico/a Especialista o poseer la certificación habilitadora prevista en el artículo 3 del Real Decreto 853/1993, de 4 de junio.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223259&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO SANITARIO - Médico/a de Urgencias Atención Primaria",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "7 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223262",
-    "titulacion": "Título de Médico/a Especialista o poseer la certificación habilitadora prevista en el artículo 3 del Real Decreto 853/1993, de 4 de junio.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223262&selectorServicio=bolsa_empleo"
-   },
    {
     "ambito": "Estado (ámbito nacional)",
     "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24218",
@@ -1786,17 +1138,52 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223518&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-12-15T04:02+00:00",
+  "fecha": "2026-12-16T03:38+00:00",
   "ok": true,
   "por_ambito": {
-   "Estado (ámbito nacional)": 122,
+   "Estado (ámbito nacional)": 86,
    "Junta de Andalucía (ámbito autonómico)": 1,
    "Provincia de Sevilla (ámbito local)": 3
   },
   "posibles_omisiones": [],
-  "total": 126
+  "total": 90
  },
  "convocatorias": [
+  {
+   "abre_plazo": null,
+   "alta": "2026-12-16T03:38+00:00",
+   "ambito": "Provincia de Sevilla",
+   "denominacion": "Contratos laborales en el marco de proyectos específicos de I+D+F",
+   "departamento": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
+   "en_boe": false,
+   "estado": "abierto",
+   "fecha_boe": null,
+   "fecha_publicacion": "2026-12-16",
+   "fin_estimado": false,
+   "fin_oficial": null,
+   "fin_plazo": "2026-12-31",
+   "fin_plazo_max": null,
+   "fuente": "BOJA",
+   "grupo": "Sin determinar",
+   "id": "BOJA-2026-241-39",
+   "localidad": "Alcalá del Río",
+   "lugares_texto": "Alcalá del Río",
+   "ocr": false,
+   "organismo": "Instituto Andaluz de Investigación y Formación Agraria, Pesquera, Alimentaria y de la Producción Ecológica",
+   "personal": "Laboral",
+   "plazas": null,
+   "plazo_texto": "plazo de presentación de solicitudes será de diez días hábiles contado desde el día hábil siguiente al de la fecha de publicación en el Boletín Oficial de la Junta de Andalucía de esta resolución de convocatoria, comenzando dicho plazo a las 00:00 horas del primer día y finalizando a las 24:00 horas del último día.",
+   "requisitos": "Además de los requisitos específicos anteriormente mencionados, la persona solicitante deberá reunir los siguientes requisitos generales:\na) Tener nacionalidad española o ser nacional de otro Estado en los términos del artículo 57 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el Texto Refundido de la Ley del Estatuto Básico del Empleado Público.\nb) Poseer la capacidad funcional para el desempeño de las tareas.\nc) No haber sido separado mediante expediente disciplinario del servicio de cualquiera de las Administraciones Públicas o de los órganos constitucionales o estatutarios de las Comunidades Autónomas, ni hallarse en inhabilitación absoluta o especial para empleos o cargos públicos por resolución judicial, o para ejercer funciones similares a las que desempeñaban en el caso del personal laboral, en el que hubiese sido separado o inhabilitado. En el caso de ser nacional de otro Estado, no hallarse inhabilitado o en situación equivalente ni haber sido sometido a sanción disciplinaria o equivalente que impida, en su Estado, en los mismos términos el acceso al empleo público.\nd) Tener cumplidos la edad de dieciocho años y no haber cumplido la edad de jubilación legalmente establecida.\ne) No padecer enfermedad ni estar afectado/a por limitación física o psíquica que sea incompatible con el desempeño de las correspondientes funciones.\nf) Las personas aspirantes que no posean la nacionalidad española deberán acreditar un conocimiento adecuado del castellano.\nLos requisitos de participación exigidos deberán mantenerse a lo largo del proceso selectivo y hasta el momento de la toma de posesión en el puesto adjudicado.\nSegundo. Solicitudes, plazo de presentación y documentación.\n1. La solicitud deberá ajustarse a lo indicado en el portal web IFAPA, en el apartado «Oficina Virtual/ Empleo Público», en la siguiente dirección:\n2. Las solicitudes, se presentarán única y exclusivamente de forma telemática, preferentemente en la Ventanilla Electrónica indicada en la anterior dirección web, de conformidad con lo dispuesto en el artículo único punto 3 del Decreto-ley 27/2020, de 22 de octubre.\nLas incidencias técnicas relativas al proceso de presentación de solicitudes serán atendidas en el correo electrónico contacta.ifapa@juntadeandalucia.es\n3. Finalizado el plazo de presentación de solicitudes, los aspirantes quedan sujetos a los datos proporcionados en su solicitud y a la documentación adjunta, sin posibilidad de modificar la puntuación declarada en el autobaremo. No obstante, se permitirá la subsanación de los requisitos de participación y méritos que hayan sido previamente declarados en el autobaremo.\n4. El plazo de presentación de solicitudes será de diez días hábiles contado desde el día hábil siguiente al de la fecha de publicación en el Boletín Oficial de la Junta de Andalucía de esta resolución de convocatoria, comenzando dicho plazo a las 00:00 horas del primer día y finalizando a las 24:00 horas del último día. A estos efectos y de conformidad con la Ley 39/2015, de 1 de octubre, los sábados no se consideran hábiles.\n5. La no presentación de la solicitud en tiempo y forma así como del autobaremo generado por la aplicación REME supondrá la exclusión definitiva de la persona solicitante.\n6. La no presentación de la documentación acreditativa de los requisitos exigidos, supondrá la exclusión de la persona solicitante.\n7. A la solicitud deberá acompañarse la siguiente documentación que se indique a continuación en copia digitalizada. En el caso de que alguno de los documentos conste de contenido en ambas caras, deberá presentarla por ambas:\na) Acreditación de la nacionalidad en caso de que no sea española, o bien en caso de que siendo española, la persona solicitante no consienta expresamente su consulta a través del sistema de verificación de identidad.\nb) Documentación acreditativa en vigor de los requisitos específicos que se detallan en el Anexo I:\nTitulación o titulaciones académica; o […]",
+   "requisitos_generales": null,
+   "sistema": "Sin determinar",
+   "tipo": "Acceso libre",
+   "tipo_organismo": "Junta de Andalucía",
+   "titulacion": null,
+   "titulo_oficial": "Resolución de 2 de diciembre de 2026, de la Presidencia del Instituto Andaluz de Investigación y Formación Agraria, Pesquera, Alimentaria y de la Producción Ecológica, por la que se efectúa la convocatoria de contratos laborales en el marco de proyectos específicos de I+D+F.",
+   "url_bases": "https://www.juntadeandalucia.es/boja/2026/241/39",
+   "url_boe": null,
+   "url_pdf": null
+  },
   {
    "abre_plazo": null,
    "alta": "2026-12-15T04:02+00:00",
@@ -2076,6 +1463,41 @@
    "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-generales-de-las-convocatorias-para-la-provision-por-turno-libre-y-por-turno-de-reserva-a-discapacidad-de-plazas-vacantes-en-las-plantillas-de-personal-funcionario-y-laboral-de-las-ofertas-de-00001/",
    "url_boe": null,
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1797292815263-final-71c76ba7.pdf"
+  },
+  {
+   "abre_plazo": null,
+   "alta": "2026-12-16T03:38+00:00",
+   "ambito": "Toda España (con plazas en Sevilla)",
+   "denominacion": "Cuerpo de Ingenieros Técnicos de Obras Públicas",
+   "departamento": "Ministerio de Transportes y Movilidad Sostenible",
+   "en_boe": true,
+   "estado": "abierto",
+   "fecha_boe": "2026-12-15",
+   "fecha_publicacion": "2026-12-15",
+   "fin_estimado": true,
+   "fin_oficial": null,
+   "fin_plazo": "2027-01-15",
+   "fin_plazo_max": null,
+   "fuente": "BOE",
+   "grupo": "A2",
+   "id": "BOE-A-2026-26270",
+   "localidad": "Toda España",
+   "lugares_texto": null,
+   "ocr": false,
+   "organismo": "Ministerio de Transportes y Movilidad Sostenible",
+   "personal": "Sin determinar",
+   "plazas": null,
+   "plazo_texto": "plazo de presentación de solicitudes de veinte días hábiles contados a partir del día siguiente al de la fecha de publicación de esta convocatoria en el «Boletín Oficial del Estado».",
+   "requisitos": "3. Requisitos de las personas aspirantes\n3.1 Las personas aspirantes deberán poseer en el día de finalización del plazo de presentación de solicitudes y mantener hasta el momento de la toma de posesión como personal funcionario de carrera los requisitos exigidos.\nRequisitos generales de participación\n3.2 Nacionalidad: Las personas aspirantes deberán tener la nacionalidad española.\nTambién podrán participar, como personal funcionario, en igualdad de condiciones que los españoles, con excepción de aquellos empleos públicos que directa o indirectamente impliquen una participación en el ejercicio del poder público o en la salvaguardia de los intereses generales del Estado y de las Administraciones Públicas:\na. Las personas nacionales de los Estados Miembros de la Unión Europea.\nb. La persona cónyuge de los españoles y de los nacionales de otros Estados miembros de la Unión Europea, cualquiera que sea su nacionalidad siempre que no estén separados de derecho. Asimismo, con las mismas condiciones, podrán participar sus descendientes menores de veintiún años o mayores de dicha edad que sean dependientes.\nc. Las personas incluidas en el ámbito de aplicación de los Tratados Internacionales celebrados por la Unión Europea y ratificados por España en los que sea de aplicación la libre circulación de trabajadores.\nLas personas aspirantes no residentes en España incluidas en el apartado b), así como las personas extranjeras incluidas en el apartado c), deberán acompañar a su solicitud, documento que acredite las condiciones que se alegan. Todo ello en aplicación de lo dispuesto en el Real Decreto 543/2001, de 18 de mayo, sobre acceso al empleo público de la Administración General del Estado y sus Organismos públicos de nacionales de otros Estados a los que es de aplicación el derecho a la libre circulación de trabajadores.\n3.3 Capacidad: Poseer la capacidad funcional para el desempeño de las tareas.\n3.4 Edad: Tener cumplidos dieciséis años y no exceder, en su caso, de la edad máxima de jubilación forzosa.\n3.5 Habilitación: No haber sido separado mediante expediente disciplinario del servicio de cualquiera de las Administraciones Públicas o de los Organismos Constitucionales o Estatutarios de las Comunidades Autónomas, ni hallarse en inhabilitación absoluta o especial para empleos o cargos públicos por resolución judicial, para el acceso a cuerpos o escalas de personal funcionario de carrera, ni pertenecer al mismo cuerpo o escala al que se presenta. En el caso de las pruebas limitadas al acceso a una especialidad de un cuerpo o escala, no tener previamente reconocida la misma.\nEn caso de ser nacional de otro Estado, no hallarse inhabilitado o en situación equivalente ni haber sido sometido a sanción disciplinaria o equivalente que impida, en su Estado, en los mismos términos el acceso al empleo público.\n3.6 El personal funcionario español de Organismos Internacionales podrá acceder al empleo público siempre que posea la titulación requerida y supere los correspondientes procesos selectivos.\nEste personal tiene derecho a solicitar a la Comisión Permanente de Homologación la exención de la realización de pruebas encaminadas a acreditar conocimientos ya exigidos para el desempeño de sus puestos de origen. Esta petición deberá efectuarse con anterioridad al último día del plazo de presentación de solicitudes para participar en el proceso correspondiente y se acompañará de la acreditación de convocatorias, programas y pruebas superadas, así como de la correspondiente certificación expedida por el Organismo Internacional en cuestión. A estos efectos, se tendrá en cuenta lo establecido en el Real Decreto 182/1993, de 5 de febrero, sobre el acceso de funcionarios de nacionalidad española de Organismos internacionales a los cuerpos y escalas de la Administración General del Estado.\nTitulación\n3.7 Las personas aspirantes deberán estar en posesión o en condiciones de obtener el título de Ingeniero Técnico de Obras Públicas en cualquiera de sus […]",
+   "requisitos_generales": null,
+   "sistema": "Sin determinar",
+   "tipo": "Acceso libre",
+   "tipo_organismo": "Administración del Estado",
+   "titulacion": null,
+   "titulo_oficial": "Resolución de 3 de diciembre de 2026, de la Subsecretaría, por la que se convoca el proceso selectivo para el ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo de Ingenieros Técnicos de Obras Públicas.",
+   "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26270",
+   "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26270",
+   "url_pdf": null
   },
   {
    "abre_plazo": null,
@@ -2778,18 +2200,18 @@
    "url_pdf": null
   },
   {
-   "abre_plazo": null,
+   "abre_plazo": "2026-12-16T03:38+00:00",
    "alta": "2026-12-04T07:24+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Técnico de Gestión en Contratación",
    "departamento": "",
-   "en_boe": false,
-   "estado": "pendiente",
-   "fecha_boe": null,
+   "en_boe": true,
+   "estado": "abierto",
+   "fecha_boe": "2026-12-15",
    "fecha_publicacion": "2026-12-04",
-   "fin_estimado": false,
+   "fin_estimado": true,
    "fin_oficial": null,
-   "fin_plazo": null,
+   "fin_plazo": "2027-01-15",
    "fin_plazo_max": null,
    "fuente": "BOP",
    "grupo": "A2",
@@ -2800,7 +2222,7 @@
    "organismo": "Ayuntamiento de Tomares",
    "personal": "Funcionario",
    "plazas": 1,
-   "plazo_texto": "plazo de presentación de solicitudes será de veinte días hábiles contados a partir del siguiente a la publicación del anuncio del extracto de la convocatoria en el «Boletín Oficial del Estado».",
+   "plazo_texto": "plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
    "requisitos": "5.- Requisitos de las personas aspirantes Para participar en el proceso selectivo, las personas aspirantes, deberán reunir, antes de que termine el último día de presentación de solicitudes y mantenerlo hasta la finalización del proceso selectivo que se verá culminado con el llamamiento para el nombramiento, los siguientes requisitos:\n Ser Funcionario/a de carrera del Excmo. Ayuntamiento de Tomares, y haber prestado servicios, durante al menos dos años, como personal funcionario de carrera de Administración General, subescala administrativa, grupo C, subgrupo C1 .\n Encontrarse en servicio activo o asimilado en el momento de la convocatoria de este proceso.\n No hallarse incurso/a en causa de incompatibilidad específicas prevista en la legislación vigente.\n Poseer la capacidad funcional para el desempeño de las tareas.\n No haber sido separado mediante expediente disciplinario del servicio de cualquiera de las Administraciones Públicas o de los órganos constitucionales o estatutarios de las Comunidades Autónomas, ni hallarse en inhabilitación absoluta o especial para empleos o cargos públicos por resolución judicial, para el acceso al cuerpo o escala de funcionario, o para ejercer funciones similares a las que desempeñaban en el caso del personal laboral, en el que hubiese sido separado o inhabilitado. En el caso de ser nacional de otro Estado, no hallarse inhabilitado o en situación equivalente ni haber sido sometido a sanción disciplinaria o equivalente que impida, en su Estado, en los mismos términos el acceso al empleo público.\n Estar en posesión, o en condiciones de obtenerlo en la fecha de finalización del plazo de presentación de instancias del título de grado, diplomatura o licenciatura universitaria o equivalente  Haber abonado la tasa correspondiente a los derechos de examen en plazo de solicitud de participación.",
    "requisitos_generales": null,
    "sistema": "Concurso",
@@ -2809,7 +2231,7 @@
    "titulacion": null,
    "titulo_oficial": "Bases de la convocatoria para la provisión, por promoción interna, de una plaza de Técnico de Gestión en Contratación, vacante en la plantilla de personal funcionario (OEP 2025)",
    "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-provision-por-promocion-interna-de-una-plaza-de-Tecnico-de-Gestion-en-Contratacion-vacante-en-la-plantilla-de-personal-funcionario-OEP-2025/",
-   "url_boe": null,
+   "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26301",
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1796342522235-final-712368aa.pdf"
   },
   {
@@ -3581,76 +3003,6 @@
    "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25148",
    "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25148",
    "url_pdf": null
-  },
-  {
-   "abre_plazo": null,
-   "alta": "2026-11-27T00:00+00:00",
-   "ambito": "Provincia de Sevilla",
-   "denominacion": "Bolsa de la contratación laboral temporal de servicios de limpieza extraordinarios de Feria",
-   "departamento": "",
-   "en_boe": false,
-   "estado": "abierto",
-   "fecha_boe": null,
-   "fecha_publicacion": "2026-11-27",
-   "fin_estimado": true,
-   "fin_oficial": null,
-   "fin_plazo": "2026-12-15",
-   "fin_plazo_max": null,
-   "fuente": "BOP",
-   "grupo": "Sin determinar",
-   "id": "BOP-SE-2026-230019",
-   "localidad": "La Puebla de Cazalla",
-   "lugares_texto": null,
-   "ocr": false,
-   "organismo": "Ayuntamiento de La Puebla de Cazalla",
-   "personal": "Laboral",
-   "plazas": null,
-   "plazo_texto": "plazo de presentación de solicitudes será de 10 días hábiles, contados desde el día siguiente al de la fecha de publicación del anuncio de la convocatoria en el «Boletín Oficial de la Provincia de Sevilla».",
-   "requisitos": "SEGUNDA. –REQUISITOS DE LAS PERSONAS ASPIRANTES.\n2.1. Para participar en el procedimiento selectivo, las personas aspirantes deberán reunir los siguientes requisitos:\na) Tener la nacionalidad española o cumplir los requisitos de acceso al empleo público previstos en el artículo 57 del texto refundido de la Ley del Estatuto Básico del Empleado Público.\nb) Poseer la capacidad funcional necesaria para el desempeño de las tareas propias del puesto de trabajo, sin perjuicio de los ajustes razonables que, en su caso, procedan.\nc) Tener cumplidos dieciséis años y no exceder de la edad máxima de jubilación forzosa legalmente establecida.\nd) No haber sido separado mediante expediente disciplinario del servicio de cualquiera de las Administraciones Públicas ni hallarse en situación de inhabilitación absoluta o especial para empleos o cargos públicos por resolución judicial, en los términos previstos en el artículo 56 del TREBEP.\ne) No estar incurso en causa legal de incompatibilidad, sin perjuicio de los supuestos legalmente previstos.\n2.2. Todos los requisitos deberán reunirse en la fecha de finalización del plazo de presentación de solicitudes y mantenerse durante el procedimiento selectivo y en el momento de la contratación.",
-   "requisitos_generales": null,
-   "sistema": "Oposición",
-   "tipo": "Bolsa o empleo temporal",
-   "tipo_organismo": "Ayuntamiento",
-   "titulacion": null,
-   "titulo_oficial": "Bases de la convocatoria para la creación de una bolsa de trabajo para la contratación laboral temporal de servicios de limpieza extraordinarios de Feria, Semana Santa, Navidad y otros eventos",
-   "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-creacion-de-una-bolsa-de-trabajo-para-la-contratacion-laboral-temporal-de-servicios-de-limpieza-extraordinarios-de-Feria-Semana-Santa-Navidad-y-otros-eventos-00001/",
-   "url_boe": null,
-   "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795737643760-final-57445e23.pdf"
-  },
-  {
-   "abre_plazo": null,
-   "alta": "2026-11-27T00:00+00:00",
-   "ambito": "Provincia de Sevilla",
-   "denominacion": "Categoría de Auxiliar de Ayuda a Domicilio (expte. 2026/TAB_01/000141)",
-   "departamento": "",
-   "en_boe": false,
-   "estado": "abierto",
-   "fecha_boe": null,
-   "fecha_publicacion": "2026-11-27",
-   "fin_estimado": true,
-   "fin_oficial": null,
-   "fin_plazo": "2026-12-15",
-   "fin_plazo_max": null,
-   "fuente": "BOP",
-   "grupo": "Sin determinar",
-   "id": "BOP-SE-2026-230005",
-   "localidad": "Alanís",
-   "lugares_texto": null,
-   "ocr": false,
-   "organismo": "Ayuntamiento de Alanís",
-   "personal": "Funcionario / Laboral",
-   "plazas": null,
-   "plazo_texto": "plazo de solicitudes Establecer un plazo de diez días hábiles para presentar solicitudes, contado desde el día siguiente al de la publicación del extracto de esta convocatoria en el Boletín Oficial de la Provincia de Sevilla, conforme a la base quinta.",
-   "requisitos": null,
-   "requisitos_generales": null,
-   "sistema": "Sin determinar",
-   "tipo": "Bolsa o empleo temporal",
-   "tipo_organismo": "Ayuntamiento",
-   "titulacion": null,
-   "titulo_oficial": "Bases de la convocatoria para la creación de una bolsa de empleo extraordinaria en la categoría de Auxiliar de Ayuda a Domicilio (expte. 2026/TAB_01/000141)",
-   "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-creacion-de-una-bolsa-de-empleo-extraordinaria-en-la-categoria-de-Auxiliar-de-Ayuda-a-Domicilio-expte-2026-TAB_01-000141/",
-   "url_boe": null,
-   "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795737620675-final-580ead4f.pdf"
   },
   {
    "abre_plazo": "2026-12-07T21:00+00:00",
@@ -4528,18 +3880,18 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1794355239032-final-107af467.pdf"
   },
   {
-   "abre_plazo": null,
+   "abre_plazo": "2026-12-16T03:38+00:00",
    "alta": "2026-11-11T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Auxiliar Administrativo",
    "departamento": "",
-   "en_boe": false,
-   "estado": "pendiente",
-   "fecha_boe": null,
+   "en_boe": true,
+   "estado": "abierto",
+   "fecha_boe": "2026-12-15",
    "fecha_publicacion": "2026-11-11",
-   "fin_estimado": false,
+   "fin_estimado": true,
    "fin_oficial": null,
-   "fin_plazo": null,
+   "fin_plazo": "2027-01-08",
    "fin_plazo_max": null,
    "fuente": "BOP",
    "grupo": "C2",
@@ -4550,7 +3902,7 @@
    "organismo": "Ayuntamiento de Las Navas de la Concepcion",
    "personal": "Funcionario",
    "plazas": 1,
-   "plazo_texto": "plazo de quince días hábiles contados a partir del día siguiente al de la publicación del anuncio de la convocatoria en el Boletín Oficial del Estado.",
+   "plazo_texto": "plazo de presentación de solicitudes será de quince días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
    "requisitos": null,
    "requisitos_generales": null,
    "sistema": "Oposición",
@@ -4559,7 +3911,7 @@
    "titulacion": "Título de Graduado Escolar, Graduado en Educación Secundaria Obligatoria o equivalente",
    "titulo_oficial": "Bases de la convocatoria para la provisión, en turno libre, de una plaza de Auxiliar Administrativo, vacante en la plantilla de personal funcionario (OEP 2025)",
    "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-provision-en-turno-libre-de-una-plaza-de-Auxiliar-Administrativo-vacante-en-la-plantilla-de-personal-funcionario-OEP-2025/",
-   "url_boe": null,
+   "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26296",
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1794355236454-final-58ea11d7.pdf"
   },
   {
@@ -6643,6 +5995,30 @@
  ],
  "descartes_lugar": [
   {
+   "fecha": "2026-12-16",
+   "id": "BOJA-2026-241-38",
+   "motivo": "Plazas en Chipiona (Cádiz), ninguna en la provincia de Sevilla",
+   "nombre": "Contratos laborales en el marco de proyectos específicos de I+D+F",
+   "organismo": "Presidencia del Instituto Andaluz de Investigación y Formación Agraria, Pesquera, Alimentaria y de la Producción Ecológica",
+   "url": "https://www.juntadeandalucia.es/boja/2026/241/38"
+  },
+  {
+   "fecha": "2026-12-16",
+   "id": "BOJA-2026-241-40",
+   "motivo": "Plazas en Córdoba, ninguna en la provincia de Sevilla",
+   "nombre": "Contratos laborales en el marco de proyectos específicos de I+D+F",
+   "organismo": "Presidencia del Instituto Andaluz de Investigación y Formación Agraria, Pesquera, Alimentaria y de la Producción Ecológica",
+   "url": "https://www.juntadeandalucia.es/boja/2026/241/40"
+  },
+  {
+   "fecha": "2026-12-15",
+   "id": "BOE-A-2026-26268",
+   "motivo": "Plazas en Cádiz",
+   "nombre": "Personal laboral fijo",
+   "organismo": "Delegación Especial del Estado en el Consorcio Zona Franca de Cádiz",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26268"
+  },
+  {
    "fecha": "2026-12-03",
    "id": "BOJA-2026-234-26",
    "motivo": "Plazas en Córdoba, ninguna en la provincia de Sevilla",
@@ -7091,25 +6467,25 @@
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886"
   }
  ],
- "fecha_referencia": "2026-12-15",
+ "fecha_referencia": "2026-12-16",
  "fuentes": {
   "BOE": {
-   "fecha": "2026-12-15T04:02+00:00",
-   "nuevos": 0,
-   "ok": true,
-   "segundos": 2
-  },
-  "BOJA": {
-   "fecha": "2026-12-15T04:02+00:00",
-   "nuevos": 0,
+   "fecha": "2026-12-16T03:11+00:00",
+   "nuevos": 3,
    "ok": true,
    "segundos": 7
   },
-  "BOP": {
-   "fecha": "2026-12-15T04:02+00:00",
-   "nuevos": 12,
+  "BOJA": {
+   "fecha": "2026-12-16T03:11+00:00",
+   "nuevos": 1,
    "ok": true,
-   "segundos": 29
+   "segundos": 17
+  },
+  "BOP": {
+   "fecha": "2026-12-16T03:38+00:00",
+   "nuevos": 0,
+   "ok": true,
+   "segundos": 1652
   }
  },
  "total": 123

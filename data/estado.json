@@ -15,6 +15,7 @@
   "BOE-A-2026-26057": "2026-12-12T00:49+00:00",
   "BOE-A-2026-26122": "2026-12-12T23:22+00:00",
   "BOE-A-2026-26123": "2026-12-12T23:22+00:00",
+  "BOE-A-2026-26270": "2026-12-16T03:38+00:00",
   "BOJA-2026-127-35": "2026-07-03T00:00+00:00",
   "BOJA-2026-147-31": "2026-07-31T00:00+00:00",
   "BOJA-2026-192-42": "2026-10-02T00:00+00:00",
@@ -30,6 +31,7 @@
   "BOJA-2026-238-23": "2026-12-11T00:39+00:00",
   "BOJA-2026-238-46": "2026-12-11T00:39+00:00",
   "BOJA-2026-239-11": "2026-12-13T23:07+00:00",
+  "BOJA-2026-241-39": "2026-12-16T03:38+00:00",
   "BOP-SE-2026-062006": "2026-03-31T00:00+00:00",
   "BOP-SE-2026-067007": "2026-04-09T00:00+00:00",
   "BOP-SE-2026-072017": "2026-04-16T00:00+00:00",
@@ -85,8 +87,6 @@
   "BOP-SE-2026-226011": "2026-11-23T00:00+00:00",
   "BOP-SE-2026-229008": "2026-11-26T00:00+00:00",
   "BOP-SE-2026-229023": "2026-11-26T00:00+00:00",
-  "BOP-SE-2026-230005": "2026-11-27T00:00+00:00",
-  "BOP-SE-2026-230019": "2026-11-27T00:00+00:00",
   "BOP-SE-2026-231001": "2026-11-30T00:00+00:00",
   "BOP-SE-2026-231016": "2026-11-30T00:00+00:00",
   "BOP-SE-2026-231031": "2026-11-30T00:00+00:00",
@@ -129,8 +129,10 @@
  "aperturas": {
   "BOP-SE-2026-206004": "2026-12-07T21:00+00:00",
   "BOP-SE-2026-215019": "2026-12-08T19:46+00:00",
+  "BOP-SE-2026-218013": "2026-12-16T03:38+00:00",
   "BOP-SE-2026-220016": "2026-12-11T00:39+00:00",
-  "BOP-SE-2026-229023": "2026-12-07T21:00+00:00"
+  "BOP-SE-2026-229023": "2026-12-07T21:00+00:00",
+  "BOP-SE-2026-235042": "2026-12-16T03:38+00:00"
  },
  "bases_generales": {
   "147|2025-08-01|diputacion": {
@@ -172,7 +174,6 @@
  },
  "boe": {
   "procesados": [
-   "2025-12-15",
    "2025-12-16",
    "2025-12-17",
    "2025-12-18",
@@ -536,7 +537,8 @@
    "2026-12-11",
    "2026-12-12",
    "2026-12-13",
-   "2026-12-14"
+   "2026-12-14",
+   "2026-12-15"
   ]
  },
  "boe_scan": 2,
@@ -549,7 +551,10 @@
   "BOE-A-2026-25960": "2026-12-10",
   "BOE-A-2026-26057": "2026-12-11",
   "BOE-A-2026-26122": "2026-12-12",
-  "BOE-A-2026-26123": "2026-12-12"
+  "BOE-A-2026-26123": "2026-12-12",
+  "BOE-A-2026-26270": "2026-12-15",
+  "BOE-A-2026-26296": "2026-12-15",
+  "BOE-A-2026-26301": "2026-12-15"
  },
  "boja": {
   "inicio_2026_2026-06": 120,
@@ -671,18 +676,21 @@
     234,
     235,
     236,
-    237
+    237,
+    238
    ]
   }
  },
  "boja_vistos": {
   "https://www.juntadeandalucia.es/boja/2026/238/23": "2026-12-11",
   "https://www.juntadeandalucia.es/boja/2026/238/46": "2026-12-11",
-  "https://www.juntadeandalucia.es/boja/2026/239/11": "2026-12-14"
+  "https://www.juntadeandalucia.es/boja/2026/239/11": "2026-12-14",
+  "https://www.juntadeandalucia.es/boja/2026/241/38": "2026-12-16",
+  "https://www.juntadeandalucia.es/boja/2026/241/39": "2026-12-16",
+  "https://www.juntadeandalucia.es/boja/2026/241/40": "2026-12-16"
  },
  "bop": {
   "procesados": [
-   "2025-12-15",
    "2025-12-16",
    "2025-12-17",
    "2025-12-18",
@@ -1590,654 +1598,6 @@
  "comprobacion": {
   "coinciden": 27,
   "excluidas": [
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23922",
-    "coincide_con": null,
-    "denominacion": "ENFERMERIA - Obstétrico-Ginecológico (Matrón/a).",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "4 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23922",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23922"
-    },
-    "ref": "223263",
-    "titulacion": "Enfermero/a Especialista en Enfermería Obstétrico-Ginecológica, o equivalente.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223263&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Alergología",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "2 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223227",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223227&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Anatomía Patológica",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223228",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223228&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Anestesiología y Reanimación",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "3 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223229",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223229&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Aparato Digestivo",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "3 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223230",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223230&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Cardiología",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "5 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223231",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223231&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Cirugía General y del Aparato Digestivo",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "4 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223232",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223232&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Cirugía Ortopédica y Traumatología",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "4 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223233",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223233&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Dermatología Médico-Quirúrgica y Venereología",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "2 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223235",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223235&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Endocrinología y Nutrición",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "2 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223236",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223236&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Farmacia Hospitalaria",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "2 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223237",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223237&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Medicina Familiar y Comunitaria",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "13 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223239",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223239&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Medicina Física y Rehabilitación",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "4 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223240",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223240&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Medicina Interna",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "2 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223241",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223241&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Medicina Preventiva y Salud Pública",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223242",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223242&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Medicina del Trabajo",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "2 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223238",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223238&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Microbiología y Parasitología",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223243",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223243&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Nefrología",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223244",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223244&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Neumología",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "3 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223245",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223245&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Neurofisiología Clínica",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223246",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223246&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Neurología",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "3 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223247",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223247&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Obstetricia y Ginecología",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223248",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223248&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Oftalmología",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "2 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223249",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223249&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Oncología Médica",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "2 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223250",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223250&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Pediatría de Atención Primaria",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "9 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223251",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223251&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Pediatría y sus Áreas Específicas",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223252",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223252&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Psicología Clínica",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "7 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223253",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223253&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Psiquiatría",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "6 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223254",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223254&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Radiodiagnóstico",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "4 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223255",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223255&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Radiofísica Hospitalaria",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "8 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223256",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223256&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Reumatología",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223257",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223257&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Urología",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "3 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223258",
-    "titulacion": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223258&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO SANITARIO - Médico/a de Admisión y Documentación Clínica",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "2 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223260",
-    "titulacion": "Título de Licenciado/a en Medicina y Cirugía o Graduado/a en Medicina.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223260&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO SANITARIO - Médico/a de Emergencias",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "2 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223261",
-    "titulacion": "Título de Médico/a Especialista o poseer la certificación habilitadora prevista en el artículo 3 del Real Decreto 853/1993, de 4 de junio.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223261&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO SANITARIO - Médico/a de Urgencia Hospitalaria",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "7 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223259",
-    "titulacion": "Título de Médico/a Especialista o poseer la certificación habilitadora prevista en el artículo 3 del Real Decreto 853/1993, de 4 de junio.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223259&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23921",
-    "coincide_con": null,
-    "denominacion": "TITULADO SANITARIO - Médico/a de Urgencias Atención Primaria",
-    "fin": "15/12/2026",
-    "motivo": "Plazas en Ceuta y Melilla (INGESA)",
-    "organo": "Ministerio de Sanidad",
-    "plazas": "7 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-23921",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23921"
-    },
-    "ref": "223262",
-    "titulacion": "Título de Médico/a Especialista o poseer la certificación habilitadora prevista en el artículo 3 del Real Decreto 853/1993, de 4 de junio.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223262&selectorServicio=bolsa_empleo"
-   },
    {
     "ambito": "Estado (ámbito nacional)",
     "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24218",
@@ -3373,15 +2733,15 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223518&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-12-15T04:02+00:00",
+  "fecha": "2026-12-16T03:38+00:00",
   "ok": true,
   "por_ambito": {
-   "Estado (ámbito nacional)": 122,
+   "Estado (ámbito nacional)": 86,
    "Junta de Andalucía (ámbito autonómico)": 1,
    "Provincia de Sevilla (ámbito local)": 3
   },
   "posibles_omisiones": [],
-  "total": 126
+  "total": 90
  },
  "descartes": {
   "BOE-A-2025-26886": {
@@ -3393,14 +2753,6 @@
    "titulo": "Resolución 430/38551/2025, de 9 de diciembre, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, a la condición de personal estatutario fijo en plazas de la categoría de Ingeniero/a Superior, Técnico/a Titulado Superior, Ingeniero/a Técnico, Técnico/a Titulado Medio, Cocinero/a, Delineante, Técnico/a Especialista de Sistemas y Tecnologías de la Información, Técnico/a Nivel Intermedio Prevención Riesgos Laborales, Técnico/a Superior Oficios y Titulado/a Administrativo Administración Sanitaria, en la Red Sanitaria Militar.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
    "visto": "2026-12-02"
-  },
-  "BOE-A-2026-17847": {
-   "departamento": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
-   "fecha": "2026-08-17",
-   "id": "BOE-A-2026-17847",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Resolución de 10 de agosto de 2026, de la Dirección de la Agencia Española de Supervisión de Inteligencia Artificial, por la que se convoca la provisión de puestos de trabajo por el sistema de libre designación.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-17847"
   },
   "BOE-A-2026-17891": {
    "departamento": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
@@ -6604,7 +5956,37 @@
    "tipo": "provision",
    "titulo": "Resolución de 4 de diciembre de 2026, del Consejo de Seguridad Nuclear, por la que se convoca concurso específico para la provisión de puestos de trabajo.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26190",
-   "visto": "2026-12-15"
+   "visto": "2026-12-16"
+  },
+  "BOE-A-2026-26266": {
+   "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+   "fecha": "2026-12-15",
+   "id": "BOE-A-2026-26266",
+   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
+   "tipo": "provision",
+   "titulo": "Orden PJC/1360/2026, de 3 de diciembre, por la que se convoca concurso de traslado para la provisión de puestos de trabajo en los Institutos de Medicina Legal y Ciencias Forenses y en el Instituto Nacional de Toxicología y Ciencias Forenses.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26266",
+   "visto": "2026-12-16"
+  },
+  "BOE-A-2026-26268": {
+   "departamento": "MINISTERIO DE HACIENDA",
+   "fecha": "2026-12-15",
+   "id": "BOE-A-2026-26268",
+   "motivo": "Plazas en Cadiz",
+   "tipo": "lugar",
+   "titulo": "Resolución de 2 de diciembre de 2026, de la Delegación Especial del Estado en el Consorcio Zona Franca de Cádiz, por la que se convoca proceso selectivo, por el sistema general de acceso libre, para la provisión de plaza de personal laboral fijo.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26268",
+   "visto": "2026-12-16"
+  },
+  "BOE-A-2026-26269": {
+   "departamento": "MINISTERIO DE HACIENDA",
+   "fecha": "2026-12-15",
+   "id": "BOE-A-2026-26269",
+   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
+   "tipo": "provision",
+   "titulo": "Resolución de 10 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puestos de trabajo por el sistema de libre designación.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26269",
+   "visto": "2026-12-16"
   },
   "BOJA-2026-127-27": {
    "departamento": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
@@ -7015,6 +6397,26 @@
    "titulo": "Resolución de 11 de noviembre de 2026, de la Presidencia del Instituto Andaluz de Investigación y Formación Agraria, Pesquera, Alimentaria y de la Producción Ecológica, por la que se efectúa la convocatoria de contratos laborales en el marco de proyectos específicos de I+D+F.",
    "url": "https://www.juntadeandalucia.es/boja/2026/234/26",
    "visto": "2026-12-03"
+  },
+  "BOJA-2026-241-38": {
+   "departamento": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
+   "fecha": "2026-12-16",
+   "id": "BOJA-2026-241-38",
+   "motivo": "Plazas en Chipiona (Cádiz), ninguna en la provincia de Sevilla",
+   "tipo": "lugar",
+   "titulo": "Resolución de 1 de diciembre de 2026, de la Presidencia del Instituto Andaluz de Investigación y Formación Agraria, Pesquera, Alimentaria y de la Producción Ecológica, por la que se efectúa la convocatoria de contratos laborales en el marco de proyectos específicos de I+D+F.",
+   "url": "https://www.juntadeandalucia.es/boja/2026/241/38",
+   "visto": "2026-12-16"
+  },
+  "BOJA-2026-241-40": {
+   "departamento": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
+   "fecha": "2026-12-16",
+   "id": "BOJA-2026-241-40",
+   "motivo": "Plazas en Córdoba, ninguna en la provincia de Sevilla",
+   "tipo": "lugar",
+   "titulo": "Resolución de 2 de diciembre de 2026, de la Presidencia del Instituto Andaluz de Investigación y Formación Agraria, Pesquera, Alimentaria y de la Producción Ecológica, por la que se efectúa la convocatoria de contratos laborales en el marco de proyectos específicos de I+D+F.",
+   "url": "https://www.juntadeandalucia.es/boja/2026/241/40",
+   "visto": "2026-12-16"
   }
  },
  "estado_previo": {
@@ -7033,6 +6435,7 @@
   "BOE-A-2026-26057": "abierto",
   "BOE-A-2026-26122": "abierto",
   "BOE-A-2026-26123": "abierto",
+  "BOE-A-2026-26270": "abierto",
   "BOJA-2026-127-35": "pendiente",
   "BOJA-2026-147-31": "pendiente",
   "BOJA-2026-192-42": "pendiente",
@@ -7048,6 +6451,7 @@
   "BOJA-2026-238-23": "abierto",
   "BOJA-2026-238-46": "abierto",
   "BOJA-2026-239-11": "abierto",
+  "BOJA-2026-241-39": "abierto",
   "BOP-SE-2026-062006": "pendiente",
   "BOP-SE-2026-067007": "abierto",
   "BOP-SE-2026-072017": "pendiente",
@@ -7089,7 +6493,7 @@
   "BOP-SE-2026-217004": "abierto",
   "BOP-SE-2026-217018": "sin_determinar",
   "BOP-SE-2026-218011": "sin_determinar",
-  "BOP-SE-2026-218013": "pendiente",
+  "BOP-SE-2026-218013": "abierto",
   "BOP-SE-2026-218014": "abierto",
   "BOP-SE-2026-219014": "sin_determinar",
   "BOP-SE-2026-220016": "abierto",
@@ -7103,8 +6507,6 @@
   "BOP-SE-2026-226011": "pendiente",
   "BOP-SE-2026-229008": "abierto",
   "BOP-SE-2026-229023": "abierto",
-  "BOP-SE-2026-230005": "abierto",
-  "BOP-SE-2026-230019": "abierto",
   "BOP-SE-2026-231001": "abierto",
   "BOP-SE-2026-231016": "abierto",
   "BOP-SE-2026-231031": "abierto",
@@ -7120,7 +6522,7 @@
   "BOP-SE-2026-235008": "sin_determinar",
   "BOP-SE-2026-235030": "abierto",
   "BOP-SE-2026-235032": "sin_determinar",
-  "BOP-SE-2026-235042": "pendiente",
+  "BOP-SE-2026-235042": "abierto",
   "BOP-SE-2026-236017": "pendiente",
   "BOP-SE-2026-236029": "abierto",
   "BOP-SE-2026-236030": "abierto",
@@ -7145,565 +6547,25 @@
  },
  "fuentes": {
   "BOE": {
-   "fecha": "2026-12-15T04:02+00:00",
-   "nuevos": 0,
-   "ok": true,
-   "segundos": 2
-  },
-  "BOJA": {
-   "fecha": "2026-12-15T04:02+00:00",
-   "nuevos": 0,
+   "fecha": "2026-12-16T03:11+00:00",
+   "nuevos": 3,
    "ok": true,
    "segundos": 7
   },
-  "BOP": {
-   "fecha": "2026-12-15T04:02+00:00",
-   "nuevos": 12,
+  "BOJA": {
+   "fecha": "2026-12-16T03:11+00:00",
+   "nuevos": 1,
    "ok": true,
-   "segundos": 29
+   "segundos": 17
+  },
+  "BOP": {
+   "fecha": "2026-12-16T03:38+00:00",
+   "nuevos": 0,
+   "ok": true,
+   "segundos": 1652
   }
  },
  "pag_detalles": {
-  "223227": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223228": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223229": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223230": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223231": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223232": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223233": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223235": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223236": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223237": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223238": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223239": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223240": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223241": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223242": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223243": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223244": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223245": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223246": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223247": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223248": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223249": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223250": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223251": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223252": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223253": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223254": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223255": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223256": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223257": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223258": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista en la especialidad a la que se presente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223259": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista o poseer la certificación habilitadora prevista en el artículo 3 del Real Decreto 853/1993, de 4 de junio.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223260": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Licenciado/a en Medicina y Cirugía o Graduado/a en Medicina.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223261": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista o poseer la certificación habilitadora prevista en el artículo 3 del Real Decreto 853/1993, de 4 de junio.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223262": {
-   "boe": [
-    "BOE-A-2026-23921"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Título de Médico/a Especialista o poseer la certificación habilitadora prevista en el artículo 3 del Real Decreto 853/1993, de 4 de junio.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
-  "223263": {
-   "boe": [
-    "BOE-A-2026-23922"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Enfermero/a Especialista en Enfermería Obstétrico-Ginecológica, o equivalente.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Sanidad"
-   },
-   "web": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA/OFERTAS-PUBLICAS-DE-EMPLEO--OPE-/OPE-2026.html"
-  },
   "223288": {
    "boe": [
     "BOE-A-2026-24025"
