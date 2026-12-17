@@ -134,6 +134,7 @@
   "BOP-SE-2026-215019": "2026-12-08T19:46+00:00",
   "BOP-SE-2026-218013": "2026-12-16T03:38+00:00",
   "BOP-SE-2026-220016": "2026-12-11T00:39+00:00",
+  "BOP-SE-2026-225016": "2026-12-17T14:37+00:00",
   "BOP-SE-2026-229023": "2026-12-07T21:00+00:00",
   "BOP-SE-2026-235042": "2026-12-16T03:38+00:00"
  },
@@ -541,7 +542,8 @@
    "2026-12-13",
    "2026-12-14",
    "2026-12-15",
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-17"
   ]
  },
  "boe_scan": 2,
@@ -557,7 +559,9 @@
   "BOE-A-2026-26123": "2026-12-12",
   "BOE-A-2026-26270": "2026-12-15",
   "BOE-A-2026-26296": "2026-12-15",
-  "BOE-A-2026-26301": "2026-12-15"
+  "BOE-A-2026-26301": "2026-12-15",
+  "BOE-A-2026-26428": "2026-12-17",
+  "BOE-A-2026-26448": "2026-12-17"
  },
  "boja": {
   "inicio_2026_2026-06": 120,
@@ -2792,7 +2796,7 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223518&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-12-17T01:02+00:00",
+  "fecha": "2026-12-17T14:37+00:00",
   "ok": true,
   "por_ambito": {
    "Estado (ámbito nacional)": 86,
@@ -6049,6 +6053,46 @@
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26384",
    "visto": "2026-12-17"
   },
+  "BOE-A-2026-26428": {
+   "departamento": "MINISTERIO DE DEFENSA",
+   "fecha": "2026-12-17",
+   "id": "BOE-A-2026-26428",
+   "motivo": "Plazas en otras provincias (Cordoba, Madrid), ninguna en Sevilla",
+   "tipo": "lugar",
+   "titulo": "Resolución 430/38486/2026, de 4 de diciembre, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, como personal laboral fijo en los grupos profesionales M1, E2 y E1, sujetos al IV Convenio colectivo único para el personal laboral de la Administración General del Estado.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26428",
+   "visto": "2026-12-17"
+  },
+  "BOE-A-2026-26429": {
+   "departamento": "MINISTERIO DEL INTERIOR",
+   "fecha": "2026-12-17",
+   "id": "BOE-A-2026-26429",
+   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
+   "tipo": "provision",
+   "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26429",
+   "visto": "2026-12-17"
+  },
+  "BOE-A-2026-26430": {
+   "departamento": "MINISTERIO DEL INTERIOR",
+   "fecha": "2026-12-17",
+   "id": "BOE-A-2026-26430",
+   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
+   "tipo": "provision",
+   "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puestos de trabajo por el sistema de libre designación.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26430",
+   "visto": "2026-12-17"
+  },
+  "BOE-A-2026-26431": {
+   "departamento": "MINISTERIO DE SANIDAD",
+   "fecha": "2026-12-17",
+   "id": "BOE-A-2026-26431",
+   "motivo": "Plazas en Ceuta y Melilla (INGESA)",
+   "tipo": "ingesa",
+   "titulo": "Resolución de 2 de diciembre de 2026, del Instituto Nacional de Gestión Sanitaria, por la que se convoca proceso selectivo para acceso, por promoción interna, a la condición de personal estatutario fijo en plazas de la categoría de Técnico/a Titulado Superior en Informática de las Instituciones Sanitarias.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26431",
+   "visto": "2026-12-17"
+  },
   "BOJA-2026-127-27": {
    "departamento": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
    "fecha": "2026-07-03",
@@ -6559,7 +6603,7 @@
   "BOP-SE-2026-219014": "sin_determinar",
   "BOP-SE-2026-220016": "abierto",
   "BOP-SE-2026-222008": "sin_determinar",
-  "BOP-SE-2026-225016": "pendiente",
+  "BOP-SE-2026-225016": "abierto",
   "BOP-SE-2026-226004": "pendiente",
   "BOP-SE-2026-226007": "pendiente",
   "BOP-SE-2026-226008": "pendiente",
@@ -6611,22 +6655,22 @@
  },
  "fuentes": {
   "BOE": {
-   "fecha": "2026-12-17T01:02+00:00",
-   "nuevos": 0,
+   "fecha": "2026-12-17T14:36+00:00",
+   "nuevos": 1,
    "ok": true,
    "segundos": 5
   },
   "BOJA": {
-   "fecha": "2026-12-17T01:02+00:00",
-   "nuevos": 1,
+   "fecha": "2026-12-17T14:37+00:00",
+   "nuevos": 0,
    "ok": true,
-   "segundos": 13
+   "segundos": 27
   },
   "BOP": {
-   "fecha": "2026-12-17T01:02+00:00",
-   "nuevos": 4,
+   "fecha": "2026-12-17T14:37+00:00",
+   "nuevos": 1,
    "ok": true,
-   "segundos": 21
+   "segundos": 12
   }
  },
  "pag_detalles": {

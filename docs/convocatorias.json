@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T01:02+00:00",
+ "actualizado": "2026-12-17T14:37+00:00",
  "comprobacion": {
   "coinciden": 27,
   "excluidas": [
@@ -1138,7 +1138,7 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223518&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-12-17T01:02+00:00",
+  "fecha": "2026-12-17T14:37+00:00",
   "ok": true,
   "por_ambito": {
    "Estado (ámbito nacional)": 86,
@@ -3670,18 +3670,18 @@
    "url_pdf": null
   },
   {
-   "abre_plazo": null,
+   "abre_plazo": "2026-12-17T14:37+00:00",
    "alta": "2026-11-20T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Auxiliar Administrativo (Intervención)",
    "departamento": "",
-   "en_boe": false,
-   "estado": "pendiente",
-   "fecha_boe": null,
+   "en_boe": true,
+   "estado": "abierto",
+   "fecha_boe": "2026-12-17",
    "fecha_publicacion": "2026-11-20",
-   "fin_estimado": false,
+   "fin_estimado": true,
    "fin_oficial": null,
-   "fin_plazo": null,
+   "fin_plazo": "2027-01-04",
    "fin_plazo_max": null,
    "fuente": "BOP",
    "grupo": "C2",
@@ -3692,7 +3692,7 @@
    "organismo": "Ayuntamiento de Gines",
    "personal": "Funcionario",
    "plazas": 1,
-   "plazo_texto": "plazo de DIEZ DÍAS HÁBILES contados a partir del día siguiente al de la publicación del anuncio de la convocatoria en el Boletín Oficial del Estado.",
+   "plazo_texto": "plazo de presentación de solicitudes será de diez días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
    "requisitos": "Para poder participar en los procesos selectivos será necesario reunir los siguientes requisitos, conforme a lo establecido en el artículo 106 de la Ley 5/2023, de 7 de junio, de la Función Pública de Andalucía:\n Tener la nacionalidad española, sin perjuicio de lo dispuesto en el artículo 107 de la Ley 5/2023.\n Poseer la capacidad funcional para el desempeño de las tareas.\n Tener cumplidos dieciséis años y no exceder, en su caso, de la edad máxima de jubilación forzosa.\n No haber sido separado o separada, mediante procedimiento disciplinario, del",
    "requisitos_generales": null,
    "sistema": "Oposición",
@@ -3701,7 +3701,7 @@
    "titulacion": "de Educación Secundaria Obligatoria o equivalente",
    "titulo_oficial": "Bases de la convocatoria para la provisión, en turno libre, de una plaza de Auxiliar Administrativo (Intervención), vacante en la plantilla de personal funcionario (OEP 2026)",
    "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-provision-en-turno-libre-de-una-plaza-de-Auxiliar-Administrativo-Intervencion-vacante-en-la-plantilla-de-personal-funcionario-OEP-2026/",
-   "url_boe": null,
+   "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26448",
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795132844312-final-3349869.pdf"
   },
   {
@@ -6149,6 +6149,14 @@
  ],
  "descartes_lugar": [
   {
+   "fecha": "2026-12-17",
+   "id": "BOE-A-2026-26428",
+   "motivo": "Plazas en otras provincias (Córdoba, Madrid), ninguna en Sevilla",
+   "nombre": "Personal laboral: los grupos profesionales M1",
+   "organismo": "Ministerio de Defensa",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26428"
+  },
+  {
    "fecha": "2026-12-16",
    "id": "BOJA-2026-241-38",
    "motivo": "Plazas en Chipiona (Cádiz), ninguna en la provincia de Sevilla",
@@ -6624,22 +6632,22 @@
  "fecha_referencia": "2026-12-17",
  "fuentes": {
   "BOE": {
-   "fecha": "2026-12-17T01:02+00:00",
-   "nuevos": 0,
+   "fecha": "2026-12-17T14:36+00:00",
+   "nuevos": 1,
    "ok": true,
    "segundos": 5
   },
   "BOJA": {
-   "fecha": "2026-12-17T01:02+00:00",
-   "nuevos": 1,
+   "fecha": "2026-12-17T14:37+00:00",
+   "nuevos": 0,
    "ok": true,
-   "segundos": 13
+   "segundos": 27
   },
   "BOP": {
-   "fecha": "2026-12-17T01:02+00:00",
-   "nuevos": 4,
+   "fecha": "2026-12-17T14:37+00:00",
+   "nuevos": 1,
    "ok": true,
-   "segundos": 21
+   "segundos": 12
   }
  },
  "total": 126

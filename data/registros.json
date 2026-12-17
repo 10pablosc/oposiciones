@@ -6451,6 +6451,52 @@
   "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26301",
   "v": 10
  },
+ "BOE-A-2026-26448": {
+  "categoria": "local",
+  "denominacion": "Auxiliar Administrativo/a (intervención)",
+  "fecha_boe": "2026-12-17",
+  "fecha_publicacion": "2026-12-17",
+  "fuente": "BOE",
+  "grupo": "C2",
+  "id": "BOE-A-2026-26448",
+  "localidad": "Gines",
+  "lugares_texto": null,
+  "organismo": "Ayuntamiento de Gines (Sevilla)",
+  "orig": {
+   "departamento": "ADMINISTRACIÓN LOCAL",
+   "epigrafe": "Personal funcionario y laboral",
+   "fecha": "2026-12-17",
+   "id": "BOE-A-2026-26448",
+   "titulo": "Resolución de 10 de diciembre de 2026, del Ayuntamiento de Gines (Sevilla), referente a la convocatoria para proveer una plaza.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26448"
+  },
+  "personal": "Funcionario / Laboral",
+  "plazas": 1,
+  "plazo": {
+   "boletin": "BOE",
+   "frase": "plazo de presentación de solicitudes será de diez días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
+   "n": 10,
+   "tipo": "habiles"
+  },
+  "refs_bop": [
+   {
+    "fecha": "2026-11-20",
+    "num": 225
+   }
+  ],
+  "requisitos": null,
+  "sevilla_en_texto": true,
+  "sistema": "Concurso-oposición",
+  "tipo": "Acceso libre",
+  "titulacion": null,
+  "titulo_oficial": "Resolución de 10 de diciembre de 2026, del Ayuntamiento de Gines (Sevilla), referente a la convocatoria para proveer una plaza.",
+  "unido_a": [
+   "BOP-SE-2026-225016"
+  ],
+  "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26448",
+  "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26448",
+  "v": 10
+ },
  "BOE-A-2026-2757": {
   "categoria": "local",
   "denominacion": "Sepulturero",
@@ -11114,6 +11160,17 @@
  },
  "BOP-SE-2026-225016": {
   "ambito": "Provincia de Sevilla",
+  "boe": {
+   "fecha": "2026-12-17",
+   "id": "BOE-A-2026-26448",
+   "plazo": {
+    "boletin": "BOE",
+    "frase": "plazo de presentación de solicitudes será de diez días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
+    "n": 10,
+    "tipo": "habiles"
+   },
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26448"
+  },
   "bop_num": 225,
   "categoria": "ayuntamiento",
   "denominacion": "Auxiliar Administrativo (Intervención)",
