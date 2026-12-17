@@ -19,7 +19,6 @@
   "BOJA-2026-127-35": "2026-07-03T00:00+00:00",
   "BOJA-2026-147-31": "2026-07-31T00:00+00:00",
   "BOJA-2026-192-42": "2026-10-02T00:00+00:00",
-  "BOJA-2026-226-27": "2026-11-23T00:00+00:00",
   "BOJA-2026-227-24": "2026-11-24T00:00+00:00",
   "BOJA-2026-227-25": "2026-11-24T00:00+00:00",
   "BOJA-2026-227-37": "2026-11-24T00:00+00:00",
@@ -32,6 +31,7 @@
   "BOJA-2026-238-46": "2026-12-11T00:39+00:00",
   "BOJA-2026-239-11": "2026-12-13T23:07+00:00",
   "BOJA-2026-241-39": "2026-12-16T03:38+00:00",
+  "BOJA-2026-242-34": "2026-12-17T01:02+00:00",
   "BOP-SE-2026-062006": "2026-03-31T00:00+00:00",
   "BOP-SE-2026-067007": "2026-04-09T00:00+00:00",
   "BOP-SE-2026-072017": "2026-04-16T00:00+00:00",
@@ -87,8 +87,6 @@
   "BOP-SE-2026-226011": "2026-11-23T00:00+00:00",
   "BOP-SE-2026-229008": "2026-11-26T00:00+00:00",
   "BOP-SE-2026-229023": "2026-11-26T00:00+00:00",
-  "BOP-SE-2026-231001": "2026-11-30T00:00+00:00",
-  "BOP-SE-2026-231016": "2026-11-30T00:00+00:00",
   "BOP-SE-2026-231031": "2026-11-30T00:00+00:00",
   "BOP-SE-2026-232002": "2026-12-02T05:00+00:00",
   "BOP-SE-2026-232027": "2026-12-02T05:00+00:00",
@@ -125,7 +123,10 @@
   "BOP-SE-2026-240021": "2026-12-15T04:02+00:00",
   "BOP-SE-2026-240022": "2026-12-15T04:02+00:00",
   "BOP-SE-2026-241009": "2026-12-16T18:22+00:00",
-  "BOP-SE-2026-241015": "2026-12-16T18:22+00:00"
+  "BOP-SE-2026-241015": "2026-12-16T18:22+00:00",
+  "BOP-SE-2026-242007": "2026-12-17T01:02+00:00",
+  "BOP-SE-2026-242014": "2026-12-17T01:02+00:00",
+  "BOP-SE-2026-242016": "2026-12-17T01:02+00:00"
  },
  "altas_iniciadas": true,
  "aperturas": {
@@ -176,7 +177,6 @@
  },
  "boe": {
   "procesados": [
-   "2025-12-16",
    "2025-12-17",
    "2025-12-18",
    "2025-12-19",
@@ -690,11 +690,11 @@
   "https://www.juntadeandalucia.es/boja/2026/239/11": "2026-12-14",
   "https://www.juntadeandalucia.es/boja/2026/241/38": "2026-12-16",
   "https://www.juntadeandalucia.es/boja/2026/241/39": "2026-12-16",
-  "https://www.juntadeandalucia.es/boja/2026/241/40": "2026-12-16"
+  "https://www.juntadeandalucia.es/boja/2026/241/40": "2026-12-16",
+  "https://www.juntadeandalucia.es/boja/2026/242/34": "2026-12-17"
  },
  "bop": {
   "procesados": [
-   "2025-12-16",
    "2025-12-17",
    "2025-12-18",
    "2025-12-19",
@@ -1059,31 +1059,11 @@
    "2026-12-13",
    "2026-12-14",
    "2026-12-15",
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-17"
   ]
  },
  "bop_descartes": {
-  "BOP-SE-2026-221007": {
-   "anunciante": "Marchena",
-   "fecha": "2026-11-16",
-   "motivo": "Nombramiento o contratación de las personas aprobadas",
-   "titulo": "Nombramiento de funcionario de carrera en la categoría de Inspector del Cuerpo de la Policía Local",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-funcionario-de-carrera-en-la-categoria-de-Inspector-del-Cuerpo-de-la-Policia-Local-00002/"
-  },
-  "BOP-SE-2026-221008": {
-   "anunciante": "Marchena",
-   "fecha": "2026-11-16",
-   "motivo": "Nombramiento o contratación de las personas aprobadas",
-   "titulo": "Nombramiento de funcionario de carrera en la categoría de Subinspector del Cuerpo de la Policía Local",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-funcionario-de-carrera-en-la-categoria-de-Subinspector-del-Cuerpo-de-la-Policia-Local-00002/"
-  },
-  "BOP-SE-2026-221017": {
-   "anunciante": "Utrera",
-   "fecha": "2026-11-16",
-   "motivo": "Nombramiento o contratación de las personas aprobadas",
-   "titulo": "Cese y nombramiento de personal eventual con funciones de confianza o asesoramiento especial",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Cese-y-nombramiento-de-personal-eventual-con-funciones-de-confianza-o-asesoramiento-especial-00005/"
-  },
   "BOP-SE-2026-223009": {
    "anunciante": "Osuna",
    "fecha": "2026-11-18",
@@ -1615,6 +1595,34 @@
    "motivo": "Nombramiento o contratación de las personas aprobadas",
    "titulo": "Contratación como personal laboral fijo en la categoría de Oficial 1.ª Electricista",
    "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Contratacion-como-personal-laboral-fijo-en-la-categoria-de-Oficial-1-Electricista/"
+  },
+  "BOP-SE-2026-242008": {
+   "anunciante": "Almensilla",
+   "fecha": "2026-12-17",
+   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
+   "titulo": "Bases y convocatoria para la provisión, en comisión de servicios, de un puesto de Policía Local",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-y-convocatoria-para-la-provision-en-comision-de-servicios-de-un-puesto-de-Policia-Local-00002/"
+  },
+  "BOP-SE-2026-242017": {
+   "anunciante": "Ayuntamiento de Pruna",
+   "fecha": "2026-12-17",
+   "motivo": "Nombramiento o contratación de las personas aprobadas",
+   "titulo": "Nombramiento de funcionario de carrera en la categoría de Policía Local",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-funcionario-de-carrera-en-la-categoria-de-Policia-Local-00029/"
+  },
+  "BOP-SE-2026-242018": {
+   "anunciante": "La Puebla de Cazalla",
+   "fecha": "2026-12-17",
+   "motivo": "Oferta de empleo público (todavía no es la convocatoria)",
+   "titulo": "Oferta de empleo público 2026",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Oferta-de-empleo-publico-2026-00051/"
+  },
+  "BOP-SE-2026-242021": {
+   "anunciante": "Servicio de Recursos Humanos",
+   "fecha": "2026-12-17",
+   "motivo": "Tribunal",
+   "titulo": "Modificación de la composición del tribunal de la convocatoria para la provisión, en turno libre, de doce plazas de Educador (OEP 2021, 2022 y 2023)",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Modificacion-de-la-composicion-del-tribunal-de-la-convocatoria-para-la-provision-en-turno-libre-de-doce-plazas-de-Educador-OEP-2021-2022-y-2023-00001/"
   }
  },
  "bop_descartes_v": 3,
@@ -1641,7 +1649,10 @@
   "BOP-SE-2026-240021": "2026-12-15",
   "BOP-SE-2026-240022": "2026-12-15",
   "BOP-SE-2026-241009": "2026-12-16",
-  "BOP-SE-2026-241015": "2026-12-16"
+  "BOP-SE-2026-241015": "2026-12-16",
+  "BOP-SE-2026-242007": "2026-12-17",
+  "BOP-SE-2026-242014": "2026-12-17",
+  "BOP-SE-2026-242016": "2026-12-17"
  },
  "comprobacion": {
   "coinciden": 27,
@@ -2781,7 +2792,7 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223518&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-12-16T18:22+00:00",
+  "fecha": "2026-12-17T01:02+00:00",
   "ok": true,
   "por_ambito": {
    "Estado (ámbito nacional)": 86,
@@ -2801,14 +2812,6 @@
    "titulo": "Resolución 430/38551/2025, de 9 de diciembre, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, a la condición de personal estatutario fijo en plazas de la categoría de Ingeniero/a Superior, Técnico/a Titulado Superior, Ingeniero/a Técnico, Técnico/a Titulado Medio, Cocinero/a, Delineante, Técnico/a Especialista de Sistemas y Tecnologías de la Información, Técnico/a Nivel Intermedio Prevención Riesgos Laborales, Técnico/a Superior Oficios y Titulado/a Administrativo Administración Sanitaria, en la Red Sanitaria Militar.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
    "visto": "2026-12-02"
-  },
-  "BOE-A-2026-17891": {
-   "departamento": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
-   "fecha": "2026-08-18",
-   "id": "BOE-A-2026-17891",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Resolución de 12 de agosto de 2026, de la Dirección General de la Función Pública, por la que se publica la convocatoria para la provisión de puesto de trabajo reservado al personal funcionario de administración local con habilitación de carácter nacional, por el sistema de libre designación.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-17891"
   },
   "BOE-A-2026-17957": {
    "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
@@ -6004,7 +6007,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 4 de diciembre de 2026, del Consejo de Seguridad Nuclear, por la que se convoca concurso específico para la provisión de puestos de trabajo.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26190",
-   "visto": "2026-12-16"
+   "visto": "2026-12-17"
   },
   "BOE-A-2026-26266": {
    "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
@@ -6014,7 +6017,7 @@
    "tipo": "provision",
    "titulo": "Orden PJC/1360/2026, de 3 de diciembre, por la que se convoca concurso de traslado para la provisión de puestos de trabajo en los Institutos de Medicina Legal y Ciencias Forenses y en el Instituto Nacional de Toxicología y Ciencias Forenses.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26266",
-   "visto": "2026-12-16"
+   "visto": "2026-12-17"
   },
   "BOE-A-2026-26268": {
    "departamento": "MINISTERIO DE HACIENDA",
@@ -6024,7 +6027,7 @@
    "tipo": "lugar",
    "titulo": "Resolución de 2 de diciembre de 2026, de la Delegación Especial del Estado en el Consorcio Zona Franca de Cádiz, por la que se convoca proceso selectivo, por el sistema general de acceso libre, para la provisión de plaza de personal laboral fijo.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26268",
-   "visto": "2026-12-16"
+   "visto": "2026-12-17"
   },
   "BOE-A-2026-26269": {
    "departamento": "MINISTERIO DE HACIENDA",
@@ -6034,7 +6037,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 10 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puestos de trabajo por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26269",
-   "visto": "2026-12-16"
+   "visto": "2026-12-17"
   },
   "BOE-A-2026-26384": {
    "departamento": "MINISTERIO DE DEFENSA",
@@ -6044,7 +6047,7 @@
    "tipo": "provision",
    "titulo": "Resolución 431/38481/2026, de 1 de diciembre, de la Dirección General de Personal, por la que se convoca vacante en los órganos judiciales de la jurisdicción militar.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26384",
-   "visto": "2026-12-16"
+   "visto": "2026-12-17"
   },
   "BOJA-2026-127-27": {
    "departamento": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
@@ -6497,7 +6500,6 @@
   "BOJA-2026-127-35": "pendiente",
   "BOJA-2026-147-31": "pendiente",
   "BOJA-2026-192-42": "pendiente",
-  "BOJA-2026-226-27": "abierto",
   "BOJA-2026-227-24": "sin_determinar",
   "BOJA-2026-227-25": "sin_determinar",
   "BOJA-2026-227-37": "abierto",
@@ -6510,6 +6512,7 @@
   "BOJA-2026-238-46": "abierto",
   "BOJA-2026-239-11": "abierto",
   "BOJA-2026-241-39": "abierto",
+  "BOJA-2026-242-34": "sin_determinar",
   "BOP-SE-2026-062006": "pendiente",
   "BOP-SE-2026-067007": "abierto",
   "BOP-SE-2026-072017": "pendiente",
@@ -6565,8 +6568,6 @@
   "BOP-SE-2026-226011": "pendiente",
   "BOP-SE-2026-229008": "abierto",
   "BOP-SE-2026-229023": "abierto",
-  "BOP-SE-2026-231001": "abierto",
-  "BOP-SE-2026-231016": "abierto",
   "BOP-SE-2026-231031": "abierto",
   "BOP-SE-2026-232002": "abierto",
   "BOP-SE-2026-232027": "abierto",
@@ -6603,26 +6604,29 @@
   "BOP-SE-2026-240021": "abierto",
   "BOP-SE-2026-240022": "abierto",
   "BOP-SE-2026-241009": "pendiente",
-  "BOP-SE-2026-241015": "pendiente"
+  "BOP-SE-2026-241015": "pendiente",
+  "BOP-SE-2026-242007": "pendiente",
+  "BOP-SE-2026-242014": "abierto",
+  "BOP-SE-2026-242016": "abierto"
  },
  "fuentes": {
   "BOE": {
-   "fecha": "2026-12-16T18:22+00:00",
+   "fecha": "2026-12-17T01:02+00:00",
    "nuevos": 0,
    "ok": true,
    "segundos": 5
   },
   "BOJA": {
-   "fecha": "2026-12-16T18:22+00:00",
-   "nuevos": 0,
+   "fecha": "2026-12-17T01:02+00:00",
+   "nuevos": 1,
    "ok": true,
-   "segundos": 10
+   "segundos": 13
   },
   "BOP": {
-   "fecha": "2026-12-16T18:22+00:00",
-   "nuevos": 3,
+   "fecha": "2026-12-17T01:02+00:00",
+   "nuevos": 4,
    "ok": true,
-   "segundos": 18
+   "segundos": 21
   }
  },
  "pag_detalles": {
