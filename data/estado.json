@@ -16,12 +16,13 @@
   "BOE-A-2026-26122": "2026-12-12T23:22+00:00",
   "BOE-A-2026-26123": "2026-12-12T23:22+00:00",
   "BOE-A-2026-26270": "2026-12-16T03:38+00:00",
+  "BOE-A-2026-26507": "2026-12-18T14:24+00:00",
+  "BOE-A-2026-26508": "2026-12-18T14:24+00:00",
   "BOJA-2026-127-35": "2026-07-03T00:00+00:00",
   "BOJA-2026-147-31": "2026-07-31T00:00+00:00",
   "BOJA-2026-192-42": "2026-10-02T00:00+00:00",
   "BOJA-2026-227-24": "2026-11-24T00:00+00:00",
   "BOJA-2026-227-25": "2026-11-24T00:00+00:00",
-  "BOJA-2026-227-37": "2026-11-24T00:00+00:00",
   "BOJA-2026-229-31": "2026-11-26T00:00+00:00",
   "BOJA-2026-231-35": "2026-11-30T00:00+00:00",
   "BOJA-2026-232-23": "2026-12-02T05:00+00:00",
@@ -32,6 +33,7 @@
   "BOJA-2026-239-11": "2026-12-13T23:07+00:00",
   "BOJA-2026-241-39": "2026-12-16T03:38+00:00",
   "BOJA-2026-242-34": "2026-12-17T01:02+00:00",
+  "BOJA-2026-243-27": "2026-12-18T14:24+00:00",
   "BOP-SE-2026-062006": "2026-03-31T00:00+00:00",
   "BOP-SE-2026-067007": "2026-04-09T00:00+00:00",
   "BOP-SE-2026-072017": "2026-04-16T00:00+00:00",
@@ -50,7 +52,6 @@
   "BOP-SE-2026-142011": "2026-07-24T00:00+00:00",
   "BOP-SE-2026-150002": "2026-08-05T00:00+00:00",
   "BOP-SE-2026-158001": "2026-08-17T00:00+00:00",
-  "BOP-SE-2026-171025": "2026-09-03T00:00+00:00",
   "BOP-SE-2026-176009": "2026-09-10T00:00+00:00",
   "BOP-SE-2026-176010": "2026-09-10T00:00+00:00",
   "BOP-SE-2026-184023": "2026-09-22T00:00+00:00",
@@ -69,8 +70,6 @@
   "BOP-SE-2026-215033": "2026-11-06T00:00+00:00",
   "BOP-SE-2026-216017": "2026-11-09T00:00+00:00",
   "BOP-SE-2026-216022": "2026-11-09T00:00+00:00",
-  "BOP-SE-2026-217003": "2026-11-10T00:00+00:00",
-  "BOP-SE-2026-217004": "2026-11-10T00:00+00:00",
   "BOP-SE-2026-217018": "2026-11-10T00:00+00:00",
   "BOP-SE-2026-218011": "2026-11-11T00:00+00:00",
   "BOP-SE-2026-218013": "2026-11-11T00:00+00:00",
@@ -88,8 +87,6 @@
   "BOP-SE-2026-229008": "2026-11-26T00:00+00:00",
   "BOP-SE-2026-229023": "2026-11-26T00:00+00:00",
   "BOP-SE-2026-231031": "2026-11-30T00:00+00:00",
-  "BOP-SE-2026-232002": "2026-12-02T05:00+00:00",
-  "BOP-SE-2026-232027": "2026-12-02T05:00+00:00",
   "BOP-SE-2026-232037": "2026-12-02T05:00+00:00",
   "BOP-SE-2026-233002": "2026-12-02T05:00+00:00",
   "BOP-SE-2026-233003": "2026-12-02T05:00+00:00",
@@ -126,10 +123,21 @@
   "BOP-SE-2026-241015": "2026-12-16T18:22+00:00",
   "BOP-SE-2026-242007": "2026-12-17T01:02+00:00",
   "BOP-SE-2026-242014": "2026-12-17T01:02+00:00",
-  "BOP-SE-2026-242016": "2026-12-17T01:02+00:00"
+  "BOP-SE-2026-242016": "2026-12-17T01:02+00:00",
+  "BOP-SE-2026-243008": "2026-12-18T14:24+00:00",
+  "BOP-SE-2026-243012": "2026-12-18T14:24+00:00",
+  "BOP-SE-2026-243015": "2026-12-18T14:24+00:00",
+  "BOP-SE-2026-243022": "2026-12-18T14:24+00:00",
+  "BOP-SE-2026-243023": "2026-12-18T14:24+00:00",
+  "BOP-SE-2026-243024": "2026-12-18T14:24+00:00",
+  "BOP-SE-2026-243025": "2026-12-18T14:24+00:00",
+  "BOP-SE-2026-243026": "2026-12-18T14:24+00:00",
+  "BOP-SE-2026-243027": "2026-12-18T14:24+00:00",
+  "BOP-SE-2026-243028": "2026-12-18T14:24+00:00"
  },
  "altas_iniciadas": true,
  "aperturas": {
+  "BOJA-2026-192-42": "2026-12-18T14:24+00:00",
   "BOP-SE-2026-206004": "2026-12-07T21:00+00:00",
   "BOP-SE-2026-215019": "2026-12-08T19:46+00:00",
   "BOP-SE-2026-218013": "2026-12-16T03:38+00:00",
@@ -178,7 +186,6 @@
  },
  "boe": {
   "procesados": [
-   "2025-12-17",
    "2025-12-18",
    "2025-12-19",
    "2025-12-20",
@@ -543,14 +550,12 @@
    "2026-12-14",
    "2026-12-15",
    "2026-12-16",
-   "2026-12-17"
+   "2026-12-17",
+   "2026-12-18"
   ]
  },
  "boe_scan": 2,
  "boe_vistos": {
-  "BOE-A-2026-25677": "2026-12-07",
-  "BOE-A-2026-25681": "2026-12-07",
-  "BOE-A-2026-25689": "2026-12-07",
   "BOE-A-2026-25772": "2026-12-08",
   "BOE-A-2026-25882": "2026-12-09",
   "BOE-A-2026-25960": "2026-12-10",
@@ -561,7 +566,11 @@
   "BOE-A-2026-26296": "2026-12-15",
   "BOE-A-2026-26301": "2026-12-15",
   "BOE-A-2026-26428": "2026-12-17",
-  "BOE-A-2026-26448": "2026-12-17"
+  "BOE-A-2026-26448": "2026-12-17",
+  "BOE-A-2026-26507": "2026-12-18",
+  "BOE-A-2026-26508": "2026-12-18",
+  "BOE-A-2026-26527": "2026-12-18",
+  "BOE-A-2026-26528": "2026-12-18"
  },
  "boja": {
   "inicio_2026_2026-06": 120,
@@ -695,11 +704,11 @@
   "https://www.juntadeandalucia.es/boja/2026/241/38": "2026-12-16",
   "https://www.juntadeandalucia.es/boja/2026/241/39": "2026-12-16",
   "https://www.juntadeandalucia.es/boja/2026/241/40": "2026-12-16",
-  "https://www.juntadeandalucia.es/boja/2026/242/34": "2026-12-17"
+  "https://www.juntadeandalucia.es/boja/2026/242/34": "2026-12-17",
+  "https://www.juntadeandalucia.es/boja/2026/243/27": "2026-12-18"
  },
  "bop": {
   "procesados": [
-   "2025-12-17",
    "2025-12-18",
    "2025-12-19",
    "2025-12-20",
@@ -1064,7 +1073,8 @@
    "2026-12-14",
    "2026-12-15",
    "2026-12-16",
-   "2026-12-17"
+   "2026-12-17",
+   "2026-12-18"
   ]
  },
  "bop_descartes": {
@@ -1627,6 +1637,41 @@
    "motivo": "Tribunal",
    "titulo": "Modificación de la composición del tribunal de la convocatoria para la provisión, en turno libre, de doce plazas de Educador (OEP 2021, 2022 y 2023)",
    "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Modificacion-de-la-composicion-del-tribunal-de-la-convocatoria-para-la-provision-en-turno-libre-de-doce-plazas-de-Educador-OEP-2021-2022-y-2023-00001/"
+  },
+  "BOP-SE-2026-243001": {
+   "anunciante": "Organismo Provincial de Asistencia Económica y Fiscal",
+   "fecha": "2026-12-18",
+   "motivo": "Nombramiento o contratación de las personas aprobadas",
+   "titulo": "Propuesta de nombramiento de funcionaria de carrera en la categoría de Inspector de Hacienda Local",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Propuesta-de-nombramiento-de-funcionaria-de-carrera-en-la-categoria-de-Inspector-de-Hacienda-Local/"
+  },
+  "BOP-SE-2026-243002": {
+   "anunciante": "Área del Empleado Público",
+   "fecha": "2026-12-18",
+   "motivo": "Nombramiento o contratación de las personas aprobadas",
+   "titulo": "Nombramiento de funcionarios de carrera en la categoría de Bombero",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-funcionarios-de-carrera-en-la-categoria-de-Bombero-00004/"
+  },
+  "BOP-SE-2026-243006": {
+   "anunciante": "Brenes",
+   "fecha": "2026-12-18",
+   "motivo": "Nombramiento o contratación de las personas aprobadas",
+   "titulo": "Nombramiento de funcionario de carrera de las personas que se citan en la categoría de Policía Local",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-funcionario-de-carrera-de-las-personas-que-se-citan-en-la-categoria-de-Policia-Local-00013/"
+  },
+  "BOP-SE-2026-243017": {
+   "anunciante": "Moron de la Frontera",
+   "fecha": "2026-12-18",
+   "motivo": "Modificación de las bases o del plazo",
+   "titulo": "Aprobación definitiva de la modificación de las bases reguladoras de los huertos sociales ecológicos",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Aprobacion-definitiva-de-la-modificacion-de-las-bases-reguladoras-de-los-huertos-sociales-ecologicos-00002/"
+  },
+  "BOP-SE-2026-243031": {
+   "anunciante": "Servicio de Recursos Humanos",
+   "fecha": "2026-12-18",
+   "motivo": "Fechas o desarrollo de las pruebas",
+   "titulo": "Fecha de comienzo de las pruebas de la convocatoria para la provisión, por turno libre, de cuarenta y seis plazas de Auxiliar Administrativo (OEP 2021, 2022 y 2023)",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Fecha-de-comienzo-de-las-pruebas-de-la-convocatoria-para-la-provision-por-turno-libre-de-cuarenta-y-seis-plazas-de-Auxiliar-Administrativo-OEP-2021-2022-y-2023/"
   }
  },
  "bop_descartes_v": 3,
@@ -1656,10 +1701,20 @@
   "BOP-SE-2026-241015": "2026-12-16",
   "BOP-SE-2026-242007": "2026-12-17",
   "BOP-SE-2026-242014": "2026-12-17",
-  "BOP-SE-2026-242016": "2026-12-17"
+  "BOP-SE-2026-242016": "2026-12-17",
+  "BOP-SE-2026-243008": "2026-12-18",
+  "BOP-SE-2026-243012": "2026-12-18",
+  "BOP-SE-2026-243015": "2026-12-18",
+  "BOP-SE-2026-243022": "2026-12-18",
+  "BOP-SE-2026-243023": "2026-12-18",
+  "BOP-SE-2026-243024": "2026-12-18",
+  "BOP-SE-2026-243025": "2026-12-18",
+  "BOP-SE-2026-243026": "2026-12-18",
+  "BOP-SE-2026-243027": "2026-12-18",
+  "BOP-SE-2026-243028": "2026-12-18"
  },
  "comprobacion": {
-  "coinciden": 27,
+  "coinciden": 24,
   "excluidas": [
    {
     "ambito": "Estado (ámbito nacional)",
@@ -2796,15 +2851,15 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223518&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-12-17T19:57+00:00",
+  "fecha": "2026-12-18T14:24+00:00",
   "ok": true,
   "por_ambito": {
-   "Estado (ámbito nacional)": 86,
-   "Junta de Andalucía (ámbito autonómico)": 1,
+   "Estado (ámbito nacional)": 84,
+   "Junta de Andalucía (ámbito autonómico)": 0,
    "Provincia de Sevilla (ámbito local)": 3
   },
   "posibles_omisiones": [],
-  "total": 90
+  "total": 87
  },
  "descartes": {
   "BOE-A-2025-26886": {
@@ -6021,7 +6076,7 @@
    "tipo": "provision",
    "titulo": "Orden PJC/1360/2026, de 3 de diciembre, por la que se convoca concurso de traslado para la provisión de puestos de trabajo en los Institutos de Medicina Legal y Ciencias Forenses y en el Instituto Nacional de Toxicología y Ciencias Forenses.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26266",
-   "visto": "2026-12-17"
+   "visto": "2026-12-18"
   },
   "BOE-A-2026-26268": {
    "departamento": "MINISTERIO DE HACIENDA",
@@ -6031,7 +6086,7 @@
    "tipo": "lugar",
    "titulo": "Resolución de 2 de diciembre de 2026, de la Delegación Especial del Estado en el Consorcio Zona Franca de Cádiz, por la que se convoca proceso selectivo, por el sistema general de acceso libre, para la provisión de plaza de personal laboral fijo.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26268",
-   "visto": "2026-12-17"
+   "visto": "2026-12-18"
   },
   "BOE-A-2026-26269": {
    "departamento": "MINISTERIO DE HACIENDA",
@@ -6041,7 +6096,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 10 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puestos de trabajo por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26269",
-   "visto": "2026-12-17"
+   "visto": "2026-12-18"
   },
   "BOE-A-2026-26384": {
    "departamento": "MINISTERIO DE DEFENSA",
@@ -6051,7 +6106,7 @@
    "tipo": "provision",
    "titulo": "Resolución 431/38481/2026, de 1 de diciembre, de la Dirección General de Personal, por la que se convoca vacante en los órganos judiciales de la jurisdicción militar.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26384",
-   "visto": "2026-12-17"
+   "visto": "2026-12-18"
   },
   "BOE-A-2026-26428": {
    "departamento": "MINISTERIO DE DEFENSA",
@@ -6071,7 +6126,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26429",
-   "visto": "2026-12-17"
+   "visto": "2026-12-18"
   },
   "BOE-A-2026-26430": {
    "departamento": "MINISTERIO DEL INTERIOR",
@@ -6081,7 +6136,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puestos de trabajo por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26430",
-   "visto": "2026-12-17"
+   "visto": "2026-12-18"
   },
   "BOE-A-2026-26431": {
    "departamento": "MINISTERIO DE SANIDAD",
@@ -6091,7 +6146,7 @@
    "tipo": "ingesa",
    "titulo": "Resolución de 2 de diciembre de 2026, del Instituto Nacional de Gestión Sanitaria, por la que se convoca proceso selectivo para acceso, por promoción interna, a la condición de personal estatutario fijo en plazas de la categoría de Técnico/a Titulado Superior en Informática de las Instituciones Sanitarias.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26431",
-   "visto": "2026-12-17"
+   "visto": "2026-12-18"
   },
   "BOJA-2026-127-27": {
    "departamento": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
@@ -6541,12 +6596,13 @@
   "BOE-A-2026-26122": "abierto",
   "BOE-A-2026-26123": "abierto",
   "BOE-A-2026-26270": "abierto",
+  "BOE-A-2026-26507": "abierto",
+  "BOE-A-2026-26508": "abierto",
   "BOJA-2026-127-35": "pendiente",
   "BOJA-2026-147-31": "pendiente",
-  "BOJA-2026-192-42": "pendiente",
+  "BOJA-2026-192-42": "abierto",
   "BOJA-2026-227-24": "sin_determinar",
   "BOJA-2026-227-25": "sin_determinar",
-  "BOJA-2026-227-37": "abierto",
   "BOJA-2026-229-31": "sin_determinar",
   "BOJA-2026-231-35": "abierto",
   "BOJA-2026-232-23": "sin_determinar",
@@ -6557,6 +6613,7 @@
   "BOJA-2026-239-11": "abierto",
   "BOJA-2026-241-39": "abierto",
   "BOJA-2026-242-34": "sin_determinar",
+  "BOJA-2026-243-27": "abierto",
   "BOP-SE-2026-062006": "pendiente",
   "BOP-SE-2026-067007": "abierto",
   "BOP-SE-2026-072017": "pendiente",
@@ -6575,7 +6632,6 @@
   "BOP-SE-2026-142011": "pendiente",
   "BOP-SE-2026-150002": "pendiente_sin_plazo",
   "BOP-SE-2026-158001": "pendiente_sin_plazo",
-  "BOP-SE-2026-171025": "abierto",
   "BOP-SE-2026-176009": "pendiente",
   "BOP-SE-2026-176010": "pendiente",
   "BOP-SE-2026-184023": "pendiente",
@@ -6594,8 +6650,6 @@
   "BOP-SE-2026-215033": "sin_determinar",
   "BOP-SE-2026-216017": "pendiente",
   "BOP-SE-2026-216022": "sin_determinar",
-  "BOP-SE-2026-217003": "abierto",
-  "BOP-SE-2026-217004": "abierto",
   "BOP-SE-2026-217018": "sin_determinar",
   "BOP-SE-2026-218011": "sin_determinar",
   "BOP-SE-2026-218013": "abierto",
@@ -6613,8 +6667,6 @@
   "BOP-SE-2026-229008": "abierto",
   "BOP-SE-2026-229023": "abierto",
   "BOP-SE-2026-231031": "abierto",
-  "BOP-SE-2026-232002": "abierto",
-  "BOP-SE-2026-232027": "abierto",
   "BOP-SE-2026-232037": "abierto",
   "BOP-SE-2026-233002": "pendiente",
   "BOP-SE-2026-233003": "pendiente",
@@ -6651,59 +6703,39 @@
   "BOP-SE-2026-241015": "pendiente",
   "BOP-SE-2026-242007": "pendiente",
   "BOP-SE-2026-242014": "abierto",
-  "BOP-SE-2026-242016": "abierto"
+  "BOP-SE-2026-242016": "abierto",
+  "BOP-SE-2026-243008": "abierto",
+  "BOP-SE-2026-243012": "abierto",
+  "BOP-SE-2026-243015": "pendiente",
+  "BOP-SE-2026-243022": "abierto",
+  "BOP-SE-2026-243023": "abierto",
+  "BOP-SE-2026-243024": "abierto",
+  "BOP-SE-2026-243025": "abierto",
+  "BOP-SE-2026-243026": "abierto",
+  "BOP-SE-2026-243027": "abierto",
+  "BOP-SE-2026-243028": "abierto"
  },
  "fuentes": {
   "BOE": {
-   "fecha": "2026-12-17T19:57+00:00",
-   "nuevos": 0,
+   "fecha": "2026-12-18T14:22+00:00",
+   "nuevos": 4,
    "ok": true,
-   "segundos": 3
+   "segundos": 8
   },
   "BOJA": {
-   "fecha": "2026-12-17T19:57+00:00",
-   "nuevos": 0,
-   "ok": true,
-   "segundos": 19
-  },
-  "BOP": {
-   "fecha": "2026-12-17T19:57+00:00",
+   "fecha": "2026-12-18T14:22+00:00",
    "nuevos": 1,
    "ok": true,
-   "segundos": 11
+   "segundos": 13
+  },
+  "BOP": {
+   "fecha": "2026-12-18T14:24+00:00",
+   "nuevos": 11,
+   "ok": true,
+   "segundos": 85
   }
  },
  "pag_detalles": {
-  "223288": {
-   "boe": [
-    "BOE-A-2026-24025"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL FUNCIONARIO",
-    "Tipo de vía": "INGRESO LIBRE",
-    "Titulación": "Licenciado, Ingeniero, Arquitecto o Grado.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Transportes y Movilidad Sostenible"
-   },
-   "web": "https://www.transportes.gob.es/informacion-para-el-ciudadano/empleo-publico/procesos-selectivos/convocatorias-2026/personal-funcionario"
-  },
-  "223289": {
-   "boe": [
-    "BOE-A-2026-24025"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL FUNCIONARIO",
-    "Tipo de vía": "PROMOCIÓN INTERNA",
-    "Titulación": "Licenciado, Ingeniero, Arquitecto o Grado.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Transportes y Movilidad Sostenible"
-   },
-   "web": "https://www.transportes.gob.es/informacion-para-el-ciudadano/empleo-publico/procesos-selectivos/convocatorias-2026/personal-funcionario"
-  },
   "223322": {
    "boe": [
     "BOE-A-2026-24137"
@@ -6885,25 +6917,6 @@
     "Órgano convocante": "Ministerio de Hacienda"
    },
    "web": null
-  },
-  "223415": {
-   "boe": [],
-   "boja": [
-    [
-     "2026",
-     "227"
-    ]
-   ],
-   "bop": false,
-   "campos": {
-    "Comunidad Autónoma": "ANDALUCÍA",
-    "Tipo de personal": "PERSONAL LABORAL",
-    "Tipo de vía": "CONTRATACIÓN TEMPORAL",
-    "Titulación": "Graduado/a en Ciencias Ambientales, o equivalente según el sistema educativo. Certificación Académica Oficial.",
-    "Ámbito geográfico": "AUTONÓMICO",
-    "Órgano convocante": "Universidad Pablo de Olavide"
-   },
-   "web": "https://upo.gob.es/teo/"
   },
   "223422": {
    "boe": [
