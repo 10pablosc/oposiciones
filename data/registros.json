@@ -5163,9 +5163,7 @@
   "tipo": "Acceso libre",
   "titulacion": null,
   "titulo_oficial": "Resolución de 12 de noviembre de 2026, del Ayuntamiento de La Puebla de Cazalla (Sevilla), referente a la convocatoria para proveer una plaza.",
-  "unido_a": [
-   "BOP-SE-2026-218014"
-  ],
+  "unido_a": [],
   "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24160",
   "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24160",
   "v": 10
@@ -6552,6 +6550,52 @@
   "titulo_oficial": "Resolución de 9 de diciembre de 2026, de la Universidad de Sevilla, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
   "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26528",
   "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26528",
+  "v": 10
+ },
+ "BOE-A-2026-26615": {
+  "categoria": "local",
+  "denominacion": "Peón/a de Limpieza de Edificios",
+  "fecha_boe": "2026-12-19",
+  "fecha_publicacion": "2026-12-19",
+  "fuente": "BOE",
+  "grupo": "AP",
+  "id": "BOE-A-2026-26615",
+  "localidad": "Isla Mayor",
+  "lugares_texto": null,
+  "organismo": "Ayuntamiento de Isla Mayor (Sevilla)",
+  "orig": {
+   "departamento": "ADMINISTRACIÓN LOCAL",
+   "epigrafe": "Personal funcionario y laboral",
+   "fecha": "2026-12-19",
+   "id": "BOE-A-2026-26615",
+   "titulo": "Resolución de 14 de diciembre de 2026, del Ayuntamiento de Isla Mayor (Sevilla), referente a la convocatoria para proveer varias plazas.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26615"
+  },
+  "personal": "Laboral",
+  "plazas": 2,
+  "plazo": {
+   "boletin": "BOE",
+   "frase": "plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
+   "n": 20,
+   "tipo": "habiles"
+  },
+  "refs_bop": [
+   {
+    "fecha": "2026-12-14",
+    "num": 239
+   }
+  ],
+  "requisitos": null,
+  "sevilla_en_texto": true,
+  "sistema": "Concurso-oposición",
+  "tipo": "Acceso libre",
+  "titulacion": null,
+  "titulo_oficial": "Resolución de 14 de diciembre de 2026, del Ayuntamiento de Isla Mayor (Sevilla), referente a la convocatoria para proveer varias plazas.",
+  "unido_a": [
+   "BOP-SE-2026-239012"
+  ],
+  "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26615",
+  "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26615",
   "v": 10
  },
  "BOE-A-2026-2757": {
@@ -10548,39 +10592,6 @@
   "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1793145674395-final-73e31602.pdf",
   "v": 10
  },
- "BOP-SE-2026-212007": {
-  "ambito": "Provincia de Sevilla",
-  "bop_num": 212,
-  "categoria": "ayuntamiento",
-  "denominacion": "Categorías que se citan",
-  "fecha_publicacion": "2026-11-03",
-  "fuente": "BOP",
-  "grupo": "AP",
-  "id": "BOP-SE-2026-212007",
-  "localidad": "Burguillos",
-  "ocr": false,
-  "organismo": "Ayuntamiento de Burguillos",
-  "orig": {
-   "anunciante": "Burguillos",
-   "cve": "BOP-SE-2026-212007",
-   "fecha": "2026-11-03",
-   "titulo": "Bases de la convocatoria del proceso de selección para la contratación laboral temporal en las categorías que se citan",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-del-proceso-de-seleccion-para-la-contratacion-laboral-temporal-en-las-categorias-que-se-citan/"
-  },
-  "personal": "Laboral",
-  "plazas": null,
-  "plazo": null,
-  "requisitos": "CUARTA. REQUISITOS DE LOS ASPIRANTES Para tomar parte en el proceso selectivo será necesario reunir, en el momento de la preselección por el SAE y mantenerse hasta la formalización del contrato, los requisitos establecidos en el artículo 56 del EBEP:\n-   Tener la nacionalidad española o encontrarse en alguno de los supuestos del artículo 57 del TREBEP. Conforme a su apartado 4, las personas extranjeras con residencia legal en España podrán acceder como personal laboral en igualdad de condiciones que las españolas.\n-   Poseer la capacidad funcional para el desempeño de las tareas.\n-   Tener cumplidos dieciséis años y no exceder de la edad máxima de jubilación forzosa.\n-   No haber sido separado/a o despedido/a mediante expediente disciplinario del servicio de cualquiera de las Administraciones Públicas o de los órganos constitucionales o estatutarios de las Comunidades Autónomas, ni hallarse en inhabilitación absoluta o especial para empleos o cargos públicos por resolución judicial, ni para ejercer funciones similares a las del puesto convocado. En el caso de ser nacional de otro Estado, no hallarse inhabilitado/a o en situación equivalente ni haber sido sometido/a a sanción disciplinaria o equivalente que impida, en su Estado, en los mismos términos, el acceso al empleo público\n-   Las personas aspirantes que no posean la nacionalidad española deberán tener un conocimiento adecuado del castellano y, en su caso, encontrarse en situación de Código Seguro de Verificación   IV77SULNL46IVGB6YI7475AVAU   Fecha   28/10/2026 14:30:56 Normativa   Este documento incorpora firma electrónica reconocida de acuerdo a la ley 6/2020, de 11 de noviembre, reguladora de determinados aspectos de los servicios electrónicos de confianza.\nFirmante   DOMINGO DELGADO PINO (FIRMANTE) Url de verificación   Página   2/8 AYUNTAMIENTO DE BURGUILLOS PLAZA DE LA CONSTITUCIÓN ESPAÑOLA 1 41220 BURGUILLOS (SEVILLA) CIF: P4101900A Tel: 95 573 81 25 Fax: 95 573 80 81 EMAIL: burguillos@dipusevilla.es residencia legal en España con autorización para trabajar, en la fecha indicada al inicio de esta base.\nRequisitos específicos para Oficial de 1.ª de Albañilería:\nEstar en posesión del título de Bachiller Superior, Formación Profesional de Segundo Grado o equivalente o, en defecto de titulación, acreditar una experiencia profesional mínima de doce (12) meses como Oficial de 1.ª u Oficial de 2.ª de Albañilería o categoría equivalente, de conformidad con lo previsto para el Grupo III en el artículo 20 del Convenio Colectivo del Personal Laboral del Ayuntamiento de Burguillos (BOP Sevilla n.º 248, de 25 de octubre de\n2007), que admite el acceso en razón de \"titulación, categoría profesional o experiencia laboral\".\nRequisitos específicos para Peón de Albañilería:\nNo se exige titulación ni experiencia específica, sin perjuicio de su valoración como mérito conforme a la base quinta.",
-  "requisitos_generales": null,
-  "sin_texto": false,
-  "sistema": "Concurso",
-  "tipo": "Bolsa o empleo temporal",
-  "titulacion": null,
-  "titulo_oficial": "Bases de la convocatoria del proceso de selección para la contratación laboral temporal en las categorías que se citan",
-  "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-del-proceso-de-seleccion-para-la-contratacion-laboral-temporal-en-las-categorias-que-se-citan/",
-  "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1793664018656-final-1c542019.pdf",
-  "v": 10
- },
  "BOP-SE-2026-212011": {
   "ambito": "Provincia de Sevilla",
   "bop_num": 212,
@@ -10617,39 +10628,6 @@
   "titulo_oficial": "Bases de la convocatoria para la provisión, en turno libre, de una plaza de Policía Local, vacante en la plantilla de personal funcionario",
   "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-provision-en-turno-libre-de-una-plaza-de-Policia-Local-vacante-en-la-plantilla-de-personal-funcionario-00001/",
   "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1793664025504-final-796d5029.pdf",
-  "v": 10
- },
- "BOP-SE-2026-212014": {
-  "ambito": "Provincia de Sevilla",
-  "bop_num": 212,
-  "categoria": "ayuntamiento",
-  "denominacion": "Logopeda",
-  "fecha_publicacion": "2026-11-03",
-  "fuente": "BOP",
-  "grupo": null,
-  "id": "BOP-SE-2026-212014",
-  "localidad": "Osuna",
-  "ocr": false,
-  "organismo": "Ayuntamiento de Osuna",
-  "orig": {
-   "anunciante": "Osuna",
-   "cve": "BOP-SE-2026-212014",
-   "fecha": "2026-11-03",
-   "titulo": "Bases de la convocatoria para la contratación laboral temporal de una plaza de Logopeda para el Centro de atención infantil temprana (CAIT)",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-contratacion-laboral-temporal-de-una-plaza-de-Logopeda-para-el-Centro-de-atencion-infantil-temprana-CAIT/"
-  },
-  "personal": "Laboral",
-  "plazas": 1,
-  "plazo": null,
-  "requisitos": null,
-  "requisitos_generales": null,
-  "sin_texto": false,
-  "sistema": "Concurso",
-  "tipo": "Bolsa o empleo temporal",
-  "titulacion": null,
-  "titulo_oficial": "Bases de la convocatoria para la contratación laboral temporal de una plaza de Logopeda para el Centro de atención infantil temprana (CAIT)",
-  "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-contratacion-laboral-temporal-de-una-plaza-de-Logopeda-para-el-Centro-de-atencion-infantil-temprana-CAIT/",
-  "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1793664032064-final-3cb95435.pdf",
   "v": 10
  },
  "BOP-SE-2026-215019": {
@@ -10918,55 +10896,6 @@
   "titulo_oficial": "Bases de la convocatoria para la provisión, en turno libre, de una plaza de Auxiliar Administrativo, vacante en la plantilla de personal funcionario (OEP 2025)",
   "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-provision-en-turno-libre-de-una-plaza-de-Auxiliar-Administrativo-vacante-en-la-plantilla-de-personal-funcionario-OEP-2025/",
   "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1794355236454-final-58ea11d7.pdf",
-  "v": 10
- },
- "BOP-SE-2026-218014": {
-  "ambito": "Provincia de Sevilla",
-  "boe": {
-   "fecha": "2026-11-18",
-   "id": "BOE-A-2026-24160",
-   "plazo": {
-    "boletin": "BOE",
-    "frase": "plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
-    "n": 20,
-    "tipo": "habiles"
-   },
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24160"
-  },
-  "bop_num": 218,
-  "categoria": "ayuntamiento",
-  "denominacion": "Arquitecto",
-  "fecha_publicacion": "2026-11-11",
-  "fuente": "BOP",
-  "grupo": "A1",
-  "id": "BOP-SE-2026-218014",
-  "localidad": "La Puebla de Cazalla",
-  "ocr": false,
-  "organismo": "Ayuntamiento de La Puebla de Cazalla",
-  "orig": {
-   "anunciante": "La Puebla de Cazalla",
-   "cve": "BOP-SE-2026-218014",
-   "fecha": "2026-11-11",
-   "titulo": "Bases de la convocatoria para la provisión, en turno libre, de una plaza de Arquitecto, vacante en la plantilla de personal funcionario (OEP 2025) y creación de bolsa de trabajo",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-provision-en-turno-libre-de-una-plaza-de-Arquitecto-vacante-en-la-plantilla-de-personal-funcionario-OEP-2025-y-creacion-de-bolsa-de-trabajo/"
-  },
-  "personal": "Funcionario",
-  "plazas": 1,
-  "plazo": {
-   "boletin": "BOE",
-   "frase": "plazo de presentación de solicitudes será de 20 días hábiles, contados desde el día siguiente al de la fecha de publicación del extracto de la convocatoria en el «Boletín Oficial del Estado BOE».",
-   "n": 20,
-   "tipo": "habiles"
-  },
-  "requisitos": "3. REQUISITOS DE LOS ASPIRANTES.\nPara ser admitido a la realización de estas pruebas selectivas, los aspirantes deberán reunir, los siguientes requisitos:\na) Nacionalidad: Tener la nacionalidad española, sin perjuicio de lo dispuesto para los nacionales de otros Estados miembros de la Unión Europea en el art. 57 del RDL 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público.\nb) Capacidad: Poseer la capacidad funcional para el desempeño de las funciones que se deriven del puesto a desempeñar.\nc) Edad: Tener cumplidos los dieciséis años de edad y no haber alcanzado la edad máxima de jubilación forzosa.\nd) Habilitación: No haber sido separado mediante expediente disciplinario del servicio de cualquiera de las Administraciones Públicas o de los órganos constitucionales o estatutarios de las Comunidades Autónomas, ni hallarse en inhabilitación absoluta o especial para empleos o cargos públicos por resolución judicial, para el acceso a la escala de Administración Especial. En el caso de ser nacional de otro Estado, no hallarse inhabilitado o en situación equivalente ni haber sido sometido a sanción disciplinaria o Ayuntamiento de La Puebla de Cazalla Plaza del Cabildo, 1, La Puebla de Cazalla.- 41540.- Sevilla. Teléfono. 954847023. Fax: 955843035 equivalente que impida, en su Estado, en los mismos términos el acceso al empleo público.\ne) Titulación: Estar en posesión, o estar en condiciones de obtener, la titulación académica exigida para el acceso a la correspondiente subescala de acuerdo con lo previsto en el artículo 76 del TRLEBEP, Título de Arquitectura o Título universitario de Master que habilite para el ejercicio de esta profesión regulada de acuerdo con la legislación vigente.\nLos aspirantes con titulaciones obtenidas en el extranjero deberán estar en posesión de la correspondiente credencial de homologación o, en su caso, del correspondiente certificado de equivalencia.\nNúmero: 2026-1504 Fecha: 06/11/2026 Los requisitos establecidos deberán poseerse en el momento de finalizar el plazo de presentación de solicitudes y mantenerse durante todo el proceso selectivo.",
-  "requisitos_generales": null,
-  "sin_texto": false,
-  "sistema": "Oposición",
-  "tipo": "Bolsa o empleo temporal",
-  "titulacion": "Estar en posesión, o estar en condiciones de obtener, la titulación académica",
-  "titulo_oficial": "Bases de la convocatoria para la provisión, en turno libre, de una plaza de Arquitecto, vacante en la plantilla de personal funcionario (OEP 2025) y creación de bolsa de trabajo",
-  "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-provision-en-turno-libre-de-una-plaza-de-Arquitecto-vacante-en-la-plantilla-de-personal-funcionario-OEP-2025-y-creacion-de-bolsa-de-trabajo/",
-  "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1794355239032-final-107af467.pdf",
   "v": 10
  },
  "BOP-SE-2026-219014": {
@@ -12301,6 +12230,17 @@
  },
  "BOP-SE-2026-239012": {
   "ambito": "Provincia de Sevilla",
+  "boe": {
+   "fecha": "2026-12-19",
+   "id": "BOE-A-2026-26615",
+   "plazo": {
+    "boletin": "BOE",
+    "frase": "plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
+    "n": 20,
+    "tipo": "habiles"
+   },
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26615"
+  },
   "bop_num": 239,
   "categoria": "ayuntamiento",
   "denominacion": "Peón de Limpieza de Edificios",
