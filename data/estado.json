@@ -184,7 +184,6 @@
  },
  "boe": {
   "procesados": [
-   "2025-12-19",
    "2025-12-20",
    "2025-12-21",
    "2025-12-22",
@@ -549,12 +548,12 @@
    "2026-12-16",
    "2026-12-17",
    "2026-12-18",
-   "2026-12-19"
+   "2026-12-19",
+   "2026-12-20"
   ]
  },
  "boe_scan": 2,
  "boe_vistos": {
-  "BOE-A-2026-25882": "2026-12-09",
   "BOE-A-2026-25960": "2026-12-10",
   "BOE-A-2026-26057": "2026-12-11",
   "BOE-A-2026-26122": "2026-12-12",
@@ -692,7 +691,8 @@
     236,
     237,
     238,
-    239
+    239,
+    240
    ]
   }
  },
@@ -708,7 +708,6 @@
  },
  "bop": {
   "procesados": [
-   "2025-12-19",
    "2025-12-20",
    "2025-12-21",
    "2025-12-22",
@@ -1073,24 +1072,11 @@
    "2026-12-16",
    "2026-12-17",
    "2026-12-18",
-   "2026-12-19"
+   "2026-12-19",
+   "2026-12-20"
   ]
  },
  "bop_descartes": {
-  "BOP-SE-2026-224004": {
-   "anunciante": "Área del Empleado Público",
-   "fecha": "2026-11-19",
-   "motivo": "Nombramiento o contratación de las personas aprobadas",
-   "titulo": "Contratación como personal laboral fijo en la categoría de Especialista de 2.ª Detección de Fugas",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Contratacion-como-personal-laboral-fijo-en-la-categoria-de-Especialista-de-2-Deteccion-de-Fugas/"
-  },
-  "BOP-SE-2026-224005": {
-   "anunciante": "Área del Empleado Público",
-   "fecha": "2026-11-19",
-   "motivo": "Nombramiento o contratación de las personas aprobadas",
-   "titulo": "Nombramiento de personal eventual con funciones de confianza o asesoramiento especial",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-personal-eventual-con-funciones-de-confianza-o-asesoramiento-especial-00054/"
-  },
   "BOP-SE-2026-225012": {
    "anunciante": "Cantillana",
    "fecha": "2026-11-20",
@@ -1668,13 +1654,6 @@
  },
  "bop_descartes_v": 3,
  "bop_vistos": {
-  "BOP-SE-2026-236017": "2026-12-09",
-  "BOP-SE-2026-236029": "2026-12-09",
-  "BOP-SE-2026-236030": "2026-12-09",
-  "BOP-SE-2026-236031": "2026-12-09",
-  "BOP-SE-2026-236032": "2026-12-09",
-  "BOP-SE-2026-236033": "2026-12-09",
-  "BOP-SE-2026-236034": "2026-12-09",
   "BOP-SE-2026-237001": "2026-12-10",
   "BOP-SE-2026-237017": "2026-12-10",
   "BOP-SE-2026-238008": "2026-12-11",
@@ -2825,7 +2804,7 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223518&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-12-19T22:32+00:00",
+  "fecha": "2026-12-20T13:45+00:00",
   "ok": true,
   "por_ambito": {
    "Estado (ámbito nacional)": 80,
@@ -6092,7 +6071,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26429",
-   "visto": "2026-12-19"
+   "visto": "2026-12-20"
   },
   "BOE-A-2026-26430": {
    "departamento": "MINISTERIO DEL INTERIOR",
@@ -6102,7 +6081,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puestos de trabajo por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26430",
-   "visto": "2026-12-19"
+   "visto": "2026-12-20"
   },
   "BOE-A-2026-26431": {
    "departamento": "MINISTERIO DE SANIDAD",
@@ -6112,7 +6091,7 @@
    "tipo": "ingesa",
    "titulo": "Resolución de 2 de diciembre de 2026, del Instituto Nacional de Gestión Sanitaria, por la que se convoca proceso selectivo para acceso, por promoción interna, a la condición de personal estatutario fijo en plazas de la categoría de Técnico/a Titulado Superior en Informática de las Instituciones Sanitarias.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26431",
-   "visto": "2026-12-19"
+   "visto": "2026-12-20"
   },
   "BOJA-2026-127-27": {
    "departamento": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
@@ -6680,22 +6659,22 @@
  },
  "fuentes": {
   "BOE": {
-   "fecha": "2026-12-19T22:31+00:00",
+   "fecha": "2026-12-20T13:45+00:00",
    "nuevos": 0,
    "ok": true,
-   "segundos": 5
+   "segundos": 4
   },
   "BOJA": {
-   "fecha": "2026-12-19T22:31+00:00",
+   "fecha": "2026-12-20T13:45+00:00",
    "nuevos": 0,
    "ok": true,
-   "segundos": 11
+   "segundos": 9
   },
   "BOP": {
-   "fecha": "2026-12-19T22:32+00:00",
+   "fecha": "2026-12-20T13:45+00:00",
    "nuevos": 1,
    "ok": true,
-   "segundos": 13
+   "segundos": 9
   }
  },
  "pag_detalles": {

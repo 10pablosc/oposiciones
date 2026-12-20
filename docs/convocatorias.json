@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T22:32+00:00",
+ "actualizado": "2026-12-20T13:45+00:00",
  "comprobacion": {
   "coinciden": 21,
   "excluidas": [
@@ -1120,7 +1120,7 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223518&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-12-19T22:32+00:00",
+  "fecha": "2026-12-20T13:45+00:00",
   "ok": true,
   "por_ambito": {
    "Estado (ámbito nacional)": 80,
@@ -6211,20 +6211,6 @@
    "motivo": "Anulación, renuncia o plaza desierta",
    "titulo": "Anulación de las bases de la convocatoria para la provisión, en comisión de servicios, de un puesto de Policía Local",
    "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Anulacion-de-las-bases-de-la-convocatoria-para-la-provision-en-comision-de-servicios-de-un-puesto-de-Policia-Local/"
-  },
-  {
-   "anunciante": "Área del Empleado Público",
-   "fecha": "2026-11-19",
-   "motivo": "Nombramiento o contratación de las personas aprobadas",
-   "titulo": "Contratación como personal laboral fijo en la categoría de Especialista de 2.ª Detección de Fugas",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Contratacion-como-personal-laboral-fijo-en-la-categoria-de-Especialista-de-2-Deteccion-de-Fugas/"
-  },
-  {
-   "anunciante": "Área del Empleado Público",
-   "fecha": "2026-11-19",
-   "motivo": "Nombramiento o contratación de las personas aprobadas",
-   "titulo": "Nombramiento de personal eventual con funciones de confianza o asesoramiento especial",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-personal-eventual-con-funciones-de-confianza-o-asesoramiento-especial-00054/"
   }
  ],
  "descartes_lugar": [
@@ -6709,25 +6695,25 @@
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886"
   }
  ],
- "fecha_referencia": "2026-12-19",
+ "fecha_referencia": "2026-12-20",
  "fuentes": {
   "BOE": {
-   "fecha": "2026-12-19T22:31+00:00",
+   "fecha": "2026-12-20T13:45+00:00",
    "nuevos": 0,
    "ok": true,
-   "segundos": 5
+   "segundos": 4
   },
   "BOJA": {
-   "fecha": "2026-12-19T22:31+00:00",
+   "fecha": "2026-12-20T13:45+00:00",
    "nuevos": 0,
    "ok": true,
-   "segundos": 11
+   "segundos": 9
   },
   "BOP": {
-   "fecha": "2026-12-19T22:32+00:00",
+   "fecha": "2026-12-20T13:45+00:00",
    "nuevos": 1,
    "ok": true,
-   "segundos": 13
+   "segundos": 9
   }
  },
  "total": 128
