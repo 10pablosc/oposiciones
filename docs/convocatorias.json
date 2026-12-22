@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T15:17+00:00",
+ "actualizado": "2026-12-22T21:02+00:00",
  "comprobacion": {
   "coinciden": 17,
   "excluidas": [
@@ -1102,7 +1102,7 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223518&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-12-22T15:17+00:00",
+  "fecha": "2026-12-22T21:02+00:00",
   "ok": true,
   "por_ambito": {
    "Estado (ámbito nacional)": 77,
@@ -7108,22 +7108,22 @@
  "fecha_referencia": "2026-12-22",
  "fuentes": {
   "BOE": {
-   "fecha": "2026-12-22T15:17+00:00",
-   "nuevos": 2,
-   "ok": true,
-   "segundos": 6
-  },
-  "BOJA": {
-   "fecha": "2026-12-22T15:17+00:00",
+   "fecha": "2026-12-22T21:02+00:00",
    "nuevos": 0,
    "ok": true,
-   "segundos": 6
+   "segundos": 4
+  },
+  "BOJA": {
+   "fecha": "2026-12-22T21:02+00:00",
+   "nuevos": 0,
+   "ok": true,
+   "segundos": 9
   },
   "BOP": {
-   "fecha": "2026-12-22T15:17+00:00",
+   "fecha": "2026-12-22T21:02+00:00",
    "nuevos": 1,
    "ok": true,
-   "segundos": 7
+   "segundos": 11
   }
  },
  "total": 138
