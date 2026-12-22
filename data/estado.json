@@ -22,6 +22,8 @@
   "BOE-A-2026-26698": "2026-12-21T17:12+00:00",
   "BOE-A-2026-26699": "2026-12-21T17:12+00:00",
   "BOE-A-2026-26700": "2026-12-21T17:12+00:00",
+  "BOE-A-2026-26804": "2026-12-22T15:17+00:00",
+  "BOE-A-2026-26809": "2026-12-22T15:17+00:00",
   "BOJA-2026-127-35": "2026-07-03T00:00+00:00",
   "BOJA-2026-147-31": "2026-07-31T00:00+00:00",
   "BOJA-2026-192-42": "2026-10-02T00:00+00:00",
@@ -558,7 +560,8 @@
    "2026-12-18",
    "2026-12-19",
    "2026-12-20",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-22"
   ]
  },
  "boe_scan": 2,
@@ -579,7 +582,10 @@
   "BOE-A-2026-26698": "2026-12-21",
   "BOE-A-2026-26699": "2026-12-21",
   "BOE-A-2026-26700": "2026-12-21",
-  "BOE-A-2026-26723": "2026-12-21"
+  "BOE-A-2026-26723": "2026-12-21",
+  "BOE-A-2026-26804": "2026-12-22",
+  "BOE-A-2026-26807": "2026-12-22",
+  "BOE-A-2026-26809": "2026-12-22"
  },
  "boja": {
   "inicio_2026_2026-06": 120,
@@ -2873,7 +2879,7 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223518&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-12-22T01:52+00:00",
+  "fecha": "2026-12-22T15:17+00:00",
   "ok": true,
   "por_ambito": {
    "Estado (ámbito nacional)": 77,
@@ -6212,6 +6218,16 @@
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26697",
    "visto": "2026-12-22"
   },
+  "BOE-A-2026-26807": {
+   "departamento": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+   "fecha": "2026-12-22",
+   "id": "BOE-A-2026-26807",
+   "motivo": "Plazas en otras provincias (Ceuta, Melilla), ninguna en Sevilla",
+   "tipo": "lugar",
+   "titulo": "Resolución de 18 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para acceso al Cuerpo de Catedráticos de Enseñanza Secundaria para plazas del ámbito de gestión territorial del Ministerio de Educación, Formación Profesional y Deportes.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26807",
+   "visto": "2026-12-22"
+  },
   "BOJA-2026-127-27": {
    "departamento": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
    "fecha": "2026-07-03",
@@ -6666,6 +6682,8 @@
   "BOE-A-2026-26698": "abierto",
   "BOE-A-2026-26699": "abierto",
   "BOE-A-2026-26700": "abierto",
+  "BOE-A-2026-26804": "abierto",
+  "BOE-A-2026-26809": "abierto",
   "BOJA-2026-127-35": "pendiente",
   "BOJA-2026-147-31": "pendiente",
   "BOJA-2026-192-42": "abierto",
@@ -6787,22 +6805,22 @@
  },
  "fuentes": {
   "BOE": {
-   "fecha": "2026-12-22T01:51+00:00",
-   "nuevos": 0,
+   "fecha": "2026-12-22T15:17+00:00",
+   "nuevos": 2,
    "ok": true,
-   "segundos": 3
+   "segundos": 6
   },
   "BOJA": {
-   "fecha": "2026-12-22T01:51+00:00",
-   "nuevos": 1,
+   "fecha": "2026-12-22T15:17+00:00",
+   "nuevos": 0,
    "ok": true,
-   "segundos": 19
+   "segundos": 6
   },
   "BOP": {
-   "fecha": "2026-12-22T01:52+00:00",
-   "nuevos": 5,
+   "fecha": "2026-12-22T15:17+00:00",
+   "nuevos": 1,
    "ok": true,
-   "segundos": 88
+   "segundos": 7
   }
  },
  "pag_detalles": {

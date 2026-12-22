@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T01:52+00:00",
+ "actualizado": "2026-12-22T15:17+00:00",
  "comprobacion": {
   "coinciden": 17,
   "excluidas": [
@@ -1102,7 +1102,7 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223518&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-12-22T01:52+00:00",
+  "fecha": "2026-12-22T15:17+00:00",
   "ok": true,
   "por_ambito": {
    "Estado (ámbito nacional)": 77,
@@ -1286,6 +1286,76 @@
    "titulo_oficial": "Resolución de 15 de diciembre de 2026, de la Universidad de Sevilla, por la que se convoca concurso público de méritos para la contratación de Profesorado Permanente Laboral (modalidad Profesor Contratado Doctor).",
    "url_bases": "https://www.juntadeandalucia.es/boja/2026/245/28",
    "url_boe": null,
+   "url_pdf": null
+  },
+  {
+   "abre_plazo": null,
+   "alta": "2026-12-22T15:17+00:00",
+   "ambito": "Toda España (posible destino en Sevilla)",
+   "denominacion": "Escala de Médicos Inspectores del Cuerpo de Inspección Sanitaria de la Administración de la Seguridad Social",
+   "departamento": "Ministerio de Inclusión, Seguridad Social y Migraciones",
+   "en_boe": true,
+   "estado": "abierto",
+   "fecha_boe": "2026-12-22",
+   "fecha_publicacion": "2026-12-22",
+   "fin_estimado": true,
+   "fin_oficial": null,
+   "fin_plazo": "2027-01-22",
+   "fin_plazo_max": null,
+   "fuente": "BOE",
+   "grupo": "A1",
+   "id": "BOE-A-2026-26809",
+   "localidad": "Toda España",
+   "lugares_texto": null,
+   "ocr": false,
+   "organismo": "Ministerio de Inclusión, Seguridad Social y Migraciones",
+   "personal": "Sin determinar",
+   "plazas": null,
+   "plazo_texto": "plazo de presentación de solicitudes de veinte días hábiles contados a partir del día siguiente al de la fecha de publicación de esta convocatoria en el «Boletín Oficial del Estado».",
+   "requisitos": "3. Requisitos de las personas aspirantes\n3.1 Las personas aspirantes deberán poseer en el día de finalización del plazo de presentación de solicitudes y mantener hasta el momento de la toma de posesión como personal funcionario de carrera los requisitos exigidos.\nRequisitos generales de participación\n3.2 Nacionalidad: Las personas aspirantes deberán tener la nacionalidad española según lo establecido en el anexo del Real Decreto 543/2001, de 18 de mayo.\n3.3 Capacidad: Poseer la capacidad funcional para el desempeño de las tareas.\n3.4 Edad: Tener cumplidos dieciséis años y no exceder, en su caso, de la edad máxima de jubilación forzosa.\n3.5 Habilitación: No haber sido separado/a mediante expediente disciplinario del servicio de cualquiera de las Administraciones públicas o de los organismos constitucionales o estatutarios de las comunidades autónomas, ni hallarse en inhabilitación absoluta o especial para empleos o cargos públicos por resolución judicial, para el acceso a cuerpos o escalas de funcionarios de carrera, ni pertenecer al mismo cuerpo o escala al que se presenta. En el caso de las pruebas limitadas al acceso a una especialidad de un cuerpo o escala, no tener previamente reconocida la misma.\nEn caso de ser nacional de otro Estado, no hallarse inhabilitado/a o en situación equivalente ni haber sido sometido/a a sanción disciplinaria o equivalente que impida, en su Estado, en los mismos términos el acceso al empleo público.\n3.6 El personal funcionario español de Organismos Internacionales podrá acceder al empleo público siempre que posea la titulación requerida y supere los correspondientes procesos selectivos.\nEste personal tiene derecho a solicitar a la Comisión Permanente de Homologación la exención de la realización de pruebas encaminadas a acreditar conocimientos ya exigidos para el desempeño de sus puestos de origen. Esta petición deberá efectuarse con anterioridad al último día del plazo de presentación de solicitudes para participar en el proceso correspondiente y se acompañará de la acreditación de convocatorias, programas y pruebas superadas, así como de la correspondiente certificación expedida por el Organismo Internacional en cuestión. A estos efectos, se tendrá en cuenta lo establecido en el Real Decreto 182/1993, de 5 de febrero, sobre el acceso de funcionarios de nacionalidad española de Organismos internacionales a los cuerpos y escalas de la Administración General del Estado.\nTitulación\n3.7 Las personas aspirantes deberán estar en posesión o en condiciones de obtener el título de Licenciado o Grado en Medicina a la fecha de fin del plazo de presentación de solicitudes. Se entenderá que se está en condiciones de obtener dicho título mediante el certificado del órgano educativo competente que acredite la superación de todas las asignaturas o créditos ECTS exigidos y, en su caso, el abono de las tasas académicas correspondientes a la expedición del título.\n3.8 A la fecha de finalización del plazo de presentación de solicitudes, las personas aspirantes con titulaciones obtenidas en el extranjero deberán estar en posesión de la correspondiente credencial de homologación o, en su caso, del correspondiente certificado de equivalencia. Este requisito no se aplicará a aquellas personas que hubieran obtenido el reconocimiento de su cualificación profesional, en el ámbito de las profesiones reguladas, al amparo de las disposiciones de derecho de la Unión Europea.",
+   "requisitos_generales": null,
+   "sistema": "Sin determinar",
+   "tipo": "Acceso libre",
+   "tipo_organismo": "Administración del Estado",
+   "titulacion": null,
+   "titulo_oficial": "Resolución de 16 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala de Médicos Inspectores del Cuerpo de Inspección Sanitaria de la Administración de la Seguridad Social.",
+   "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26809",
+   "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26809",
+   "url_pdf": null
+  },
+  {
+   "abre_plazo": null,
+   "alta": "2026-12-22T15:17+00:00",
+   "ambito": "Toda España (con plazas en Sevilla)",
+   "denominacion": "Carrera Diplomática",
+   "departamento": "Ministerio de Asuntos Exteriores, Unión Europea y Cooperación",
+   "en_boe": true,
+   "estado": "abierto",
+   "fecha_boe": "2026-12-22",
+   "fecha_publicacion": "2026-12-22",
+   "fin_estimado": true,
+   "fin_oficial": null,
+   "fin_plazo": "2027-01-22",
+   "fin_plazo_max": null,
+   "fuente": "BOE",
+   "grupo": "Sin determinar",
+   "id": "BOE-A-2026-26804",
+   "localidad": "Toda España",
+   "lugares_texto": null,
+   "ocr": false,
+   "organismo": "Ministerio de Asuntos Exteriores, Unión Europea y Cooperación",
+   "personal": "Sin determinar",
+   "plazas": null,
+   "plazo_texto": "plazo de presentación de solicitudes de veinte días hábiles contados a partir del día siguiente al de la fecha de publicación de esta convocatoria en el «Boletín Oficial del Estado».",
+   "requisitos": "3. Requisitos de las personas aspirantes\n3.1 Las personas aspirantes deberán poseer en el día de finalización del plazo de presentación de solicitudes y mantener hasta el momento de la toma de posesión como personal funcionario de carrera los requisitos exigidos.\nRequisitos generales de participación\n3.2 Nacionalidad: Las personas aspirantes deberán tener la nacionalidad española conforme al artículo 4 del Real Decreto 543/2001, de 18 de mayo, sobre acceso al empleo público de la Administración General del Estado y sus Organismos Públicos de nacionales de otros Estados a los que es de aplicación el derecho a la libre circulación de trabajadores.\n3.3 Capacidad: Poseer la capacidad funcional para el desempeño de las tareas.\n3.4 Edad: Tener cumplidos dieciséis años y no exceder, en su caso, de la edad máxima de jubilación forzosa.\n3.5 Habilitación: No haber sido separado/a mediante expediente disciplinario del servicio de cualquiera de las Administraciones Públicas o de los Organismos Constitucionales o Estatutarios de las Comunidades Autónomas, ni hallarse en inhabilitación absoluta o especial para empleos o cargos públicos por resolución judicial, para el acceso a cuerpos o escalas de funcionarios de carrera, ni pertenecer al mismo cuerpo o escala al que se presenta.\n3.6 El personal funcionario español de Organismos Internacionales podrá acceder al empleo público siempre que posea la titulación requerida y supere los correspondientes procesos selectivos.\nEste personal tiene derecho a solicitar a la Comisión Permanente de Homologación la exención de la realización de pruebas encaminadas a acreditar conocimientos ya exigidos para el desempeño de sus puestos de origen. Esta petición deberá efectuarse con anterioridad al último día del plazo de presentación de solicitudes para participar en el proceso correspondiente y se acompañará de la acreditación de convocatorias, programas y pruebas superadas, así como de la correspondiente certificación expedida por el Organismo Internacional en cuestión. A estos efectos, se tendrá en cuenta lo establecido en el Real Decreto 182/1993, de 5 de febrero, sobre el acceso de funcionarios de nacionalidad española de Organismos internacionales a los cuerpos y escalas de la Administración General del Estado.\nTitulación\n3.7 Las personas aspirantes deberán estar en posesión o en condiciones de obtener el título de Licenciatura, Ingeniería, Arquitectura o Grado a la fecha de fin del plazo de presentación de solicitudes. Se entenderá que se está en condiciones de obtener dicho título mediante el certificado del órgano educativo competente que acredite la superación de todas las asignaturas o créditos ECTS exigidos y, en su caso, el abono de las tasas académicas correspondientes a la expedición del título.\n3.8 A la fecha de finalización del plazo de presentación de solicitudes, las personas aspirantes con titulaciones obtenidas en el extranjero deberán estar en posesión de la correspondiente credencial de homologación o, en su caso, del correspondiente certificado de equivalencia. Este requisito no se aplicará a aquellas personas que hubieran obtenido el reconocimiento de su cualificación profesional, en el ámbito de las profesiones reguladas, al amparo de las disposiciones de derecho de la Unión Europea.",
+   "requisitos_generales": null,
+   "sistema": "Sin determinar",
+   "tipo": "Acceso libre",
+   "tipo_organismo": "Administración del Estado",
+   "titulacion": null,
+   "titulo_oficial": "Resolución de 18 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en la Carrera Diplomática.",
+   "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26804",
+   "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26804",
    "url_pdf": null
   },
   {
@@ -6547,6 +6617,14 @@
  ],
  "descartes_lugar": [
   {
+   "fecha": "2026-12-22",
+   "id": "BOE-A-2026-26807",
+   "motivo": "Plazas en otras provincias (Ceuta, Melilla), ninguna en Sevilla",
+   "nombre": "Cuerpo de Catedráticos de Enseñanza Secundaria para plazas del ámbito de gestión territorial del Ministerio de Educación, Formación Profesional y Deportes",
+   "organismo": "Ministerio de Educación, Formación Profesional y Deportes",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26807"
+  },
+  {
    "fecha": "2026-12-17",
    "id": "BOE-A-2026-26428",
    "motivo": "Plazas en otras provincias (Córdoba, Madrid), ninguna en Sevilla",
@@ -7030,23 +7108,23 @@
  "fecha_referencia": "2026-12-22",
  "fuentes": {
   "BOE": {
-   "fecha": "2026-12-22T01:51+00:00",
-   "nuevos": 0,
+   "fecha": "2026-12-22T15:17+00:00",
+   "nuevos": 2,
    "ok": true,
-   "segundos": 3
+   "segundos": 6
   },
   "BOJA": {
-   "fecha": "2026-12-22T01:51+00:00",
-   "nuevos": 1,
+   "fecha": "2026-12-22T15:17+00:00",
+   "nuevos": 0,
    "ok": true,
-   "segundos": 19
+   "segundos": 6
   },
   "BOP": {
-   "fecha": "2026-12-22T01:52+00:00",
-   "nuevos": 5,
+   "fecha": "2026-12-22T15:17+00:00",
+   "nuevos": 1,
    "ok": true,
-   "segundos": 88
+   "segundos": 7
   }
  },
- "total": 136
+ "total": 138
 }
