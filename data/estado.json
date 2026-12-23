@@ -24,6 +24,7 @@
   "BOE-A-2026-26700": "2026-12-21T17:12+00:00",
   "BOE-A-2026-26804": "2026-12-22T15:17+00:00",
   "BOE-A-2026-26809": "2026-12-22T15:17+00:00",
+  "BOE-A-2026-26950": "2026-12-23T15:12+00:00",
   "BOJA-2026-127-35": "2026-07-03T00:00+00:00",
   "BOJA-2026-147-31": "2026-07-31T00:00+00:00",
   "BOJA-2026-192-42": "2026-10-02T00:00+00:00",
@@ -42,8 +43,13 @@
   "BOJA-2026-244-30": "2026-12-21T17:12+00:00",
   "BOJA-2026-244-31": "2026-12-21T17:12+00:00",
   "BOJA-2026-245-28": "2026-12-22T01:52+00:00",
+  "BOJA-2026-246-28": "2026-12-23T15:12+00:00",
+  "BOJA-2026-246-29": "2026-12-23T15:12+00:00",
+  "BOJA-2026-246-30": "2026-12-23T15:12+00:00",
+  "BOJA-2026-246-31": "2026-12-23T15:12+00:00",
+  "BOJA-2026-246-32": "2026-12-23T15:12+00:00",
+  "BOJA-2026-246-35": "2026-12-23T15:12+00:00",
   "BOP-SE-2026-062006": "2026-03-31T00:00+00:00",
-  "BOP-SE-2026-067007": "2026-04-09T00:00+00:00",
   "BOP-SE-2026-072017": "2026-04-16T00:00+00:00",
   "BOP-SE-2026-079001": "2026-04-27T00:00+00:00",
   "BOP-SE-2026-119036": "2026-06-23T00:00+00:00",
@@ -98,7 +104,6 @@
   "BOP-SE-2026-233011": "2026-12-02T05:00+00:00",
   "BOP-SE-2026-235007": "2026-12-04T07:24+00:00",
   "BOP-SE-2026-235008": "2026-12-04T07:24+00:00",
-  "BOP-SE-2026-235030": "2026-12-04T07:24+00:00",
   "BOP-SE-2026-235032": "2026-12-04T07:24+00:00",
   "BOP-SE-2026-235042": "2026-12-04T07:24+00:00",
   "BOP-SE-2026-236017": "2026-12-09T22:46+00:00",
@@ -141,7 +146,12 @@
   "BOP-SE-2026-245013": "2026-12-22T01:52+00:00",
   "BOP-SE-2026-245021": "2026-12-22T01:52+00:00",
   "BOP-SE-2026-245025": "2026-12-22T01:52+00:00",
-  "BOP-SE-2026-245033": "2026-12-22T01:52+00:00"
+  "BOP-SE-2026-245033": "2026-12-22T01:52+00:00",
+  "BOP-SE-2026-246004": "2026-12-23T15:12+00:00",
+  "BOP-SE-2026-246005": "2026-12-23T15:12+00:00",
+  "BOP-SE-2026-246006": "2026-12-23T15:12+00:00",
+  "BOP-SE-2026-246014": "2026-12-23T15:12+00:00",
+  "BOP-SE-2026-246018": "2026-12-23T15:12+00:00"
  },
  "altas_iniciadas": true,
  "aperturas": {
@@ -196,7 +206,6 @@
  },
  "boe": {
   "procesados": [
-   "2025-12-22",
    "2025-12-23",
    "2025-12-24",
    "2025-12-25",
@@ -561,13 +570,12 @@
    "2026-12-19",
    "2026-12-20",
    "2026-12-21",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-23"
   ]
  },
  "boe_scan": 2,
  "boe_vistos": {
-  "BOE-A-2026-26122": "2026-12-12",
-  "BOE-A-2026-26123": "2026-12-12",
   "BOE-A-2026-26270": "2026-12-15",
   "BOE-A-2026-26296": "2026-12-15",
   "BOE-A-2026-26301": "2026-12-15",
@@ -585,7 +593,10 @@
   "BOE-A-2026-26723": "2026-12-21",
   "BOE-A-2026-26804": "2026-12-22",
   "BOE-A-2026-26807": "2026-12-22",
-  "BOE-A-2026-26809": "2026-12-22"
+  "BOE-A-2026-26809": "2026-12-22",
+  "BOE-A-2026-26949": "2026-12-23",
+  "BOE-A-2026-26950": "2026-12-23",
+  "BOE-A-2026-26951": "2026-12-23"
  },
  "boja": {
   "inicio_2026_2026-06": 120,
@@ -712,7 +723,8 @@
     239,
     240,
     241,
-    242
+    242,
+    243
    ]
   }
  },
@@ -725,11 +737,16 @@
   "https://www.juntadeandalucia.es/boja/2026/243/27": "2026-12-18",
   "https://www.juntadeandalucia.es/boja/2026/244/30": "2026-12-21",
   "https://www.juntadeandalucia.es/boja/2026/244/31": "2026-12-21",
-  "https://www.juntadeandalucia.es/boja/2026/245/28": "2026-12-22"
+  "https://www.juntadeandalucia.es/boja/2026/245/28": "2026-12-22",
+  "https://www.juntadeandalucia.es/boja/2026/246/28": "2026-12-23",
+  "https://www.juntadeandalucia.es/boja/2026/246/29": "2026-12-23",
+  "https://www.juntadeandalucia.es/boja/2026/246/30": "2026-12-23",
+  "https://www.juntadeandalucia.es/boja/2026/246/31": "2026-12-23",
+  "https://www.juntadeandalucia.es/boja/2026/246/32": "2026-12-23",
+  "https://www.juntadeandalucia.es/boja/2026/246/35": "2026-12-23"
  },
  "bop": {
   "procesados": [
-   "2025-12-22",
    "2025-12-23",
    "2025-12-24",
    "2025-12-25",
@@ -1094,7 +1111,8 @@
    "2026-12-19",
    "2026-12-20",
    "2026-12-21",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-23"
   ]
  },
  "bop_descartes": {
@@ -1741,6 +1759,34 @@
    "motivo": "Oferta de empleo público (todavía no es la convocatoria)",
    "titulo": "Oferta de empleo público 2026",
    "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Oferta-de-empleo-publico-2026-00053/"
+  },
+  "BOP-SE-2026-246012": {
+   "anunciante": "Guillena",
+   "fecha": "2026-12-23",
+   "motivo": "Oferta de empleo público (todavía no es la convocatoria)",
+   "titulo": "Oferta de empleo público 2026",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Oferta-de-empleo-publico-2026-00058/"
+  },
+  "BOP-SE-2026-246013": {
+   "anunciante": "Guillena",
+   "fecha": "2026-12-23",
+   "motivo": "Nombramiento o contratación de las personas aprobadas",
+   "titulo": "Nombramiento de funcionario de carrera en la categoría de Oficial de la Policía Local",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-funcionario-de-carrera-en-la-categoria-de-Oficial-de-la-Policia-Local-00006/"
+  },
+  "BOP-SE-2026-246023": {
+   "anunciante": "Servicio de Recursos Humanos",
+   "fecha": "2026-12-23",
+   "motivo": "Nombramiento o contratación de las personas aprobadas",
+   "titulo": "Nombramiento de personal eventual con funciones de confianza o asesoramiento especial (PEVENT41)",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-personal-eventual-con-funciones-de-confianza-o-asesoramiento-especial-PEVENT41/"
+  },
+  "BOP-SE-2026-246024": {
+   "anunciante": "Servicio de Recursos Humanos",
+   "fecha": "2026-12-23",
+   "motivo": "Nombramiento o contratación de las personas aprobadas",
+   "titulo": "Cese de nombramiento de puestos de libre designación y adscripción provisional a los puestos que se citan",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Cese-de-nombramiento-de-puestos-de-libre-designacion-y-adscripcion-provisional-a-los-puestos-que-se-citan/"
   }
  },
  "bop_descartes_v": 3,
@@ -1775,29 +1821,16 @@
   "BOP-SE-2026-245013": "2026-12-22",
   "BOP-SE-2026-245021": "2026-12-22",
   "BOP-SE-2026-245025": "2026-12-22",
-  "BOP-SE-2026-245033": "2026-12-22"
+  "BOP-SE-2026-245033": "2026-12-22",
+  "BOP-SE-2026-246004": "2026-12-23",
+  "BOP-SE-2026-246005": "2026-12-23",
+  "BOP-SE-2026-246006": "2026-12-23",
+  "BOP-SE-2026-246014": "2026-12-23",
+  "BOP-SE-2026-246018": "2026-12-23"
  },
  "comprobacion": {
-  "coinciden": 17,
+  "coinciden": 14,
   "excluidas": [
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24459",
-    "coincide_con": null,
-    "denominacion": "OFICIALES DE ARSENALES DE LA ARMADA",
-    "fin": "22/12/2026",
-    "motivo": "Plazas en otras provincias (Baleares, Cádiz, Ciudad Real, A Coruña), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "116 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-24459",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24459"
-    },
-    "ref": "223390",
-    "titulacion": "Graduado en Educación Secundaria Obligatoria",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223390&selectorServicio=bolsa_empleo"
-   },
    {
     "ambito": "Estado (ámbito nacional)",
     "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24732",
@@ -2879,15 +2912,15 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223518&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-12-22T21:02+00:00",
+  "fecha": "2026-12-23T15:12+00:00",
   "ok": true,
   "por_ambito": {
-   "Estado (ámbito nacional)": 77,
+   "Estado (ámbito nacional)": 73,
    "Junta de Andalucía (ámbito autonómico)": 0,
    "Provincia de Sevilla (ámbito local)": 1
   },
   "posibles_omisiones": [],
-  "total": 78
+  "total": 74
  },
  "descartes": {
   "BOE-A-2025-26886": {
@@ -2899,22 +2932,6 @@
    "titulo": "Resolución 430/38551/2025, de 9 de diciembre, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, a la condición de personal estatutario fijo en plazas de la categoría de Ingeniero/a Superior, Técnico/a Titulado Superior, Ingeniero/a Técnico, Técnico/a Titulado Medio, Cocinero/a, Delineante, Técnico/a Especialista de Sistemas y Tecnologías de la Información, Técnico/a Nivel Intermedio Prevención Riesgos Laborales, Técnico/a Superior Oficios y Titulado/a Administrativo Administración Sanitaria, en la Red Sanitaria Militar.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
    "visto": "2026-12-02"
-  },
-  "BOE-A-2026-18076": {
-   "departamento": "MINISTERIO DE CULTURA",
-   "fecha": "2026-08-24",
-   "id": "BOE-A-2026-18076",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Resolución de 14 de agosto de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación, en el Instituto de la Cinematografía y de las Artes Audiovisuales.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18076"
-  },
-  "BOE-A-2026-18077": {
-   "departamento": "AGENCIA ESPAÑOLA DE PROTECCIÓN DE DATOS",
-   "fecha": "2026-08-24",
-   "id": "BOE-A-2026-18077",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Resolución de 14 de agosto de 2026, de la Agencia Española de Protección de Datos, por la que se convoca la provisión de puestos de trabajo por el sistema de libre designación.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18077"
   },
   "BOE-A-2026-18113": {
    "departamento": "MINISTERIO DEL INTERIOR",
@@ -6176,7 +6193,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 11 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puestos de trabajo por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26692",
-   "visto": "2026-12-22"
+   "visto": "2026-12-23"
   },
   "BOE-A-2026-26693": {
    "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
@@ -6186,7 +6203,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 11 de diciembre de 2026, de la Presidencia de la Autoridad Independiente de Protección del Informante, A.A.I., por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26693",
-   "visto": "2026-12-22"
+   "visto": "2026-12-23"
   },
   "BOE-A-2026-26694": {
    "departamento": "MINISTERIO DE DEFENSA",
@@ -6196,7 +6213,7 @@
    "tipo": "provision",
    "titulo": "Resolución 430/38488/2026, de 10 de diciembre, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26694",
-   "visto": "2026-12-22"
+   "visto": "2026-12-23"
   },
   "BOE-A-2026-26695": {
    "departamento": "MINISTERIO DEL INTERIOR",
@@ -6206,7 +6223,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 11 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26695",
-   "visto": "2026-12-22"
+   "visto": "2026-12-23"
   },
   "BOE-A-2026-26697": {
    "departamento": "MINISTERIO DE TRABAJO Y ECONOMÍA SOCIAL",
@@ -6216,7 +6233,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 10 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26697",
-   "visto": "2026-12-22"
+   "visto": "2026-12-23"
   },
   "BOE-A-2026-26807": {
    "departamento": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
@@ -6227,6 +6244,46 @@
    "titulo": "Resolución de 18 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para acceso al Cuerpo de Catedráticos de Enseñanza Secundaria para plazas del ámbito de gestión territorial del Ministerio de Educación, Formación Profesional y Deportes.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26807",
    "visto": "2026-12-22"
+  },
+  "BOE-A-2026-26949": {
+   "departamento": "MINISTERIO DE DEFENSA",
+   "fecha": "2026-12-23",
+   "id": "BOE-A-2026-26949",
+   "motivo": "Plazas en otras provincias (Jaen, Madrid), ninguna en Sevilla",
+   "tipo": "lugar",
+   "titulo": "Resolución 3C0/38491/2026, de 15 de diciembre, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala de Científicos Superiores de la Defensa.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26949",
+   "visto": "2026-12-23"
+  },
+  "BOE-A-2026-26951": {
+   "departamento": "MINISTERIO DE HACIENDA",
+   "fecha": "2026-12-23",
+   "id": "BOE-A-2026-26951",
+   "motivo": "Plazas en otras provincias (Madrid, Orense), ninguna en Sevilla",
+   "tipo": "lugar",
+   "titulo": "Resolución de 17 de diciembre de 2026, de la Presidencia de la Agencia Estatal de Administración Tributaria, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo Superior de Inspectores de Hacienda del Estado.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26951",
+   "visto": "2026-12-23"
+  },
+  "BOE-A-2026-26953": {
+   "departamento": "MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030",
+   "fecha": "2026-12-23",
+   "id": "BOE-A-2026-26953",
+   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
+   "tipo": "provision",
+   "titulo": "Resolución de 15 de diciembre de 2026, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26953",
+   "visto": "2026-12-23"
+  },
+  "BOE-A-2026-26954": {
+   "departamento": "MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES",
+   "fecha": "2026-12-23",
+   "id": "BOE-A-2026-26954",
+   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
+   "tipo": "provision",
+   "titulo": "Resolución de 14 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26954",
+   "visto": "2026-12-23"
   },
   "BOJA-2026-127-27": {
    "departamento": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
@@ -6684,6 +6741,7 @@
   "BOE-A-2026-26700": "abierto",
   "BOE-A-2026-26804": "abierto",
   "BOE-A-2026-26809": "abierto",
+  "BOE-A-2026-26950": "abierto",
   "BOJA-2026-127-35": "pendiente",
   "BOJA-2026-147-31": "pendiente",
   "BOJA-2026-192-42": "abierto",
@@ -6702,8 +6760,13 @@
   "BOJA-2026-244-30": "abierto",
   "BOJA-2026-244-31": "abierto",
   "BOJA-2026-245-28": "abierto",
+  "BOJA-2026-246-28": "abierto",
+  "BOJA-2026-246-29": "sin_determinar",
+  "BOJA-2026-246-30": "sin_determinar",
+  "BOJA-2026-246-31": "abierto",
+  "BOJA-2026-246-32": "abierto",
+  "BOJA-2026-246-35": "abierto",
   "BOP-SE-2026-062006": "pendiente",
-  "BOP-SE-2026-067007": "abierto",
   "BOP-SE-2026-072017": "pendiente",
   "BOP-SE-2026-079001": "pendiente",
   "BOP-SE-2026-119036": "pendiente",
@@ -6758,7 +6821,6 @@
   "BOP-SE-2026-233011": "sin_determinar",
   "BOP-SE-2026-235007": "sin_determinar",
   "BOP-SE-2026-235008": "sin_determinar",
-  "BOP-SE-2026-235030": "abierto",
   "BOP-SE-2026-235032": "sin_determinar",
   "BOP-SE-2026-235042": "abierto",
   "BOP-SE-2026-236017": "pendiente",
@@ -6801,91 +6863,34 @@
   "BOP-SE-2026-245013": "pendiente",
   "BOP-SE-2026-245021": "pendiente_sin_plazo",
   "BOP-SE-2026-245025": "abierto",
-  "BOP-SE-2026-245033": "abierto"
+  "BOP-SE-2026-245033": "abierto",
+  "BOP-SE-2026-246004": "pendiente",
+  "BOP-SE-2026-246005": "pendiente",
+  "BOP-SE-2026-246006": "abierto",
+  "BOP-SE-2026-246014": "pendiente",
+  "BOP-SE-2026-246018": "abierto"
  },
  "fuentes": {
   "BOE": {
-   "fecha": "2026-12-22T21:02+00:00",
-   "nuevos": 0,
-   "ok": true,
-   "segundos": 4
-  },
-  "BOJA": {
-   "fecha": "2026-12-22T21:02+00:00",
-   "nuevos": 0,
-   "ok": true,
-   "segundos": 9
-  },
-  "BOP": {
-   "fecha": "2026-12-22T21:02+00:00",
+   "fecha": "2026-12-23T15:12+00:00",
    "nuevos": 1,
    "ok": true,
-   "segundos": 11
+   "segundos": 5
+  },
+  "BOJA": {
+   "fecha": "2026-12-23T15:12+00:00",
+   "nuevos": 6,
+   "ok": true,
+   "segundos": 14
+  },
+  "BOP": {
+   "fecha": "2026-12-23T15:12+00:00",
+   "nuevos": 6,
+   "ok": true,
+   "segundos": 18
   }
  },
  "pag_detalles": {
-  "223386": {
-   "boe": [
-    "BOE-A-2026-24535"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL FUNCIONARIO",
-    "Tipo de vía": "INGRESO LIBRE",
-    "Titulación": "Bachiller o Técnico",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Cultura"
-   },
-   "web": "https://www.cultura.gob.es/portada.html"
-  },
-  "223387": {
-   "boe": [
-    "BOE-A-2026-24535"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL FUNCIONARIO",
-    "Tipo de vía": "PROMOCIÓN INTERNA",
-    "Titulación": "Bachiller o Técnico",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Cultura"
-   },
-   "web": "https://www.cultura.gob.es/portada.html"
-  },
-  "223388": {
-   "boe": [
-    "BOE-A-2025-24752",
-    "BOE-A-2026-20320",
-    "BOE-A-2026-24535"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL FUNCIONARIO",
-    "Tipo de vía": "PROMOCIÓN INTERNA",
-    "Titulación": "Bachiller o Técnico",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Cultura"
-   },
-   "web": "https://www.cultura.gob.es/portada.html"
-  },
-  "223390": {
-   "boe": [
-    "BOE-A-2026-24459"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL FUNCIONARIO",
-    "Tipo de vía": "INGRESO LIBRE",
-    "Titulación": "Graduado en Educación Secundaria Obligatoria",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/"
-  },
   "223408": {
    "boe": [
     "BOE-A-2026-24530"
