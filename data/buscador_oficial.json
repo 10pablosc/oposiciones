@@ -2430,37 +2430,6 @@
   "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223422&selectorServicio=bolsa_empleo"
  },
  {
-  "ambito": "Estado (ámbito nacional)",
-  "coincide_con": "BOE-A-2026-24530",
-  "denominacion": "INFORMACIÓN Y ASISTENCIA (GRUPO PROFESIONAL I1)",
-  "detalle": {
-   "boe": [
-    "BOE-A-2026-24530"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL LABORAL",
-    "Tipo de vía": "PROMOCIÓN INTERNA",
-    "Titulación": "Bachillerato o equivalente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Hacienda"
-   },
-   "web": null
-  },
-  "fin": "23/12/2026",
-  "organo": "Ministerio de Hacienda",
-  "plazas": "181 plazas",
-  "publicada": {
-   "texto": "BOE-A-2026-24530",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24530"
-  },
-  "ref": "223408",
-  "titulacion": "Bachillerato o equivalente",
-  "ubicacion": "NACIONAL",
-  "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223408&selectorServicio=bolsa_empleo"
- },
- {
   "ambito": "Provincia de Sevilla (ámbito local)",
   "coincide_con": "BOJA-2026-231-35",
   "denominacion": "TÉCNICO - Técnico/a en el Departamento de Ingeniería y Soluciones.",
