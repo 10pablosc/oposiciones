@@ -5355,9 +5355,7 @@
   "tipo": "Acceso libre",
   "titulacion": null,
   "titulo_oficial": "Resolución de 18 de noviembre de 2026, del Ayuntamiento de Alcalá de Guadaíra (Sevilla), referente a la convocatoria para proveer una plaza.",
-  "unido_a": [
-   "BOP-SE-2026-206005"
-  ],
+  "unido_a": [],
   "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24668",
   "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24668",
   "v": 10
@@ -6057,9 +6055,7 @@
   "tipo": "Acceso libre",
   "titulacion": null,
   "titulo_oficial": "Resolución de 4 de diciembre de 2026, del Ayuntamiento de San Nicolás del Puerto (Sevilla), referente a la convocatoria para proveer varias plazas.",
-  "unido_a": [
-   "BOP-SE-2026-220016"
-  ],
+  "unido_a": [],
   "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25960",
   "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25960",
   "v": 10
@@ -6888,6 +6884,89 @@
   "titulo_oficial": "Resolución de 16 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo Administrativo de la Administración de la Seguridad Social.",
   "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27055",
   "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27055",
+  "v": 10
+ },
+ "BOE-A-2026-27159": {
+  "categoria": "estado",
+  "denominacion": "Cuerpo de Gestión de la Administración de la Seguridad Social",
+  "fecha_boe": "2026-12-25",
+  "fecha_publicacion": "2026-12-25",
+  "fuente": "BOE",
+  "grupo": "A2",
+  "id": "BOE-A-2026-27159",
+  "lugares_texto": null,
+  "organismo": "Ministerio de Inclusión, Seguridad Social y Migraciones",
+  "orig": {
+   "departamento": "MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES",
+   "epigrafe": "Cuerpo de Gestión de la Administración de la Seguridad Social",
+   "fecha": "2026-12-25",
+   "id": "BOE-A-2026-27159",
+   "titulo": "Resolución de 16 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo de Gestión de la Administración de la Seguridad Social.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27159"
+  },
+  "personal": null,
+  "plazas": null,
+  "plazo": {
+   "boletin": "BOE",
+   "frase": "plazo de presentación de solicitudes de veinte días hábiles contados a partir del día siguiente al de la fecha de publicación de esta convocatoria en el «Boletín Oficial del Estado».",
+   "n": 20,
+   "tipo": "habiles"
+  },
+  "refs_bop": [],
+  "requisitos": "3. Requisitos de las personas aspirantes\n3.1 Las personas aspirantes deberán poseer en el día de finalización del plazo de presentación de solicitudes y mantener hasta el momento de la toma de posesión como personal funcionario de carrera los requisitos exigidos.\nRequisitos generales de participación\n3.2 Nacionalidad: Las personas aspirantes deberán tener la nacionalidad española.\nTambién podrán participar, como personal funcionario, en igualdad de condiciones que los españoles, con excepción de aquellos empleos públicos que directa o indirectamente impliquen una participación en el ejercicio del poder público o en la salvaguardia de los intereses generales del Estado y de las Administraciones públicas:\na) Las personas nacionales de los Estados Miembros de la Unión Europea.\nb) El/la cónyuge de los españoles y de los nacionales de otros Estados miembros de la Unión Europea, cualquiera que sea su nacionalidad, siempre que no estén separados de derecho. Asimismo, con las mismas condiciones, podrán participar los/las descendientes menores de veintiún años o mayores de dicha edad que sean dependientes.\nc) Las personas incluidas en el ámbito de aplicación de los Tratados Internacionales celebrados por la Unión Europea y ratificados por España en los que sea de aplicación la libre circulación de trabajadores.\nLas personas aspirantes no residentes en España incluidas en el apartado b), así como las personas extranjeras incluidas en el apartado c), deberán acompañar a su solicitud, documento que acredite las condiciones que se alegan. Todo ello en aplicación de lo dispuesto en el Real Decreto 543/2001, de 18 de mayo, sobre acceso al empleo público de la Administración General del Estado y sus Organismos públicos de nacionales de otros Estados a los que es de aplicación el derecho a la libre circulación de trabajadores.\n3.3 Capacidad: Poseer la capacidad funcional para el desempeño de las tareas.\n3.4 Edad: Tener cumplidos dieciséis años y no exceder, en su caso, de la edad máxima de jubilación forzosa.\n3.5 Habilitación: No haber sido separado/a mediante expediente disciplinario del servicio de cualquiera de las Administraciones públicas o de los organismos constitucionales o estatutarios de las comunidades autónomas, ni hallarse en inhabilitación absoluta o especial para empleos o cargos públicos por resolución judicial, para el acceso a cuerpos o escalas de funcionarios de carrera, ni pertenecer al mismo cuerpo o escala al que se presenta. En el caso de las pruebas limitadas al acceso a una especialidad de un cuerpo o escala, no tener previamente reconocida la misma.\nEn caso de ser nacional de otro Estado, no hallarse inhabilitado/a o en situación equivalente ni haber sido sometido/a a sanción disciplinaria o equivalente que impida, en su Estado, en los mismos términos el acceso al empleo público.\n3.6 El personal funcionario español de Organismos Internacionales podrá acceder al empleo público siempre que posea la titulación requerida y supere los correspondientes procesos selectivos.\nEste personal tiene derecho a solicitar a la Comisión Permanente de Homologación la exención de la realización de pruebas encaminadas a acreditar conocimientos ya exigidos para el desempeño de sus puestos de origen. Esta petición deberá efectuarse con anterioridad al último día del plazo de presentación de solicitudes para participar en el proceso correspondiente y se acompañará de la acreditación de convocatorias, programas y pruebas superadas, así como de la correspondiente certificación expedida por el Organismo Internacional en cuestión. A estos efectos, se tendrá en cuenta lo establecido en el Real Decreto 182/1993, de 5 de febrero, sobre el acceso de funcionarios de nacionalidad española de Organismos internacionales a los cuerpos y escalas de la Administración General del Estado.\nTitulación\n3.7 Las personas aspirantes deberán estar en posesión o en condiciones de obtener el título de Ingeniero Técnico, Diplomado Universitario, Arquitecto Técnico o […]",
+  "sevilla_en_texto": false,
+  "sistema": null,
+  "tipo": "Acceso libre",
+  "titulacion": null,
+  "titulo_oficial": "Resolución de 16 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo de Gestión de la Administración de la Seguridad Social.",
+  "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27159",
+  "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27159",
+  "v": 10
+ },
+ "BOE-A-2026-27177": {
+  "categoria": "local",
+  "denominacion": "Administrativo/a; Técnico/a Medio Recursos Humanos; Peón/a Obras/Mantenimiento; Oficial de Fontanería",
+  "fecha_boe": "2026-12-25",
+  "fecha_publicacion": "2026-12-25",
+  "fuente": "BOE",
+  "grupo": "A1",
+  "id": "BOE-A-2026-27177",
+  "localidad": "San Juan de Aznalfarache",
+  "lugares_texto": null,
+  "organismo": "Ayuntamiento de San Juan de Aznalfarache (Sevilla)",
+  "orig": {
+   "departamento": "ADMINISTRACIÓN LOCAL",
+   "epigrafe": "Personal funcionario y laboral",
+   "fecha": "2026-12-25",
+   "id": "BOE-A-2026-27177",
+   "titulo": "Resolución de 21 de diciembre de 2026, del Ayuntamiento de San Juan de Aznalfarache (Sevilla), referente a la convocatoria para proveer varias plazas.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27177"
+  },
+  "personal": "Laboral",
+  "plazas": 6,
+  "plazo": {
+   "boletin": "BOE",
+   "frase": "plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
+   "n": 20,
+   "tipo": "habiles"
+  },
+  "refs_bop": [
+   {
+    "fecha": "2026-12-09",
+    "num": 236
+   }
+  ],
+  "requisitos": null,
+  "sevilla_en_texto": true,
+  "sistema": "Concurso-oposición",
+  "tipo": "Acceso libre",
+  "titulacion": null,
+  "titulo_oficial": "Resolución de 21 de diciembre de 2026, del Ayuntamiento de San Juan de Aznalfarache (Sevilla), referente a la convocatoria para proveer varias plazas.",
+  "unido_a": [
+   "BOP-SE-2026-236031"
+  ],
+  "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27177",
+  "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27177",
   "v": 10
  },
  "BOE-A-2026-2757": {
@@ -11041,55 +11120,6 @@
   "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1792710018422-final-66ca74fb.pdf",
   "v": 10
  },
- "BOP-SE-2026-206005": {
-  "ambito": "Provincia de Sevilla",
-  "boe": {
-   "fecha": "2026-11-24",
-   "id": "BOE-A-2026-24668",
-   "plazo": {
-    "boletin": "BOE",
-    "frase": "plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
-    "n": 20,
-    "tipo": "habiles"
-   },
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24668"
-  },
-  "bop_num": 206,
-  "categoria": "ayuntamiento",
-  "denominacion": "Oficial 1.ª de Mantenimiento",
-  "fecha_publicacion": "2026-10-23",
-  "fuente": "BOP",
-  "grupo": "C2",
-  "id": "BOP-SE-2026-206005",
-  "localidad": "Alcalá de Guadaira",
-  "ocr": false,
-  "organismo": "Ayuntamiento de Alcalá de Guadaira",
-  "orig": {
-   "anunciante": "Alcalá de Guadaira",
-   "cve": "BOP-SE-2026-206005",
-   "fecha": "2026-10-23",
-   "titulo": "Bases generales y específicas de la convocatoria para la provisión, en turno libre, de una plaza de Oficial 1.ª de Mantenimiento, vacante en la plantilla de personal laboral (OEP 2024)",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-generales-y-especificas-de-la-convocatoria-para-la-provision-en-turno-libre-de-una-plaza-de-Oficial-1-de-Mantenimiento-vacante-en-la-plantilla-de-personal-laboral-OEP-2024/"
-  },
-  "personal": "Laboral",
-  "plazas": 1,
-  "plazo": {
-   "boletin": "BOE",
-   "frase": "Plazo de presentación de solicitudes: El plazo de presentación de solicitudes será de veinte días hábiles contados a partir del día siguiente al de la publicación de la convocatoria en el Boletín Oficial del Estado.",
-   "n": 20,
-   "tipo": "habiles"
-  },
-  "requisitos": "Cuarta.- Requisitos de los aspirantes.\n4.1. Requisitos generales:\nPara ser admitidos a la realización de las pruebas selectivas los aspirantes deberán reunir los siguientes requisitos:\na) Tener la nacionalidad española o cumplir los requisitos establecidos en el artículo 57 del Texto Refundido de la Ley del Estatuto Básico del Empleado Público aprobado por Real Decreto Legislativo 5/2015 de 30 de octubre, en el supuesto de acceso al empleo público de nacionales de otros estados:\n1. Los nacionales de los Estados miembros de la Unión Europea podrán acceder, como personal funcionario, en igualdad de condiciones que los españoles a los empleos públicos, con excepción de aquellos que directa o indirectamente impliquen una participación en el ejercicio del poder público o en las funciones que tienen por objeto la salvaguardia de los intereses del Estado o de las Administraciones Públicas.\n2. Las previsiones del apartado anterior serán de aplicación, cualquiera que sea su nacionalidad, al cónyuge de los españoles y de los nacionales de otros Estados miembros de la Unión Europea, siempre que no estén separados de derecho y a sus descendientes y a los de su cónyuge siempre que no estén separados de derecho, sean menores de veintiún años o mayores de dicha edad dependientes.\n4. Los extranjeros a los que se refieren los apartados anteriores, así como los extranjeros con residencia legal en España podrán acceder a las Administraciones Públicas, como personal laboral, en igualdad de condiciones que los españoles.\n5. Sólo por ley de las Cortes Generales o de las asambleas legislativas de las comunidades autónomas podrá eximirse del requisito de la nacionalidad por razones de interés general para el acceso a la condición de personal funcionario.\nb) Poseer la capacidad funcional para el desempeño de las tareas.\nc) Tener cumplidos dieciséis años y no exceder, en su caso, de la edad máxima de jubilación forzosa, salvo que la normativa específica determine una diferente.\nd) No haber sido separado mediante expediente disciplinario del servicio de cualquiera de las administraciones públicas o de los órganos constitucionales o estatutarios de las comunidades autónomas, ni hallarse en inhabilitación absoluta o especial para empleos o cargos públicos por resolución judicial, para el acceso al cuerpo o escala de funcionario, o para ejercer funciones similares a las que desempeñaban en el caso del personal laboral, en el que hubiese sido separado o inhabilitado. En el caso de ser nacional de otro Estado, no hallarse inhabilitado o en situación equivalente ni haber sido sometido a sanción disciplinaria o equivalente que impida, en su Estado, en los mismos términos el acceso al Empleo público.\ne) Poseer la titulación que se requiera en los Anexos específicos que rijan en cada convocatoria.\nEn el caso de titulaciones obtenidas en el extranjero se deberá estar en posesión de la correspondiente convalidación o de la credencial que acredite en su caso, la homologación.\nf) Otros requisitos que, en su caso, puedan exigirse en los correspondientes Anexos específicos.\nEstos requisitos estarán referidos a la fecha de finalización del plazo de presentación de solicitudes y deberán mantenerse hasta el nombramiento como personal laboral.\n4.2. Requisitos específicos para participar por el turno de promoción interna:\nLos requisitos que han de reunir los aspirantes que participen, en su caso, por el turno de promoción interna serán los establecidos para cada convocatoria en los Anexos específicos.\n4.3. Requisitos específicos para participar por el cupo de reserva de discapacidad:\nLos aspirantes que concurran por el cupo de reserva de discapacidad, además de reunir los requisitos generales exigidos en el apartado 4.1, deberán tener legalmente reconocido un grado de minusvalía igual o superior al 33 por ciento. Esta circunstancia se acreditará una vez superado el proceso selectivo.\n4.4. Los aspirantes deberán reunir los requisitos establecidos en estas bases en la fecha […]",
-  "requisitos_generales": null,
-  "sin_texto": false,
-  "sistema": "Oposición",
-  "tipo": "Acceso libre",
-  "titulacion": null,
-  "titulo_oficial": "Bases generales y específicas de la convocatoria para la provisión, en turno libre, de una plaza de Oficial 1.ª de Mantenimiento, vacante en la plantilla de personal laboral (OEP 2024)",
-  "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-generales-y-especificas-de-la-convocatoria-para-la-provision-en-turno-libre-de-una-plaza-de-Oficial-1-de-Mantenimiento-vacante-en-la-plantilla-de-personal-laboral-OEP-2024/",
-  "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1792710020438-final-45d54382.pdf",
-  "v": 10
- },
  "BOP-SE-2026-208002": {
   "ambito": "Provincia de Sevilla",
   "bop_num": 208,
@@ -11291,39 +11321,6 @@
   "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1794182443128-final-3e52aedd.pdf",
   "v": 10
  },
- "BOP-SE-2026-216022": {
-  "ambito": "Provincia de Sevilla",
-  "bop_num": 216,
-  "categoria": "ayuntamiento",
-  "denominacion": "Categoría de Arquitecto Técnico",
-  "fecha_publicacion": "2026-11-09",
-  "fuente": "BOP",
-  "grupo": "A2",
-  "id": "BOP-SE-2026-216022",
-  "localidad": "Osuna",
-  "ocr": false,
-  "organismo": "Ayuntamiento de Osuna",
-  "orig": {
-   "anunciante": "Osuna",
-   "cve": "BOP-SE-2026-216022",
-   "fecha": "2026-11-09",
-   "titulo": "Bases de la convocatoria del proceso de selección para el nombramiento como funcionario interino en la categoría de Arquitecto Técnico",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-del-proceso-de-seleccion-para-el-nombramiento-como-funcionario-interino-en-la-categoria-de-Arquitecto-Tecnico-00002/"
-  },
-  "personal": "Funcionario",
-  "plazas": 1,
-  "plazo": null,
-  "requisitos": "4. REQUISITOS DE LAS PERSONAS ASPIRANTES.\n4.1.- Para poder tomar parte en el proceso selectivo se deberán reunir los siguientes requisitos, referidos al último día del plazo de presentación de instancias, de conformidad con los artículos 56 y 57 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público (TREBEP):\na) Tener la nacionalidad española, sin perjuicio de lo dispuesto en el apartado siguiente. Los nacionales de los Estados miembros de la Unión Europea podrán acceder, como personal funcionario, en igualdad de condiciones que los españoles a los empleos públicos, con excepción de aquellos que directa o indirectamente impliquen una participación en el ejercicio del poder público o en las funciones que tienen por objeto la salvaguardia de los intereses del Estado o de las Administraciones Públicas.\nb) Poseer la capacidad funcional para el desempeño de las tareas.\nc) Tener cumplidos dieciséis años y no exceder, en su caso, de la edad máxima de jubilación forzosa.\nd) No haber sido separado mediante expediente disciplinario del servicio de cualquiera de las Administraciones Públicas o de los órganos constitucionales o estatutarios de las Comunidades Autónomas, ni hallarse en inhabilitación absoluta o especial para empleos o cargos públicos por resolución judicial, para el acceso al cuerpo o escala de funcionario, o para ejercer funciones similares a las que desempeñaban en el caso del personal laboral, en el que hubiese sido separado o inhabilitado. En el caso de ser nacional de otro Estado, no hallarse inhabilitado o en situación equivalente ni haber sido sometido a sanción disciplinaria o equivalente que impida, en su Estado, en los mismos términos el acceso al empleo público.\ne) Poseer la titulación de Grado en Edificación, Arquitecto Técnico, Aparejador o equivalente. En el caso de titulaciones obtenidas en el extranjero, deberá estarse en posesión de la correspondiente convalidación o credencial que acredite su homologación y Ayuntamiento de Osuna Plaza Mayor, s/n, Osuna. 41640 (Sevilla). Tfno. 954815851. Fax: 954811853 se adjuntará al título su traducción.",
-  "requisitos_generales": null,
-  "sin_texto": false,
-  "sistema": "Concurso-oposición",
-  "tipo": "Bolsa o empleo temporal",
-  "titulacion": "Grado en Edificación, Arquitecto Técnico, Aparejador o",
-  "titulo_oficial": "Bases de la convocatoria del proceso de selección para el nombramiento como funcionario interino en la categoría de Arquitecto Técnico",
-  "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-del-proceso-de-seleccion-para-el-nombramiento-como-funcionario-interino-en-la-categoria-de-Arquitecto-Tecnico-00002/",
-  "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1794182452299-final-7158d0ef.pdf",
-  "v": 10
- },
  "BOP-SE-2026-217018": {
   "ambito": "Provincia de Sevilla",
   "bop_num": 217,
@@ -11470,50 +11467,6 @@
   "titulo_oficial": "Bases de la convocatoria del proceso de selección para el nombramiento como funcionario interino en la categoría de Arquitecto",
   "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-del-proceso-de-seleccion-para-el-nombramiento-como-funcionario-interino-en-la-categoria-de-Arquitecto-00001/",
   "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1794441634370-final-1589bb0d.pdf",
-  "v": 10
- },
- "BOP-SE-2026-220016": {
-  "ambito": "Provincia de Sevilla",
-  "boe": {
-   "fecha": "2026-12-10",
-   "id": "BOE-A-2026-25960",
-   "plazo": {
-    "boletin": "BOE",
-    "frase": "plazo de presentación de solicitudes será de diez días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
-    "n": 10,
-    "tipo": "habiles"
-   },
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25960"
-  },
-  "bop_num": 220,
-  "categoria": "ayuntamiento",
-  "denominacion": "Peón de Mantenimiento",
-  "fecha_publicacion": "2026-11-13",
-  "fuente": "BOP",
-  "grupo": "AP",
-  "id": "BOP-SE-2026-220016",
-  "localidad": "San Nicolas del Puerto",
-  "ocr": false,
-  "organismo": "Ayuntamiento de San Nicolas del Puerto",
-  "orig": {
-   "anunciante": "San Nicolas del Puerto",
-   "cve": "BOP-SE-2026-220016",
-   "fecha": "2026-11-13",
-   "titulo": "Bases de la convocatoria para la provisión, en turno libre, de dos plazas de Peón de Mantenimiento, vacantes en la plantilla de personal laboral (OEP 2025-2026)",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-provision-en-turno-libre-de-dos-plazas-de-Peon-de-Mantenimiento-vacantes-en-la-plantilla-de-personal-laboral-OEP-2025-2026/"
-  },
-  "personal": "Laboral",
-  "plazas": 2,
-  "plazo": null,
-  "requisitos": "BASE QUINTA.- REQUISITOS DE LAS PERSONAS ASPIRANTES.\nPara participar en el proceso selectivo será necesario reunir, en la fecha de finalización del plazo de solicitudes, los siguientes requisitos:\n1. Tener la nacionalidad española, sin perjuicio de la posibilidad de participación de las personas de nacionalidad de otros Estados, de acuerdo con lo establecido en el art. 57 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba del Texto Refundido del Estatuto Básico del Empleado Público, con el alcance y efectos en él previstos.\n2. Tener cumplidos 18 años y no exceder de la edad máxima de jubilación forzosa.\n3. Estar en posesión del permiso de conducción clase B.\n4. No haber sido separado mediante expediente disciplinario del servicio de cualquiera de las Administraciones Públicas o de los órganos constitucionales o estatutarios de las Comunidades Autónomas, ni hallarse en inhabilitación absoluta o especial para empleos o cargos públicos por resolución judicial para ejercer funciones similares a las que desempeñaban en el caso del personal laboral, en el que hubiese sido separado o inhabilitado. En el caso de ser nacional de otro Estado, no hallarse inhabilitado o en situación equivalente ni haber sido sometido a sanción disciplinaria o equivalente que impida, en su Estado, en los mismos términos el acceso al empleo público.\n5. Poseer la capacidad funcional necesaria para el desempeño de las tareas.\nMantenimiento de los requisitos Los requisitos deberán mantenerse hasta el momento de la formalización del contrato, debiendo acreditarse entonces la inexistencia de causas de incompatibilidad conforme a la Ley 53/1984, de Incompatibilidades del Personal al Servicio de las Administraciones Públicas.\nIgualdad de trato Esta convocatoria garantiza el principio de igualdad de trato entre mujeres y hombres, conforme al artículo 14 de la Constitución Española, el TREBEP y la Ley Orgánica 3/2007, de igualdad efectiva.\nC.I.F. P-4108800F – Calle Real nº4 - C.P. 41388 SAN NICOLÁS DEL PUERTO- Tlfn. 955886500/ 955886559 - email: sannicolas@dipusevilla.es Código Seguro De Verificación   MWvDvwXeJiytpCqpGRfMeA==   Estado   Fecha y hora Juan Carlos Navarro Antunez   04/11/2026 13:40:32 Observaciones   Página   5/22 Url De Verificación Normativa   Este informe tiene carácter de copia electrónica auténtica con validez y eficacia administrativa de ORIGINAL (art. 27 Ley 39/2015).\nAYUNTAMIENTO DE SAN NICOLÁS DEL PUERTO",
-  "requisitos_generales": null,
-  "sin_texto": false,
-  "sistema": "Concurso-oposición",
-  "tipo": "Acceso libre",
-  "titulacion": null,
-  "titulo_oficial": "Bases de la convocatoria para la provisión, en turno libre, de dos plazas de Peón de Mantenimiento, vacantes en la plantilla de personal laboral (OEP 2025-2026)",
-  "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-provision-en-turno-libre-de-dos-plazas-de-Peon-de-Mantenimiento-vacantes-en-la-plantilla-de-personal-laboral-OEP-2025-2026/",
-  "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1794528037724-final-51b9b618.pdf",
   "v": 10
  },
  "BOP-SE-2026-222008": {
@@ -12330,6 +12283,17 @@
  },
  "BOP-SE-2026-236031": {
   "ambito": "Provincia de Sevilla",
+  "boe": {
+   "fecha": "2026-12-25",
+   "id": "BOE-A-2026-27177",
+   "plazo": {
+    "boletin": "BOE",
+    "frase": "plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
+    "n": 20,
+    "tipo": "habiles"
+   },
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27177"
+  },
   "bop_num": 236,
   "categoria": "ayuntamiento",
   "denominacion": "Técnico Medio de Recursos Humanos",
