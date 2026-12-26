@@ -27,6 +27,7 @@
   "BOE-A-2026-26950": "2026-12-23T15:12+00:00",
   "BOE-A-2026-27055": "2026-12-24T15:06+00:00",
   "BOE-A-2026-27159": "2026-12-25T15:10+00:00",
+  "BOE-A-2026-27243": "2026-12-26T14:27+00:00",
   "BOJA-2026-127-35": "2026-07-03T00:00+00:00",
   "BOJA-2026-147-31": "2026-07-31T00:00+00:00",
   "BOJA-2026-192-42": "2026-10-02T00:00+00:00",
@@ -83,7 +84,6 @@
   "BOP-SE-2026-212011": "2026-11-03T00:00+00:00",
   "BOP-SE-2026-215019": "2026-11-06T00:00+00:00",
   "BOP-SE-2026-216017": "2026-11-09T00:00+00:00",
-  "BOP-SE-2026-217018": "2026-11-10T00:00+00:00",
   "BOP-SE-2026-218011": "2026-11-11T00:00+00:00",
   "BOP-SE-2026-218013": "2026-11-11T00:00+00:00",
   "BOP-SE-2026-219014": "2026-11-12T00:00+00:00",
@@ -203,7 +203,6 @@
  },
  "boe": {
   "procesados": [
-   "2025-12-25",
    "2025-12-26",
    "2025-12-27",
    "2025-12-28",
@@ -568,14 +567,12 @@
    "2026-12-22",
    "2026-12-23",
    "2026-12-24",
-   "2026-12-25"
+   "2026-12-25",
+   "2026-12-26"
   ]
  },
  "boe_scan": 2,
  "boe_vistos": {
-  "BOE-A-2026-26270": "2026-12-15",
-  "BOE-A-2026-26296": "2026-12-15",
-  "BOE-A-2026-26301": "2026-12-15",
   "BOE-A-2026-26428": "2026-12-17",
   "BOE-A-2026-26448": "2026-12-17",
   "BOE-A-2026-26507": "2026-12-18",
@@ -596,7 +593,8 @@
   "BOE-A-2026-26951": "2026-12-23",
   "BOE-A-2026-27055": "2026-12-24",
   "BOE-A-2026-27159": "2026-12-25",
-  "BOE-A-2026-27177": "2026-12-25"
+  "BOE-A-2026-27177": "2026-12-25",
+  "BOE-A-2026-27243": "2026-12-26"
  },
  "boja": {
   "inicio_2026_2026-06": 120,
@@ -724,7 +722,8 @@
     240,
     241,
     242,
-    243
+    243,
+    244
    ]
   }
  },
@@ -748,7 +747,6 @@
  },
  "bop": {
   "procesados": [
-   "2025-12-25",
    "2025-12-26",
    "2025-12-27",
    "2025-12-28",
@@ -1112,31 +1110,11 @@
    "2026-12-21",
    "2026-12-22",
    "2026-12-23",
-   "2026-12-24"
+   "2026-12-24",
+   "2026-12-26"
   ]
  },
  "bop_descartes": {
-  "BOP-SE-2026-228008": {
-   "anunciante": "Guillena",
-   "fecha": "2026-11-25",
-   "motivo": "Nombramiento o contratación de las personas aprobadas",
-   "titulo": "Nombramiento de funcionaria de carrera en la categoría de Técnico de Administración General",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-funcionaria-de-carrera-en-la-categoria-de-Tecnico-de-Administracion-General-00006/"
-  },
-  "BOP-SE-2026-228016": {
-   "anunciante": "San Juan de Aznalfarache",
-   "fecha": "2026-11-25",
-   "motivo": "Nombramiento o contratación de las personas aprobadas",
-   "titulo": "Nombramiento de personal eventual con funciones de confianza o asesoramiento especial",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-personal-eventual-con-funciones-de-confianza-o-asesoramiento-especial-00056/"
-  },
-  "BOP-SE-2026-228018": {
-   "anunciante": "Servicio de Recursos Humanos",
-   "fecha": "2026-11-25",
-   "motivo": "Nombramiento o contratación de las personas aprobadas",
-   "titulo": "Nombramiento en el puesto del órgano directivo de la Dirección General de Innovación Procedimental (DIRGRAL36/10630)",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-en-el-puesto-del-organo-directivo-de-la-Direccion-General-de-Innovacion-Procedimental-DIRGRAL36-10630/"
-  },
   "BOP-SE-2026-229001": {
    "anunciante": "Área del Empleado Público",
    "fecha": "2026-11-26",
@@ -1791,14 +1769,6 @@
  },
  "bop_descartes_v": 3,
  "bop_vistos": {
-  "BOP-SE-2026-240001": "2026-12-15",
-  "BOP-SE-2026-240016": "2026-12-15",
-  "BOP-SE-2026-240017": "2026-12-15",
-  "BOP-SE-2026-240018": "2026-12-15",
-  "BOP-SE-2026-240019": "2026-12-15",
-  "BOP-SE-2026-240020": "2026-12-15",
-  "BOP-SE-2026-240021": "2026-12-15",
-  "BOP-SE-2026-240022": "2026-12-15",
   "BOP-SE-2026-241009": "2026-12-16",
   "BOP-SE-2026-241015": "2026-12-16",
   "BOP-SE-2026-242007": "2026-12-17",
@@ -2911,7 +2881,7 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223518&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-12-25T20:51+00:00",
+  "fecha": "2026-12-26T14:27+00:00",
   "ok": true,
   "por_ambito": {
    "Estado (ámbito nacional)": 72,
@@ -2931,14 +2901,6 @@
    "titulo": "Resolución 430/38551/2025, de 9 de diciembre, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, a la condición de personal estatutario fijo en plazas de la categoría de Ingeniero/a Superior, Técnico/a Titulado Superior, Ingeniero/a Técnico, Técnico/a Titulado Medio, Cocinero/a, Delineante, Técnico/a Especialista de Sistemas y Tecnologías de la Información, Técnico/a Nivel Intermedio Prevención Riesgos Laborales, Técnico/a Superior Oficios y Titulado/a Administrativo Administración Sanitaria, en la Red Sanitaria Militar.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
    "visto": "2026-12-02"
-  },
-  "BOE-A-2026-18218": {
-   "departamento": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
-   "fecha": "2026-08-27",
-   "id": "BOE-A-2026-18218",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Resolución de 20 de agosto de 2026, de la Subsecretaría, por la que se convoca la provisión de puestos de trabajo por el sistema de libre designación.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18218"
   },
   "BOE-A-2026-18318": {
    "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
@@ -6264,7 +6226,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 15 de diciembre de 2026, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26953",
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "BOE-A-2026-26954": {
    "departamento": "MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES",
@@ -6274,7 +6236,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 14 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26954",
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "BOJA-2026-127-27": {
    "departamento": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
@@ -6735,6 +6697,7 @@
   "BOE-A-2026-26950": "abierto",
   "BOE-A-2026-27055": "abierto",
   "BOE-A-2026-27159": "abierto",
+  "BOE-A-2026-27243": "abierto",
   "BOJA-2026-127-35": "pendiente",
   "BOJA-2026-147-31": "pendiente",
   "BOJA-2026-192-42": "abierto",
@@ -6791,7 +6754,6 @@
   "BOP-SE-2026-212011": "pendiente",
   "BOP-SE-2026-215019": "abierto",
   "BOP-SE-2026-216017": "pendiente",
-  "BOP-SE-2026-217018": "sin_determinar",
   "BOP-SE-2026-218011": "sin_determinar",
   "BOP-SE-2026-218013": "abierto",
   "BOP-SE-2026-219014": "sin_determinar",
@@ -6861,22 +6823,22 @@
  },
  "fuentes": {
   "BOE": {
-   "fecha": "2026-12-25T20:51+00:00",
-   "nuevos": 0,
+   "fecha": "2026-12-26T14:26+00:00",
+   "nuevos": 1,
    "ok": true,
    "segundos": 6
   },
   "BOJA": {
-   "fecha": "2026-12-25T20:51+00:00",
+   "fecha": "2026-12-26T14:27+00:00",
    "nuevos": 0,
    "ok": true,
-   "segundos": 10
+   "segundos": 9
   },
   "BOP": {
-   "fecha": "2026-12-25T20:51+00:00",
+   "fecha": "2026-12-26T14:27+00:00",
    "nuevos": 1,
    "ok": true,
-   "segundos": 13
+   "segundos": 10
   }
  },
  "pag_detalles": {
