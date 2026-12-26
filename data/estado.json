@@ -2881,7 +2881,7 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223518&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-12-26T14:27+00:00",
+  "fecha": "2026-12-26T19:41+00:00",
   "ok": true,
   "por_ambito": {
    "Estado (ámbito nacional)": 72,
@@ -6823,22 +6823,22 @@
  },
  "fuentes": {
   "BOE": {
-   "fecha": "2026-12-26T14:26+00:00",
-   "nuevos": 1,
-   "ok": true,
-   "segundos": 6
-  },
-  "BOJA": {
-   "fecha": "2026-12-26T14:27+00:00",
+   "fecha": "2026-12-26T19:41+00:00",
    "nuevos": 0,
    "ok": true,
-   "segundos": 9
+   "segundos": 3
+  },
+  "BOJA": {
+   "fecha": "2026-12-26T19:41+00:00",
+   "nuevos": 0,
+   "ok": true,
+   "segundos": 7
   },
   "BOP": {
-   "fecha": "2026-12-26T14:27+00:00",
+   "fecha": "2026-12-26T19:41+00:00",
    "nuevos": 1,
    "ok": true,
-   "segundos": 10
+   "segundos": 8
   }
  },
  "pag_detalles": {
