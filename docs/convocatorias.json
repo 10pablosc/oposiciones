@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T19:41+00:00",
+ "actualizado": "2026-12-27T14:46+00:00",
  "comprobacion": {
   "coinciden": 13,
   "excluidas": [
@@ -1084,7 +1084,7 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223518&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-12-26T19:41+00:00",
+  "fecha": "2026-12-27T14:46+00:00",
   "ok": true,
   "por_ambito": {
    "Estado (ámbito nacional)": 72,
@@ -4912,41 +4912,6 @@
   },
   {
    "abre_plazo": null,
-   "alta": "2026-11-11T00:00+00:00",
-   "ambito": "Provincia de Sevilla",
-   "denominacion": "Categoría de Peón de Cabalgata de Reyes Magos",
-   "departamento": "",
-   "en_boe": false,
-   "estado": "sin_determinar",
-   "fecha_boe": null,
-   "fecha_publicacion": "2026-11-11",
-   "fin_estimado": false,
-   "fin_oficial": null,
-   "fin_plazo": null,
-   "fin_plazo_max": null,
-   "fuente": "BOP",
-   "grupo": "AP",
-   "id": "BOP-SE-2026-218011",
-   "localidad": "Huévar del Aljarafe",
-   "lugares_texto": null,
-   "ocr": false,
-   "organismo": "Ayuntamiento de Huévar del Aljarafe",
-   "personal": "Laboral",
-   "plazas": null,
-   "plazo_texto": null,
-   "requisitos": null,
-   "requisitos_generales": null,
-   "sistema": "Sin determinar",
-   "tipo": "Bolsa o empleo temporal",
-   "tipo_organismo": "Ayuntamiento",
-   "titulacion": null,
-   "titulo_oficial": "Bases de la convocatoria del proceso de selección para la contratación laboral temporal en la categoría de Peón de Cabalgata de Reyes Magos",
-   "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-del-proceso-de-seleccion-para-la-contratacion-laboral-temporal-en-la-categoria-de-Peon-de-Cabalgata-de-Reyes-Magos/",
-   "url_boe": null,
-   "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1794355228442-final-3f352d81.pdf"
-  },
-  {
-   "abre_plazo": null,
    "alta": "2026-11-09T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Encargado de Obra",
@@ -6749,34 +6714,6 @@
    "motivo": "Lista de admitidos, excluidos o aprobados",
    "titulo": "Lista provisional de personas admitidas y excluidas de la convocatoria para la contratación temporal de un Agente de Inserción e Innovación Local (AIL) y creación de bolsa de trabajo",
    "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Lista-provisional-de-personas-admitidas-y-excluidas-de-la-convocatoria-para-la-contratacion-temporal-de-un-Agente-de-Insercion-e-Innovacion-Local-AIL-y-creacion-de-bolsa-de-trabajo/"
-  },
-  {
-   "anunciante": "Área del Empleado Público",
-   "fecha": "2026-11-26",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Anuncio de interposición de recurso contencioso-administrativo núm. 334/2026 contra el levantamiento de la suspensión del concurso para la provisión de puestos de trabajo de la RPT de personal funcionario transferido al Consorcio de Prevención, Extinción de Incendios y Salvamento de la provincia de ...",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Anuncio-de-interposicion-de-recurso-contencioso-administrativo-num-334-2026-contra-el-levantamiento-de-la-suspension-del-concurso-para-la-provision-de-puestos-de-trabajo-de-la-RPT-de-personal-funcion/"
-  },
-  {
-   "anunciante": "Gines",
-   "fecha": "2026-11-26",
-   "motivo": "Nombramiento o contratación de las personas aprobadas",
-   "titulo": "Nombramiento de funcionario interino en la categoría de Técnico de Administración General adscrito al área de secretaría",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-funcionario-interino-en-la-categoria-de-Tecnico-de-Administracion-General-adscrito-al-area-de-secretaria/"
-  },
-  {
-   "anunciante": "Gines",
-   "fecha": "2026-11-26",
-   "motivo": "Nombramiento o contratación de las personas aprobadas",
-   "titulo": "Nombramiento de funcionario interino en la categoría de Técnico de Administración General adscrito al área de secretaría-policía local",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-funcionario-interino-en-la-categoria-de-Tecnico-de-Administracion-General-adscrito-al-area-de-secretaria-policia-local/"
-  },
-  {
-   "anunciante": "Ecija",
-   "fecha": "2026-11-26",
-   "motivo": "Oferta de empleo público (todavía no es la convocatoria)",
-   "titulo": "Oferta de empleo público 2026",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Oferta-de-empleo-publico-2026-00045/"
   }
  ],
  "descartes_lugar": [
@@ -7285,26 +7222,26 @@
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886"
   }
  ],
- "fecha_referencia": "2026-12-26",
+ "fecha_referencia": "2026-12-27",
  "fuentes": {
   "BOE": {
-   "fecha": "2026-12-26T19:41+00:00",
+   "fecha": "2026-12-27T14:46+00:00",
    "nuevos": 0,
    "ok": true,
-   "segundos": 3
+   "segundos": 4
   },
   "BOJA": {
-   "fecha": "2026-12-26T19:41+00:00",
+   "fecha": "2026-12-27T14:46+00:00",
    "nuevos": 0,
    "ok": true,
-   "segundos": 7
+   "segundos": 9
   },
   "BOP": {
-   "fecha": "2026-12-26T19:41+00:00",
+   "fecha": "2026-12-27T14:46+00:00",
    "nuevos": 1,
    "ok": true,
-   "segundos": 8
+   "segundos": 10
   }
  },
- "total": 143
+ "total": 142
 }
