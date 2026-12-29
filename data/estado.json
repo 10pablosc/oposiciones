@@ -163,7 +163,9 @@
   "BOP-SE-2026-248007": "2026-12-28T18:10+00:00",
   "BOP-SE-2026-248009": "2026-12-28T18:10+00:00",
   "BOP-SE-2026-248025": "2026-12-28T18:10+00:00",
-  "BOP-SE-2026-248027": "2026-12-28T18:10+00:00"
+  "BOP-SE-2026-248027": "2026-12-28T18:10+00:00",
+  "BOP-SE-2026-249007": "2026-12-29T02:36+00:00",
+  "BOP-SE-2026-249030": "2026-12-29T02:36+00:00"
  },
  "altas_iniciadas": true,
  "aperturas": {
@@ -217,7 +219,6 @@
  },
  "boe": {
   "procesados": [
-   "2025-12-28",
    "2025-12-29",
    "2025-12-30",
    "2025-12-31",
@@ -587,10 +588,6 @@
  },
  "boe_scan": 2,
  "boe_vistos": {
-  "BOE-A-2026-26507": "2026-12-18",
-  "BOE-A-2026-26508": "2026-12-18",
-  "BOE-A-2026-26527": "2026-12-18",
-  "BOE-A-2026-26528": "2026-12-18",
   "BOE-A-2026-26615": "2026-12-19",
   "BOE-A-2026-26696": "2026-12-21",
   "BOE-A-2026-26698": "2026-12-21",
@@ -625,6 +622,7 @@
  "boja": {
   "inicio_2026_2026-06": 120,
   "inicio_2026_2026-07": 122,
+  "inicio_2026_2026-08": 145,
   "numeros": {
    "2026": [
     120,
@@ -751,12 +749,12 @@
     243,
     244,
     245,
-    246
+    246,
+    247
    ]
   }
  },
  "boja_vistos": {
-  "https://www.juntadeandalucia.es/boja/2026/243/27": "2026-12-18",
   "https://www.juntadeandalucia.es/boja/2026/244/30": "2026-12-21",
   "https://www.juntadeandalucia.es/boja/2026/244/31": "2026-12-21",
   "https://www.juntadeandalucia.es/boja/2026/245/28": "2026-12-22",
@@ -773,7 +771,6 @@
  },
  "bop": {
   "procesados": [
-   "2025-12-28",
    "2025-12-29",
    "2025-12-30",
    "2025-12-31",
@@ -1137,7 +1134,8 @@
    "2026-12-24",
    "2026-12-26",
    "2026-12-27",
-   "2026-12-28"
+   "2026-12-28",
+   "2026-12-29"
   ]
  },
  "bop_descartes": {
@@ -1735,20 +1733,73 @@
    "motivo": "Oferta de empleo público (todavía no es la convocatoria)",
    "titulo": "Oferta de empleo público 2026",
    "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Oferta-de-empleo-publico-2026-00064/"
+  },
+  "BOP-SE-2026-249001": {
+   "anunciante": "Área del Empleado Público",
+   "fecha": "2026-12-29",
+   "motivo": "Nombramiento o contratación de las personas aprobadas",
+   "titulo": "Nombramiento de funcionario de carrera de las personas que se citan en la categoría de Bombero",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-funcionario-de-carrera-de-las-personas-que-se-citan-en-la-categoria-de-Bombero-00002/"
+  },
+  "BOP-SE-2026-249005": {
+   "anunciante": "Alanis",
+   "fecha": "2026-12-29",
+   "motivo": "Oferta de empleo público (todavía no es la convocatoria)",
+   "titulo": "Oferta de empleo público 2027",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Oferta-de-empleo-publico-2027-00001/"
+  },
+  "BOP-SE-2026-249006": {
+   "anunciante": "Alcalá de Guadaira",
+   "fecha": "2026-12-29",
+   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
+   "titulo": "Bases de la convocatoria para la provisión del puesto de trabajo de Jefatura de Sección de Servicios Generales",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-provision-del-puesto-de-trabajo-de-Jefatura-de-Seccion-de-Servicios-Generales/"
+  },
+  "BOP-SE-2026-249011": {
+   "anunciante": "La Campana",
+   "fecha": "2026-12-29",
+   "motivo": "No es una convocatoria con plazo de solicitud",
+   "titulo": "Aprobación de la modificación del Convenio Colectivo del personal laboral",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Aprobacion-de-la-modificacion-del-Convenio-Colectivo-del-personal-laboral/"
+  },
+  "BOP-SE-2026-249012": {
+   "anunciante": "La Campana",
+   "fecha": "2026-12-29",
+   "motivo": "Nombramiento o contratación de las personas aprobadas",
+   "titulo": "Nombramiento de funcionaria interina en la categoría de Monitor de Prevención del Absentismo Escolar",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-funcionaria-interina-en-la-categoria-de-Monitor-de-Prevencion-del-Absentismo-Escolar/"
+  },
+  "BOP-SE-2026-249014": {
+   "anunciante": "Coria del Rio",
+   "fecha": "2026-12-29",
+   "motivo": "Nombramiento o contratación de las personas aprobadas",
+   "titulo": "Nombramiento de funcionario de carrera en la categoría de Policía Local",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-funcionario-de-carrera-en-la-categoria-de-Policia-Local-00031/"
+  },
+  "BOP-SE-2026-249015": {
+   "anunciante": "Dos Hermanas",
+   "fecha": "2026-12-29",
+   "motivo": "Oferta de empleo público (todavía no es la convocatoria)",
+   "titulo": "Modificación de la oferta de empleo público 2026",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Modificacion-de-la-oferta-de-empleo-publico-2026-00004/"
+  },
+  "BOP-SE-2026-249016": {
+   "anunciante": "Mairena del Aljarafe",
+   "fecha": "2026-12-29",
+   "motivo": "Oferta de empleo público (todavía no es la convocatoria)",
+   "titulo": "Oferta de empleo público 2026",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Oferta-de-empleo-publico-2026-00065/"
+  },
+  "BOP-SE-2026-249025": {
+   "anunciante": "Sanlucar la Mayor",
+   "fecha": "2026-12-29",
+   "motivo": "Oferta de empleo público (todavía no es la convocatoria)",
+   "titulo": "Oferta de empleo público 2026",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Oferta-de-empleo-publico-2026-00067/"
   }
  },
  "bop_descartes_v": 3,
  "bop_vistos": {
-  "BOP-SE-2026-243008": "2026-12-18",
-  "BOP-SE-2026-243012": "2026-12-18",
-  "BOP-SE-2026-243015": "2026-12-18",
-  "BOP-SE-2026-243022": "2026-12-18",
-  "BOP-SE-2026-243023": "2026-12-18",
-  "BOP-SE-2026-243024": "2026-12-18",
-  "BOP-SE-2026-243025": "2026-12-18",
-  "BOP-SE-2026-243026": "2026-12-18",
-  "BOP-SE-2026-243027": "2026-12-18",
-  "BOP-SE-2026-243028": "2026-12-18",
   "BOP-SE-2026-244009": "2026-12-21",
   "BOP-SE-2026-245013": "2026-12-22",
   "BOP-SE-2026-245021": "2026-12-22",
@@ -1765,65 +1816,13 @@
   "BOP-SE-2026-248007": "2026-12-28",
   "BOP-SE-2026-248009": "2026-12-28",
   "BOP-SE-2026-248025": "2026-12-28",
-  "BOP-SE-2026-248027": "2026-12-28"
+  "BOP-SE-2026-248027": "2026-12-28",
+  "BOP-SE-2026-249007": "2026-12-29",
+  "BOP-SE-2026-249030": "2026-12-29"
  },
  "comprobacion": {
   "coinciden": 13,
   "excluidas": [
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24732",
-    "coincide_con": null,
-    "denominacion": "INGENIEROS TÉCNICOS DE ARSENALES DE LA ARMADA",
-    "fin": "28/12/2026",
-    "motivo": "Plazas en otras provincias (Cádiz, A Coruña, Las Palmas, Madrid), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "40 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-24732",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24732"
-    },
-    "ref": "223423",
-    "titulacion": "Diplomado Universitario, Ingeniero Técnico, Arquitecto Técnico o Grado a la fecha de fin del plazo de presentación de solicitudes.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223423&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24731",
-    "coincide_con": null,
-    "denominacion": "INGENIEROS TÉCNICOS DE ARSENALES DE LA ARMADA",
-    "fin": "28/12/2026",
-    "motivo": "Plazas en otras provincias (Cádiz, A Coruña, Las Palmas, Madrid), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "79 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-24731",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24731"
-    },
-    "ref": "223422",
-    "titulacion": "Diplomado Universitario, Ingeniero Técnico, Arquitecto Técnico o Grado a la fecha de fin del plazo de presentación de solicitudes.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223422&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24733",
-    "coincide_con": null,
-    "denominacion": "MAESTROS DE ARSENALES DE LA ARMADA",
-    "fin": "28/12/2026",
-    "motivo": "Plazas en otras provincias (Cádiz, A Coruña, Las Palmas, Madrid), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "24 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-24733",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24733"
-    },
-    "ref": "223424",
-    "titulacion": "Bachiller o Técnico",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223424&selectorServicio=bolsa_empleo"
-   },
    {
     "ambito": "Estado (ámbito nacional)",
     "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25210",
@@ -2851,15 +2850,15 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223518&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-12-28T18:10+00:00",
+  "fecha": "2026-12-29T02:36+00:00",
   "ok": true,
   "por_ambito": {
-   "Estado (ámbito nacional)": 72,
+   "Estado (ámbito nacional)": 69,
    "Junta de Andalucía (ámbito autonómico)": 0,
    "Provincia de Sevilla (ámbito local)": 1
   },
   "posibles_omisiones": [],
-  "total": 73
+  "total": 70
  },
  "descartes": {
   "BOE-A-2025-26886": {
@@ -6216,7 +6215,7 @@
    "tipo": "lugar",
    "titulo": "Resolución de 22 de diciembre de 2026, de la Delegación Especial del Estado en el Consorcio de la Zona Franca de Barcelona, por la que se convoca proceso selectivo para la provisión de plazas de personal laboral.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27352",
-   "visto": "2026-12-28"
+   "visto": "2026-12-29"
   },
   "BOE-A-2026-27359": {
    "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
@@ -6276,7 +6275,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 18 de diciembre de 2026, de la Dirección General de la Función Pública, por la que se publica la convocatoria para la provisión de puesto de trabajo reservado al personal funcionario de administración local con habilitación de carácter nacional, por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27369",
-   "visto": "2026-12-28"
+   "visto": "2026-12-29"
   },
   "BOJA-2026-127-27": {
    "departamento": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
@@ -6873,74 +6872,31 @@
   "BOP-SE-2026-248007": "pendiente",
   "BOP-SE-2026-248009": "pendiente",
   "BOP-SE-2026-248025": "pendiente_sin_plazo",
-  "BOP-SE-2026-248027": "pendiente_sin_plazo"
+  "BOP-SE-2026-248027": "pendiente_sin_plazo",
+  "BOP-SE-2026-249007": "pendiente",
+  "BOP-SE-2026-249030": "abierto"
  },
  "fuentes": {
   "BOE": {
-   "fecha": "2026-12-28T18:09+00:00",
-   "nuevos": 9,
+   "fecha": "2026-12-29T02:36+00:00",
+   "nuevos": 0,
    "ok": true,
-   "segundos": 18
+   "segundos": 3
   },
   "BOJA": {
-   "fecha": "2026-12-28T18:10+00:00",
-   "nuevos": 2,
+   "fecha": "2026-12-29T02:36+00:00",
+   "nuevos": 0,
    "ok": true,
-   "segundos": 11
+   "segundos": 23
   },
   "BOP": {
-   "fecha": "2026-12-28T18:10+00:00",
-   "nuevos": 6,
+   "fecha": "2026-12-29T02:36+00:00",
+   "nuevos": 3,
    "ok": true,
-   "segundos": 26
+   "segundos": 15
   }
  },
  "pag_detalles": {
-  "223422": {
-   "boe": [
-    "BOE-A-2026-24731"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL FUNCIONARIO",
-    "Tipo de vía": "INGRESO LIBRE",
-    "Titulación": "Diplomado Universitario, Ingeniero Técnico, Arquitecto Técnico o Grado a la fecha de fin del plazo de presentación de solicitudes.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "http://defensa.gob.es/portalservicios"
-  },
-  "223423": {
-   "boe": [
-    "BOE-A-2026-24732"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL FUNCIONARIO",
-    "Tipo de vía": "PROMOCIÓN INTERNA",
-    "Titulación": "Diplomado Universitario, Ingeniero Técnico, Arquitecto Técnico o Grado a la fecha de fin del plazo de presentación de solicitudes.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "http://defensa.gob.es/portalservicios"
-  },
-  "223424": {
-   "boe": [
-    "BOE-A-2026-24733"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL FUNCIONARIO",
-    "Tipo de vía": "PROMOCIÓN INTERNA",
-    "Titulación": "Bachiller o Técnico",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "http://defensa.gob.es/portalservicios"
-  },
   "223431": {
    "boe": [
     "BOE-A-2026-24839"
