@@ -75,6 +75,8 @@
   "BOJA-2026-247-31": "2026-12-24T15:06+00:00",
   "BOJA-2026-248-13": "2026-12-28T18:10+00:00",
   "BOJA-2026-248-14": "2026-12-28T18:10+00:00",
+  "BOJA-2026-250-19": "2026-12-30T00:57+00:00",
+  "BOJA-2026-250-20": "2026-12-30T00:57+00:00",
   "BOP-SE-2026-062006": "2026-03-31T00:00+00:00",
   "BOP-SE-2026-072017": "2026-04-16T00:00+00:00",
   "BOP-SE-2026-079001": "2026-04-27T00:00+00:00",
@@ -175,7 +177,8 @@
   "BOP-SE-2026-248025": "2026-12-28T18:10+00:00",
   "BOP-SE-2026-248027": "2026-12-28T18:10+00:00",
   "BOP-SE-2026-249007": "2026-12-29T02:36+00:00",
-  "BOP-SE-2026-249030": "2026-12-29T02:36+00:00"
+  "BOP-SE-2026-249030": "2026-12-29T02:36+00:00",
+  "BOP-SE-2026-250004": "2026-12-30T00:57+00:00"
  },
  "altas_iniciadas": true,
  "aperturas": {
@@ -229,7 +232,6 @@
  },
  "boe": {
   "procesados": [
-   "2025-12-29",
    "2025-12-30",
    "2025-12-31",
    "2026-01-01",
@@ -599,7 +601,6 @@
  },
  "boe_scan": 2,
  "boe_vistos": {
-  "BOE-A-2026-26615": "2026-12-19",
   "BOE-A-2026-26696": "2026-12-21",
   "BOE-A-2026-26698": "2026-12-21",
   "BOE-A-2026-26699": "2026-12-21",
@@ -788,11 +789,12 @@
   "https://www.juntadeandalucia.es/boja/2026/247/30": "2026-12-24",
   "https://www.juntadeandalucia.es/boja/2026/247/31": "2026-12-24",
   "https://www.juntadeandalucia.es/boja/2026/248/13": "2026-12-28",
-  "https://www.juntadeandalucia.es/boja/2026/248/14": "2026-12-28"
+  "https://www.juntadeandalucia.es/boja/2026/248/14": "2026-12-28",
+  "https://www.juntadeandalucia.es/boja/2026/250/19": "2026-12-30",
+  "https://www.juntadeandalucia.es/boja/2026/250/20": "2026-12-30"
  },
  "bop": {
   "procesados": [
-   "2025-12-29",
    "2025-12-30",
    "2025-12-31",
    "2026-01-01",
@@ -1153,10 +1155,12 @@
    "2026-12-22",
    "2026-12-23",
    "2026-12-24",
+   "2026-12-25",
    "2026-12-26",
    "2026-12-27",
    "2026-12-28",
-   "2026-12-29"
+   "2026-12-29",
+   "2026-12-30"
   ]
  },
  "bop_descartes": {
@@ -1817,6 +1821,62 @@
    "motivo": "Oferta de empleo público (todavía no es la convocatoria)",
    "titulo": "Oferta de empleo público 2026",
    "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Oferta-de-empleo-publico-2026-00067/"
+  },
+  "BOP-SE-2026-250006": {
+   "anunciante": "Las Cabezas de San Juan",
+   "fecha": "2026-12-30",
+   "motivo": "Nombramiento o contratación de las personas aprobadas",
+   "titulo": "Nombramiento de funcionario de carrera de las personas que se citan en la categoría de Oficial de la Policía Local",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-funcionario-de-carrera-de-las-personas-que-se-citan-en-la-categoria-de-Oficial-de-la-Policia-Local-00002/"
+  },
+  "BOP-SE-2026-250007": {
+   "anunciante": "Las Cabezas de San Juan",
+   "fecha": "2026-12-30",
+   "motivo": "Nombramiento o contratación de las personas aprobadas",
+   "titulo": "Nombramiento de funcionario de carrera de las personas que se citan en la categoría de Auxiliar Administrativo",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-funcionario-de-carrera-de-las-personas-que-se-citan-en-la-categoria-de-Auxiliar-Administrativo-00008/"
+  },
+  "BOP-SE-2026-250008": {
+   "anunciante": "Las Cabezas de San Juan",
+   "fecha": "2026-12-30",
+   "motivo": "Nombramiento o contratación de las personas aprobadas",
+   "titulo": "Contratación como personal laboral fijo de las personas que se citan en la categoría de Peón Limpiador",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Contratacion-como-personal-laboral-fijo-de-las-personas-que-se-citan-en-la-categoria-de-Peon-Limpiador-00001/"
+  },
+  "BOP-SE-2026-250022": {
+   "anunciante": "Ayuntamiento de Pruna",
+   "fecha": "2026-12-30",
+   "motivo": "Oferta de empleo público (todavía no es la convocatoria)",
+   "titulo": "Oferta de empleo público 2026",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Oferta-de-empleo-publico-2026-00070/"
+  },
+  "BOP-SE-2026-250024": {
+   "anunciante": "San Juan de Aznalfarache",
+   "fecha": "2026-12-30",
+   "motivo": "Oferta de empleo público (todavía no es la convocatoria)",
+   "titulo": "Oferta de empleo público 2026",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Oferta-de-empleo-publico-2026-00069/"
+  },
+  "BOP-SE-2026-250027": {
+   "anunciante": "San Juan de Aznalfarache",
+   "fecha": "2026-12-30",
+   "motivo": "Nombramiento o contratación de las personas aprobadas",
+   "titulo": "Nombramiento de personal eventual con funciones de confianza o asesoramiento especial",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-personal-eventual-con-funciones-de-confianza-o-asesoramiento-especial-00057/"
+  },
+  "BOP-SE-2026-250029": {
+   "anunciante": "Tomares",
+   "fecha": "2026-12-30",
+   "motivo": "Oferta de empleo público (todavía no es la convocatoria)",
+   "titulo": "Oferta de empleo público 2026",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Oferta-de-empleo-publico-2026-00068/"
+  },
+  "BOP-SE-2026-250031": {
+   "anunciante": "Tomares",
+   "fecha": "2026-12-30",
+   "motivo": "No es una convocatoria con plazo de solicitud",
+   "titulo": "Anuncio de concurso público para la enajenación, a cuerpo cierto, de una parcela municipal, de carácter patrimonial e integrante del patrimonio público de suelo, consignada como RP4 del plan parcial del sector SUS1",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Anuncio-de-concurso-publico-para-la-enajenacion-a-cuerpo-cierto-de-una-parcela-municipal-de-caracter-patrimonial-e-integrante-del-patrimonio-publico-de-suelo-consignada-como-RP4-del-plan-parcial-d/"
   }
  },
  "bop_descartes_v": 3,
@@ -1839,10 +1899,11 @@
   "BOP-SE-2026-248025": "2026-12-28",
   "BOP-SE-2026-248027": "2026-12-28",
   "BOP-SE-2026-249007": "2026-12-29",
-  "BOP-SE-2026-249030": "2026-12-29"
+  "BOP-SE-2026-249030": "2026-12-29",
+  "BOP-SE-2026-250004": "2026-12-30"
  },
  "comprobacion": {
-  "coinciden": 13,
+  "coinciden": 3,
   "excluidas": [
    {
     "ambito": "Estado (ámbito nacional)",
@@ -2871,15 +2932,15 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223518&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-12-29T15:57+00:00",
+  "fecha": "2026-12-30T00:57+00:00",
   "ok": true,
   "por_ambito": {
-   "Estado (ámbito nacional)": 69,
+   "Estado (ámbito nacional)": 59,
    "Junta de Andalucía (ámbito autonómico)": 0,
    "Provincia de Sevilla (ámbito local)": 1
   },
   "posibles_omisiones": [],
-  "total": 70
+  "total": 60
  },
  "descartes": {
   "BOE-A-2025-26886": {
@@ -2891,22 +2952,6 @@
    "titulo": "Resolución 430/38551/2025, de 9 de diciembre, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, a la condición de personal estatutario fijo en plazas de la categoría de Ingeniero/a Superior, Técnico/a Titulado Superior, Ingeniero/a Técnico, Técnico/a Titulado Medio, Cocinero/a, Delineante, Técnico/a Especialista de Sistemas y Tecnologías de la Información, Técnico/a Nivel Intermedio Prevención Riesgos Laborales, Técnico/a Superior Oficios y Titulado/a Administrativo Administración Sanitaria, en la Red Sanitaria Militar.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
    "visto": "2026-12-02"
-  },
-  "BOE-A-2026-18318": {
-   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
-   "fecha": "2026-08-31",
-   "id": "BOE-A-2026-18318",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Resolución de 6 de agosto de 2026, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18318"
-  },
-  "BOE-A-2026-18319": {
-   "departamento": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
-   "fecha": "2026-08-31",
-   "id": "BOE-A-2026-18319",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Resolución de 21 de agosto de 2026, de la Secretaría de Estado de Función Pública, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18319"
   },
   "BOE-A-2026-18371": {
    "departamento": "CONSEJO GENERAL DEL PODER JUDICIAL",
@@ -6236,7 +6281,7 @@
    "tipo": "lugar",
    "titulo": "Resolución de 22 de diciembre de 2026, de la Delegación Especial del Estado en el Consorcio de la Zona Franca de Barcelona, por la que se convoca proceso selectivo para la provisión de plazas de personal laboral.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27352",
-   "visto": "2026-12-29"
+   "visto": "2026-12-30"
   },
   "BOE-A-2026-27359": {
    "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
@@ -6296,7 +6341,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 18 de diciembre de 2026, de la Dirección General de la Función Pública, por la que se publica la convocatoria para la provisión de puesto de trabajo reservado al personal funcionario de administración local con habilitación de carácter nacional, por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27369",
-   "visto": "2026-12-29"
+   "visto": "2026-12-30"
   },
   "BOE-A-2026-27436": {
    "departamento": "MINISTERIO DEL INTERIOR",
@@ -6306,7 +6351,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 16 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27436",
-   "visto": "2026-12-29"
+   "visto": "2026-12-30"
   },
   "BOJA-2026-127-27": {
    "departamento": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
@@ -6815,6 +6860,8 @@
   "BOJA-2026-247-31": "pendiente",
   "BOJA-2026-248-13": "sin_determinar",
   "BOJA-2026-248-14": "sin_determinar",
+  "BOJA-2026-250-19": "sin_determinar",
+  "BOJA-2026-250-20": "sin_determinar",
   "BOP-SE-2026-062006": "pendiente",
   "BOP-SE-2026-072017": "pendiente",
   "BOP-SE-2026-079001": "pendiente",
@@ -6915,179 +6962,30 @@
   "BOP-SE-2026-248025": "pendiente_sin_plazo",
   "BOP-SE-2026-248027": "pendiente_sin_plazo",
   "BOP-SE-2026-249007": "pendiente",
-  "BOP-SE-2026-249030": "abierto"
+  "BOP-SE-2026-249030": "abierto",
+  "BOP-SE-2026-250004": "sin_determinar"
  },
  "fuentes": {
   "BOE": {
-   "fecha": "2026-12-29T15:57+00:00",
-   "nuevos": 10,
-   "ok": true,
-   "segundos": 17
-  },
-  "BOJA": {
-   "fecha": "2026-12-29T15:57+00:00",
+   "fecha": "2026-12-30T00:57+00:00",
    "nuevos": 0,
    "ok": true,
-   "segundos": 8
+   "segundos": 3
+  },
+  "BOJA": {
+   "fecha": "2026-12-30T00:57+00:00",
+   "nuevos": 2,
+   "ok": true,
+   "segundos": 14
   },
   "BOP": {
-   "fecha": "2026-12-29T15:57+00:00",
-   "nuevos": 1,
+   "fecha": "2026-12-30T00:57+00:00",
+   "nuevos": 2,
    "ok": true,
-   "segundos": 10
+   "segundos": 15
   }
  },
  "pag_detalles": {
-  "223431": {
-   "boe": [
-    "BOE-A-2026-24839"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL FUNCIONARIO",
-    "Tipo de vía": "INGRESO LIBRE",
-    "Titulación": "Graduado en Educación Secundaria o equivalente.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio para la Transformación Digital y de la Función Pública"
-   },
-   "web": "https://www.inap.es/es/seleccion/procesos-selectivos-de-cuerposescalas-generales/cuerpo-general-auxiliar-de-la-administracion-del-estado"
-  },
-  "223432": {
-   "boe": [
-    "BOE-A-2026-24839"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL FUNCIONARIO",
-    "Tipo de vía": "PROMOCIÓN INTERNA",
-    "Titulación": "Graduado en Educación Secundaria o equivalente.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio para la Transformación Digital y de la Función Pública"
-   },
-   "web": "https://www.inap.es/es/seleccion/procesos-selectivos-de-cuerposescalas-generales/cuerpo-general-auxiliar-de-la-administracion-del-estado"
-  },
-  "223433": {
-   "boe": [
-    "BOE-A-2026-24839"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL FUNCIONARIO",
-    "Tipo de vía": "INGRESO LIBRE",
-    "Titulación": "Bachiller o Técnico o equivalente.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio para la Transformación Digital y de la Función Pública"
-   },
-   "web": "https://www.inap.es/es/seleccion/procesos-selectivos-de-cuerposescalas-generales/cuerpo-general-administrativo-de-la-administracion-del-estado"
-  },
-  "223434": {
-   "boe": [
-    "BOE-A-2026-24839"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL FUNCIONARIO",
-    "Tipo de vía": "PROMOCIÓN INTERNA",
-    "Titulación": "Bachiller o Técnico o equivalente.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio para la Transformación Digital y de la Función Pública"
-   },
-   "web": "https://www.inap.es/es/seleccion/procesos-selectivos-de-cuerposescalas-generales/cuerpo-general-administrativo-de-la-administracion-del-estado"
-  },
-  "223435": {
-   "boe": [
-    "BOE-A-2026-24839"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL FUNCIONARIO",
-    "Tipo de vía": "INGRESO LIBRE",
-    "Titulación": "Bachiller o Técnico o equivalente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio para la Transformación Digital y de la Función Pública"
-   },
-   "web": "https://www.inap.es/es/seleccion/procesos-selectivos-de-cuerposescalas-generales/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
-  },
-  "223436": {
-   "boe": [
-    "BOE-A-2026-24839"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL FUNCIONARIO",
-    "Tipo de vía": "PROMOCIÓN INTERNA",
-    "Titulación": "Bachiller o Técnico o equivalente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio para la Transformación Digital y de la Función Pública"
-   },
-   "web": "https://www.inap.es/es/seleccion/procesos-selectivos-de-cuerposescalas-generales/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
-  },
-  "223437": {
-   "boe": [
-    "BOE-A-2026-24839"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL FUNCIONARIO",
-    "Tipo de vía": "INGRESO LIBRE",
-    "Titulación": "Diplomado Universitario, Ingeniero Técnico, Arquitecto Técnico o Grado o equivalente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio para la Transformación Digital y de la Función Pública"
-   },
-   "web": "https://www.inap.es/es/seleccion/procesos-selectivos-de-cuerposescalas-generales/cuerpo-de-gestion-de-la-administracion-civil-del-estado"
-  },
-  "223438": {
-   "boe": [
-    "BOE-A-2026-24839"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL FUNCIONARIO",
-    "Tipo de vía": "PROMOCIÓN INTERNA",
-    "Titulación": "Diplomado Universitario, Ingeniero Técnico, Arquitecto Técnico o Grado o equivalente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio para la Transformación Digital y de la Función Pública"
-   },
-   "web": "https://www.inap.es/es/seleccion/procesos-selectivos-de-cuerposescalas-generales/cuerpo-de-gestion-de-la-administracion-civil-del-estado"
-  },
-  "223439": {
-   "boe": [
-    "BOE-A-2026-24839"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL FUNCIONARIO",
-    "Tipo de vía": "INGRESO LIBRE",
-    "Titulación": "Diplomado Universitario, Ingeniero Técnico, Arquitecto Técnico o Grado o equivalente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio para la Transformación Digital y de la Función Pública"
-   },
-   "web": "https://www.inap.es/es/seleccion/procesos-selectivos-de-cuerposescalas-generales/cuerpo-de-gestion-de-sistemas-e-informatica-de-la-administracion-del-estado"
-  },
-  "223440": {
-   "boe": [
-    "BOE-A-2026-24839"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL FUNCIONARIO",
-    "Tipo de vía": "PROMOCIÓN INTERNA",
-    "Titulación": "Diplomado Universitario, Ingeniero Técnico, Arquitecto Técnico o Grado o equivalente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio para la Transformación Digital y de la Función Pública"
-   },
-   "web": "https://www.inap.es/es/seleccion/procesos-selectivos-de-cuerposescalas-generales/cuerpo-de-gestion-de-sistemas-e-informatica-de-la-administracion-del-estado"
-  },
   "223490": {
    "boe": [],
    "boja": [

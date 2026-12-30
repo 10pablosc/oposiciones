@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-29T15:57+00:00",
+ "actualizado": "2026-12-30T00:57+00:00",
  "comprobacion": {
-  "coinciden": 13,
+  "coinciden": 3,
   "excluidas": [
    {
     "ambito": "Estado (ámbito nacional)",
@@ -1030,17 +1030,122 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223518&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-12-29T15:57+00:00",
+  "fecha": "2026-12-30T00:57+00:00",
   "ok": true,
   "por_ambito": {
-   "Estado (ámbito nacional)": 69,
+   "Estado (ámbito nacional)": 59,
    "Junta de Andalucía (ámbito autonómico)": 0,
    "Provincia de Sevilla (ámbito local)": 1
   },
   "posibles_omisiones": [],
-  "total": 70
+  "total": 60
  },
  "convocatorias": [
+  {
+   "abre_plazo": null,
+   "alta": "2026-12-30T00:57+00:00",
+   "ambito": "Provincia de Sevilla",
+   "denominacion": "Bases de la convocatoria para la contratación laboral temporal dentro del Programa de Prevención de la Exclusión Social 2026, incluido en el Plan Provincial de ",
+   "departamento": "",
+   "en_boe": false,
+   "estado": "sin_determinar",
+   "fecha_boe": null,
+   "fecha_publicacion": "2026-12-30",
+   "fin_estimado": false,
+   "fin_oficial": null,
+   "fin_plazo": null,
+   "fin_plazo_max": null,
+   "fuente": "BOP",
+   "grupo": "Sin determinar",
+   "id": "BOP-SE-2026-250004",
+   "localidad": "Las Cabezas de San Juan",
+   "lugares_texto": null,
+   "ocr": false,
+   "organismo": "Ayuntamiento de Las Cabezas de San Juan",
+   "personal": "Laboral",
+   "plazas": null,
+   "plazo_texto": null,
+   "requisitos": "3. REQUISITOS DE LAS PERSONAS DESTINATARIAS Las personas destinatarias de este programa deberán cumplir los siguientes requisitos:\n1. Estar empadronadas en la Entidad Local de la provincia de Sevilla que realiza la contratación a 1 de enero del 2026.\n2. Acreditar la situación de desempleo.\n3. Pertenecer a una unidad familiar en los siguientes umbrales económicos referidos al Indicador Público de Renta de Efectos Múltiples (IPREM: Diario: 20,00€, Mensual: 600,00€ y Anual:7.200,00€ ):\n- Para las unidades familiares de un solo miembro hasta 1,5 del IPREM: 10.800€\n- Para las unidades familiares de dos miembros hasta 1,8 del IPREM: 12.960€\n- Para las unidades familiares de tres miembros hasta 2,1 del IPREM: 15.120€\n- Para las unidades familiares de cuatro miembros hasta 2,4 del IPREM: 17.280€\n- Para las unidades familiares de cinco miembros hasta 2,7 del IPREM: 19.440€\n- Por cada miembro de la unidad familiar a partir del 6 incluido aumentar 0,30 veces el IPREM Los ingresos a tener en cuenta deben referirse a la media de los 12 meses anteriores a la fecha de inicio del plazo de presentación de solicitudes.",
+   "requisitos_generales": null,
+   "sistema": "Sin determinar",
+   "tipo": "Bolsa o empleo temporal",
+   "tipo_organismo": "Ayuntamiento",
+   "titulacion": null,
+   "titulo_oficial": "Bases de la convocatoria para la contratación laboral temporal dentro del Programa de Prevención de la Exclusión Social 2026, incluido en el Plan Provincial de Cohesión Social e Igualdad 2024-2027",
+   "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-contratacion-laboral-temporal-dentro-del-Programa-de-Prevencion-de-la-Exclusion-Social-2026-incluido-en-el-Plan-Provincial-de-Cohesion-Social-e-Igualdad-2024-2027-00025/",
+   "url_boe": null,
+   "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1798588821177-final-2c7ae38c.pdf"
+  },
+  {
+   "abre_plazo": null,
+   "alta": "2026-12-30T00:57+00:00",
+   "ambito": "Andalucía (posible destino en Sevilla)",
+   "denominacion": "Jefatura de Departamento del Laboratorio Abierto del Patrimonio Cultural",
+   "departamento": "Consejería de Cultura, Patrimonio Histórico y Deporte",
+   "en_boe": false,
+   "estado": "sin_determinar",
+   "fecha_boe": null,
+   "fecha_publicacion": "2026-12-30",
+   "fin_estimado": false,
+   "fin_oficial": null,
+   "fin_plazo": null,
+   "fin_plazo_max": null,
+   "fuente": "BOJA",
+   "grupo": "Sin determinar",
+   "id": "BOJA-2026-250-20",
+   "localidad": "Andalucía",
+   "lugares_texto": null,
+   "ocr": false,
+   "organismo": "Instituto Andaluz del Patrimonio Histórico",
+   "personal": "Laboral",
+   "plazas": 1,
+   "plazo_texto": null,
+   "requisitos": null,
+   "requisitos_generales": null,
+   "sistema": "Sin determinar",
+   "tipo": "Acceso libre",
+   "tipo_organismo": "Junta de Andalucía",
+   "titulacion": null,
+   "titulo_oficial": "Resolución de 23 de diciembre de 2026, de la Dirección General del Instituto Andaluz del Patrimonio Histórico, por la que se rectifica la Resolución de 17 de diciembre de 2026, de la Dirección General del Instituto Andaluz del Patrimonio Histórico, por la que se efectúa convocatoria de traslado/promoción para cubrir, mediante contrato indefinido a tiempo completo, una plaza de Jefatura de Departamento del Laboratorio Abierto del Patrimonio Cultural.",
+   "url_bases": "https://www.juntadeandalucia.es/boja/2026/250/20",
+   "url_boe": null,
+   "url_pdf": null
+  },
+  {
+   "abre_plazo": null,
+   "alta": "2026-12-30T00:57+00:00",
+   "ambito": "Andalucía (posible destino en Sevilla)",
+   "denominacion": "Jefatura de Departamento de Laboratorios",
+   "departamento": "Consejería de Cultura, Patrimonio Histórico y Deporte",
+   "en_boe": false,
+   "estado": "sin_determinar",
+   "fecha_boe": null,
+   "fecha_publicacion": "2026-12-30",
+   "fin_estimado": false,
+   "fin_oficial": null,
+   "fin_plazo": null,
+   "fin_plazo_max": null,
+   "fuente": "BOJA",
+   "grupo": "Sin determinar",
+   "id": "BOJA-2026-250-19",
+   "localidad": "Andalucía",
+   "lugares_texto": null,
+   "ocr": false,
+   "organismo": "Instituto Andaluz del Patrimonio Histórico",
+   "personal": "Laboral",
+   "plazas": 1,
+   "plazo_texto": null,
+   "requisitos": null,
+   "requisitos_generales": null,
+   "sistema": "Sin determinar",
+   "tipo": "Acceso libre",
+   "tipo_organismo": "Junta de Andalucía",
+   "titulacion": null,
+   "titulo_oficial": "Resolución de 23 de diciembre de 2026, de la Dirección General del Instituto Andaluz del Patrimonio Histórico, por la que se rectifica la Resolución de 17 de diciembre de 2026, de la Dirección General del Instituto Andaluz del Patrimonio Histórico, por la que se efectúa convocatoria de traslado/promoción para cubrir, mediante contrato indefinido a tiempo completo, una plaza de Jefatura de Departamento de Laboratorios para la Dirección de Investigación y Transferencia.",
+   "url_bases": "https://www.juntadeandalucia.es/boja/2026/250/19",
+   "url_boe": null,
+   "url_pdf": null
+  },
   {
    "abre_plazo": null,
    "alta": "2026-12-29T02:36+00:00",
@@ -5383,41 +5488,6 @@
   },
   {
    "abre_plazo": null,
-   "alta": "2026-11-26T00:00+00:00",
-   "ambito": "Toda España (posible destino en Sevilla)",
-   "denominacion": "Cuerpos de la Administración General del Estado",
-   "departamento": "Ministerio para la Transformación Digital y de la Función Pública",
-   "en_boe": true,
-   "estado": "abierto",
-   "fecha_boe": "2026-11-26",
-   "fecha_publicacion": "2026-11-26",
-   "fin_estimado": true,
-   "fin_oficial": null,
-   "fin_plazo": "2026-12-28",
-   "fin_plazo_max": "2026-12-29",
-   "fuente": "BOE",
-   "grupo": "A2",
-   "id": "BOE-A-2026-24839",
-   "localidad": "Toda España",
-   "lugares_texto": null,
-   "ocr": false,
-   "organismo": "Ministerio para la Transformación Digital y de la Función Pública",
-   "personal": "Sin determinar",
-   "plazas": null,
-   "plazo_texto": "plazo de presentación de solicitudes de veinte días hábiles contados a partir del día siguiente al de la fecha de publicación de esta convocatoria en el «Boletín Oficial del Estado».",
-   "requisitos": "3. Requisitos de las personas aspirantes\n3.1 Las personas aspirantes deberán poseer los requisitos exigidos en el día de finalización del plazo de presentación de solicitudes, y mantenerlos hasta el momento de la toma de posesión como personal funcionario de carrera.\nRequisitos generales de participación\n3.2 Nacionalidad: Las personas aspirantes deberán tener la nacionalidad española.\nTambién podrán participar, como personal funcionario, en igualdad de condiciones que los españoles, con excepción de aquellos empleos públicos que directa o indirectamente impliquen una participación en el ejercicio del poder público o en la salvaguardia de los intereses generales del Estado y de las Administraciones Públicas:\na. Las personas nacionales de los Estados miembros de la Unión Europea.\nb. El/la cónyuge de los españoles y de los nacionales de otros Estados miembros de la Unión Europea, cualquiera que sea su nacionalidad, siempre que no estén separados de derecho. Asimismo, con las mismas condiciones, podrán participar los/las descendientes menores de veintiún años, o mayores de dicha edad que sean dependientes.\nc. Las personas incluidas en el ámbito de aplicación de los Tratados Internacionales celebrados por la Unión Europea y ratificados por España en los que sea de aplicación la libre circulación de trabajadores.\nLas personas aspirantes no residentes en España incluidas en el apartado b), así como las personas extranjeras incluidas en el apartado c), deberán adjuntar a su solicitud el documento que acredite las condiciones que se alegan, Todo ello en aplicación de lo dispuesto en el Real Decreto 543/2001, de 18 de mayo, sobre acceso al empleo público de la Administración General del Estado y sus Organismos públicos de nacionales de otros Estados a los que es de aplicación el derecho a la libre circulación de trabajadores.\n3.3 Capacidad: Poseer la capacidad funcional para el desempeño de las tareas.\n3.4 Edad: Tener cumplidos dieciséis años y no exceder, en su caso, de la edad máxima de jubilación forzosa.\n3.5 Habilitación: No haber sido separado/a mediante expediente disciplinario del servicio de cualquiera de las Administraciones Públicas o de los Organismos Constitucionales o Estatutarios de las Comunidades Autónomas, ni hallarse en inhabilitación absoluta o especial para empleos o cargos públicos por resolución judicial, para el acceso a cuerpos o escalas de funcionarios de carrera, ni pertenecer al mismo cuerpo o escala al que se presenta. En el caso de las pruebas limitadas al acceso a una especialidad de un cuerpo o escala, no tener previamente reconocida la misma.\nEn caso de ser nacional de otro Estado, no hallarse inhabilitado/a o en situación equivalente ni haber sido sometido/a a sanción disciplinaria o equivalente que impida, en su Estado, en los mismos términos el acceso al empleo público.\n3.6 El personal funcionario español de Organismos Internacionales podrá acceder al empleo público siempre que posea la titulación requerida y supere los correspondientes procesos selectivos.\nEste personal tiene derecho a solicitar a la Comisión Permanente de Homologación la exención de la realización de pruebas encaminadas a acreditar conocimientos ya exigidos para el desempeño de sus puestos de origen. Esta petición deberá efectuarse con anterioridad al último día del plazo de presentación de solicitudes para participar en el proceso correspondiente y se acompañará de la acreditación de convocatorias, programas y pruebas superadas, así como de la correspondiente certificación expedida por el Organismo Internacional en cuestión. A estos efectos, se tendrá en cuenta lo establecido en el Real Decreto 182/1993, de 5 de febrero, sobre el acceso de funcionarios de nacionalidad española de Organismos internacionales a los Cuerpos y Escalas de la Administración General del Estado.\nTitulación\n3.7 Las personas aspirantes deberán estar en posesión o en condiciones de obtener el título exigible según el proceso selectivo al que quieran acceder a […]",
-   "requisitos_generales": null,
-   "sistema": "Sin determinar",
-   "tipo": "Acceso libre",
-   "tipo_organismo": "Administración del Estado",
-   "titulacion": null,
-   "titulo_oficial": "Resolución de 24 de noviembre de 2026, de la Secretaría de Estado de Función Pública, por la que se convocan procesos selectivos para el ingreso y el acceso en Cuerpos de la Administración General del Estado, y se encarga su realización a la Comisión Permanente de Selección.",
-   "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839",
-   "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839",
-   "url_pdf": null
-  },
-  {
-   "abre_plazo": null,
    "alta": "2026-11-24T00:00+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Efectúa convocatoria para la cobertura por promoción interna",
@@ -6984,6 +7054,62 @@
  ],
  "descartes_bop": [
   {
+   "anunciante": "Tomares",
+   "fecha": "2026-12-30",
+   "motivo": "Oferta de empleo público (todavía no es la convocatoria)",
+   "titulo": "Oferta de empleo público 2026",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Oferta-de-empleo-publico-2026-00068/"
+  },
+  {
+   "anunciante": "Tomares",
+   "fecha": "2026-12-30",
+   "motivo": "No es una convocatoria con plazo de solicitud",
+   "titulo": "Anuncio de concurso público para la enajenación, a cuerpo cierto, de una parcela municipal, de carácter patrimonial e integrante del patrimonio público de suelo, consignada como RP4 del plan parcial del sector SUS1",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Anuncio-de-concurso-publico-para-la-enajenacion-a-cuerpo-cierto-de-una-parcela-municipal-de-caracter-patrimonial-e-integrante-del-patrimonio-publico-de-suelo-consignada-como-RP4-del-plan-parcial-d/"
+  },
+  {
+   "anunciante": "San Juan de Aznalfarache",
+   "fecha": "2026-12-30",
+   "motivo": "Oferta de empleo público (todavía no es la convocatoria)",
+   "titulo": "Oferta de empleo público 2026",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Oferta-de-empleo-publico-2026-00069/"
+  },
+  {
+   "anunciante": "San Juan de Aznalfarache",
+   "fecha": "2026-12-30",
+   "motivo": "Nombramiento o contratación de las personas aprobadas",
+   "titulo": "Nombramiento de personal eventual con funciones de confianza o asesoramiento especial",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-personal-eventual-con-funciones-de-confianza-o-asesoramiento-especial-00057/"
+  },
+  {
+   "anunciante": "Las Cabezas de San Juan",
+   "fecha": "2026-12-30",
+   "motivo": "Nombramiento o contratación de las personas aprobadas",
+   "titulo": "Nombramiento de funcionario de carrera de las personas que se citan en la categoría de Oficial de la Policía Local",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-funcionario-de-carrera-de-las-personas-que-se-citan-en-la-categoria-de-Oficial-de-la-Policia-Local-00002/"
+  },
+  {
+   "anunciante": "Las Cabezas de San Juan",
+   "fecha": "2026-12-30",
+   "motivo": "Nombramiento o contratación de las personas aprobadas",
+   "titulo": "Nombramiento de funcionario de carrera de las personas que se citan en la categoría de Auxiliar Administrativo",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-funcionario-de-carrera-de-las-personas-que-se-citan-en-la-categoria-de-Auxiliar-Administrativo-00008/"
+  },
+  {
+   "anunciante": "Las Cabezas de San Juan",
+   "fecha": "2026-12-30",
+   "motivo": "Nombramiento o contratación de las personas aprobadas",
+   "titulo": "Contratación como personal laboral fijo de las personas que se citan en la categoría de Peón Limpiador",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Contratacion-como-personal-laboral-fijo-de-las-personas-que-se-citan-en-la-categoria-de-Peon-Limpiador-00001/"
+  },
+  {
+   "anunciante": "Ayuntamiento de Pruna",
+   "fecha": "2026-12-30",
+   "motivo": "Oferta de empleo público (todavía no es la convocatoria)",
+   "titulo": "Oferta de empleo público 2026",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Oferta-de-empleo-publico-2026-00070/"
+  },
+  {
    "anunciante": "Área del Empleado Público",
    "fecha": "2026-12-29",
    "motivo": "Nombramiento o contratación de las personas aprobadas",
@@ -8196,26 +8322,26 @@
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886"
   }
  ],
- "fecha_referencia": "2026-12-29",
+ "fecha_referencia": "2026-12-30",
  "fuentes": {
   "BOE": {
-   "fecha": "2026-12-29T15:57+00:00",
-   "nuevos": 10,
-   "ok": true,
-   "segundos": 17
-  },
-  "BOJA": {
-   "fecha": "2026-12-29T15:57+00:00",
+   "fecha": "2026-12-30T00:57+00:00",
    "nuevos": 0,
    "ok": true,
-   "segundos": 8
+   "segundos": 3
+  },
+  "BOJA": {
+   "fecha": "2026-12-30T00:57+00:00",
+   "nuevos": 2,
+   "ok": true,
+   "segundos": 14
   },
   "BOP": {
-   "fecha": "2026-12-29T15:57+00:00",
-   "nuevos": 1,
+   "fecha": "2026-12-30T00:57+00:00",
+   "nuevos": 2,
    "ok": true,
-   "segundos": 10
+   "segundos": 15
   }
  },
- "total": 169
+ "total": 171
 }
