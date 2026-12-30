@@ -47,6 +47,18 @@
   "BOE-A-2026-27444": "2026-12-29T15:57+00:00",
   "BOE-A-2026-27445": "2026-12-29T15:57+00:00",
   "BOE-A-2026-27446": "2026-12-29T15:57+00:00",
+  "BOE-A-2026-27548": "2026-12-30T15:34+00:00",
+  "BOE-A-2026-27549": "2026-12-30T15:34+00:00",
+  "BOE-A-2026-27550": "2026-12-30T15:34+00:00",
+  "BOE-A-2026-27551": "2026-12-30T15:34+00:00",
+  "BOE-A-2026-27552": "2026-12-30T15:34+00:00",
+  "BOE-A-2026-27556": "2026-12-30T15:34+00:00",
+  "BOE-A-2026-27557": "2026-12-30T15:34+00:00",
+  "BOE-A-2026-27559": "2026-12-30T15:34+00:00",
+  "BOE-A-2026-27560": "2026-12-30T15:34+00:00",
+  "BOE-A-2026-27562": "2026-12-30T15:34+00:00",
+  "BOE-A-2026-27568": "2026-12-30T15:34+00:00",
+  "BOE-A-2026-27569": "2026-12-30T15:34+00:00",
   "BOJA-2026-127-35": "2026-07-03T00:00+00:00",
   "BOJA-2026-147-31": "2026-07-31T00:00+00:00",
   "BOJA-2026-192-42": "2026-10-02T00:00+00:00",
@@ -596,7 +608,8 @@
    "2026-12-26",
    "2026-12-27",
    "2026-12-28",
-   "2026-12-29"
+   "2026-12-29",
+   "2026-12-30"
   ]
  },
  "boe_scan": 2,
@@ -639,7 +652,29 @@
   "BOE-A-2026-27443": "2026-12-29",
   "BOE-A-2026-27444": "2026-12-29",
   "BOE-A-2026-27445": "2026-12-29",
-  "BOE-A-2026-27446": "2026-12-29"
+  "BOE-A-2026-27446": "2026-12-29",
+  "BOE-A-2026-27548": "2026-12-30",
+  "BOE-A-2026-27549": "2026-12-30",
+  "BOE-A-2026-27550": "2026-12-30",
+  "BOE-A-2026-27551": "2026-12-30",
+  "BOE-A-2026-27552": "2026-12-30",
+  "BOE-A-2026-27553": "2026-12-30",
+  "BOE-A-2026-27555": "2026-12-30",
+  "BOE-A-2026-27556": "2026-12-30",
+  "BOE-A-2026-27557": "2026-12-30",
+  "BOE-A-2026-27558": "2026-12-30",
+  "BOE-A-2026-27559": "2026-12-30",
+  "BOE-A-2026-27560": "2026-12-30",
+  "BOE-A-2026-27562": "2026-12-30",
+  "BOE-A-2026-27565": "2026-12-30",
+  "BOE-A-2026-27568": "2026-12-30",
+  "BOE-A-2026-27569": "2026-12-30",
+  "BOE-A-2026-27570": "2026-12-30",
+  "BOE-A-2026-27571": "2026-12-30",
+  "BOE-A-2026-27572": "2026-12-30",
+  "BOE-A-2026-27573": "2026-12-30",
+  "BOE-A-2026-27574": "2026-12-30",
+  "BOE-A-2026-27575": "2026-12-30"
  },
  "boja": {
   "inicio_2026_2026-06": 120,
@@ -2932,7 +2967,7 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223518&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-12-30T00:57+00:00",
+  "fecha": "2026-12-30T15:34+00:00",
   "ok": true,
   "por_ambito": {
    "Estado (ámbito nacional)": 59,
@@ -6353,6 +6388,106 @@
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27436",
    "visto": "2026-12-30"
   },
+  "BOE-A-2026-27553": {
+   "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+   "fecha": "2026-12-30",
+   "id": "BOE-A-2026-27553",
+   "motivo": "Plazas en Madrid, ninguna en la provincia de Sevilla",
+   "tipo": "lugar",
+   "titulo": "Orden PJC/1411/2026, de 21 de diciembre, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, a los Cuerpos de Gestión Procesal y Administrativa, Tramitación Procesal y Administrativa y Auxilio Judicial de la Administración de Justicia.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27553",
+   "visto": "2026-12-30"
+  },
+  "BOE-A-2026-27555": {
+   "departamento": "MINISTERIO DE HACIENDA",
+   "fecha": "2026-12-30",
+   "id": "BOE-A-2026-27555",
+   "motivo": "Plazas en otras provincias (Madrid, Orense), ninguna en Sevilla",
+   "tipo": "lugar",
+   "titulo": "Resolución de 21 de diciembre de 2026, de la Presidencia de la Agencia Estatal de Administración Tributaria, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo de Agentes del Servicio de Vigilancia Aduanera, especialidades de Investigación y Marítima.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27555",
+   "visto": "2026-12-30"
+  },
+  "BOE-A-2026-27558": {
+   "departamento": "MINISTERIO DE HACIENDA",
+   "fecha": "2026-12-30",
+   "id": "BOE-A-2026-27558",
+   "motivo": "Plazas en otras provincias (Madrid, Orense), ninguna en Sevilla",
+   "tipo": "lugar",
+   "titulo": "Resolución de 21 de diciembre de 2026, de la Presidencia de la Agencia Estatal de Administración Tributaria, por la que se convoca proceso selectivo para ingreso, por el sistema de acceso libre, en el Cuerpo de Profesores Químicos de Laboratorio de Aduanas.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27558",
+   "visto": "2026-12-30"
+  },
+  "BOE-A-2026-27565": {
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "fecha": "2026-12-30",
+   "id": "BOE-A-2026-27565",
+   "motivo": "Plazas en otras provincias (Asturias, Cantabria, Ceuta, Illes Balears), ninguna en Sevilla",
+   "tipo": "lugar",
+   "titulo": "Resolución de 18 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para el ingreso en la Escala de Agentes Medioambientales de Organismos Autónomos del Ministerio de Medio Ambiente por el sistema general de acceso libre, promoción interna y para el cambio de régimen jurídico del personal laboral fijo incluido en el anexo II del IV Convenio Único para el personal laboral de la Administración General del Estado.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27565",
+   "visto": "2026-12-30"
+  },
+  "BOE-A-2026-27570": {
+   "departamento": "TRIBUNAL DE CUENTAS",
+   "fecha": "2026-12-30",
+   "id": "BOE-A-2026-27570",
+   "motivo": "El organismo solo tiene sede en Madrid",
+   "tipo": "madrid",
+   "titulo": "Resolución de 21 de diciembre de 2026, de la Presidencia del Tribunal de Cuentas, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo Superior de Auditores del Tribunal de Cuentas.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27570",
+   "visto": "2026-12-30"
+  },
+  "BOE-A-2026-27571": {
+   "departamento": "TRIBUNAL DE CUENTAS",
+   "fecha": "2026-12-30",
+   "id": "BOE-A-2026-27571",
+   "motivo": "El organismo solo tiene sede en Madrid",
+   "tipo": "madrid",
+   "titulo": "Resolución de 21 de diciembre de 2026, de la Presidencia del Tribunal de Cuentas, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo Superior de Letrados del Tribunal de Cuentas.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27571",
+   "visto": "2026-12-30"
+  },
+  "BOE-A-2026-27572": {
+   "departamento": "TRIBUNAL DE CUENTAS",
+   "fecha": "2026-12-30",
+   "id": "BOE-A-2026-27572",
+   "motivo": "El organismo solo tiene sede en Madrid",
+   "tipo": "madrid",
+   "titulo": "Resolución de 21 de diciembre de 2026, de la Presidencia del Tribunal de Cuentas, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo Técnico de Auditoría y Control Externo del Tribunal de Cuentas.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27572",
+   "visto": "2026-12-30"
+  },
+  "BOE-A-2026-27573": {
+   "departamento": "TRIBUNAL DE CUENTAS",
+   "fecha": "2026-12-30",
+   "id": "BOE-A-2026-27573",
+   "motivo": "Plazas en otras provincias (Ceuta, Madrid, Melilla), ninguna en Sevilla",
+   "tipo": "lugar",
+   "titulo": "Resolución de 21 de diciembre de 2026, de la Presidencia del Tribunal de Cuentas, por la que se convocan pruebas selectivas, por el sistema de concurso-oposición, para provisión de plazas de personal laboral fijo, por promoción interna, en la categoría profesional de Titulado/a Medio/a de Gestión y Servicios Comunes.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27573",
+   "visto": "2026-12-30"
+  },
+  "BOE-A-2026-27574": {
+   "departamento": "TRIBUNAL DE CUENTAS",
+   "fecha": "2026-12-30",
+   "id": "BOE-A-2026-27574",
+   "motivo": "Plazas en otras provincias (Ceuta, Madrid, Melilla), ninguna en Sevilla",
+   "tipo": "lugar",
+   "titulo": "Resolución de 21 de diciembre de 2026, de la Presidencia del Tribunal de Cuentas, por la que se convocan pruebas selectivas, por el sistema de concurso-oposición, para provisión de plazas de personal laboral fijo, por promoción interna, en la categoría profesional de Técnico/a Superior de Gestión y Servicios Comunes.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27574",
+   "visto": "2026-12-30"
+  },
+  "BOE-A-2026-27575": {
+   "departamento": "TRIBUNAL DE CUENTAS",
+   "fecha": "2026-12-30",
+   "id": "BOE-A-2026-27575",
+   "motivo": "Plazas en otras provincias (Ceuta, Madrid, Melilla), ninguna en Sevilla",
+   "tipo": "lugar",
+   "titulo": "Resolución de 21 de diciembre de 2026, de la Presidencia del Tribunal de Cuentas, por la que se convocan pruebas selectivas, por el sistema de concurso-oposición, para provisión de plazas de personal laboral fijo, por promoción interna, en la categoría profesional de Oficial de Gestión y Servicios Comunes.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27575",
+   "visto": "2026-12-30"
+  },
   "BOJA-2026-127-27": {
    "departamento": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
    "fecha": "2026-07-03",
@@ -6832,6 +6967,18 @@
   "BOE-A-2026-27444": "abierto",
   "BOE-A-2026-27445": "abierto",
   "BOE-A-2026-27446": "abierto",
+  "BOE-A-2026-27548": "abierto",
+  "BOE-A-2026-27549": "abierto",
+  "BOE-A-2026-27550": "abierto",
+  "BOE-A-2026-27551": "abierto",
+  "BOE-A-2026-27552": "abierto",
+  "BOE-A-2026-27556": "abierto",
+  "BOE-A-2026-27557": "abierto",
+  "BOE-A-2026-27559": "abierto",
+  "BOE-A-2026-27560": "abierto",
+  "BOE-A-2026-27562": "abierto",
+  "BOE-A-2026-27568": "abierto",
+  "BOE-A-2026-27569": "abierto",
   "BOJA-2026-127-35": "pendiente",
   "BOJA-2026-147-31": "pendiente",
   "BOJA-2026-192-42": "abierto",
@@ -6967,22 +7114,22 @@
  },
  "fuentes": {
   "BOE": {
-   "fecha": "2026-12-30T00:57+00:00",
-   "nuevos": 0,
+   "fecha": "2026-12-30T15:33+00:00",
+   "nuevos": 12,
    "ok": true,
-   "segundos": 3
+   "segundos": 25
   },
   "BOJA": {
-   "fecha": "2026-12-30T00:57+00:00",
-   "nuevos": 2,
+   "fecha": "2026-12-30T15:34+00:00",
+   "nuevos": 0,
    "ok": true,
-   "segundos": 14
+   "segundos": 8
   },
   "BOP": {
-   "fecha": "2026-12-30T00:57+00:00",
-   "nuevos": 2,
+   "fecha": "2026-12-30T15:34+00:00",
+   "nuevos": 1,
    "ok": true,
-   "segundos": 15
+   "segundos": 10
   }
  },
  "pag_detalles": {
