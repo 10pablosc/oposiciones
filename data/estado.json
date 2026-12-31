@@ -59,13 +59,20 @@
   "BOE-A-2026-27562": "2026-12-30T15:34+00:00",
   "BOE-A-2026-27568": "2026-12-30T15:34+00:00",
   "BOE-A-2026-27569": "2026-12-30T15:34+00:00",
+  "BOE-A-2026-27628": "2026-12-31T15:43+00:00",
+  "BOE-A-2026-27629": "2026-12-31T15:43+00:00",
+  "BOE-A-2026-27631": "2026-12-31T15:43+00:00",
+  "BOE-A-2026-27633": "2026-12-31T15:43+00:00",
+  "BOE-A-2026-27634": "2026-12-31T15:43+00:00",
+  "BOE-A-2026-27635": "2026-12-31T15:43+00:00",
+  "BOE-A-2026-27636": "2026-12-31T15:43+00:00",
+  "BOE-A-2026-27637": "2026-12-31T15:43+00:00",
   "BOJA-2026-127-35": "2026-07-03T00:00+00:00",
   "BOJA-2026-147-31": "2026-07-31T00:00+00:00",
   "BOJA-2026-192-42": "2026-10-02T00:00+00:00",
   "BOJA-2026-227-24": "2026-11-24T00:00+00:00",
   "BOJA-2026-227-25": "2026-11-24T00:00+00:00",
   "BOJA-2026-229-31": "2026-11-26T00:00+00:00",
-  "BOJA-2026-231-35": "2026-11-30T00:00+00:00",
   "BOJA-2026-232-23": "2026-12-02T05:00+00:00",
   "BOJA-2026-235-26": "2026-12-04T07:24+00:00",
   "BOJA-2026-238-23": "2026-12-11T00:39+00:00",
@@ -89,6 +96,8 @@
   "BOJA-2026-248-14": "2026-12-28T18:10+00:00",
   "BOJA-2026-250-19": "2026-12-30T00:57+00:00",
   "BOJA-2026-250-20": "2026-12-30T00:57+00:00",
+  "BOJA-2026-251-30": "2026-12-31T15:43+00:00",
+  "BOJA-2026-251-31": "2026-12-31T15:43+00:00",
   "BOP-SE-2026-062006": "2026-03-31T00:00+00:00",
   "BOP-SE-2026-072017": "2026-04-16T00:00+00:00",
   "BOP-SE-2026-079001": "2026-04-27T00:00+00:00",
@@ -110,7 +119,6 @@
   "BOP-SE-2026-176010": "2026-09-10T00:00+00:00",
   "BOP-SE-2026-184023": "2026-09-22T00:00+00:00",
   "BOP-SE-2026-194035": "2026-10-06T00:00+00:00",
-  "BOP-SE-2026-203012": "2026-10-20T00:00+00:00",
   "BOP-SE-2026-203031": "2026-10-20T00:00+00:00",
   "BOP-SE-2026-203032": "2026-10-20T00:00+00:00",
   "BOP-SE-2026-206004": "2026-10-23T00:00+00:00",
@@ -149,13 +157,6 @@
   "BOP-SE-2026-239012": "2026-12-15T04:02+00:00",
   "BOP-SE-2026-239013": "2026-12-15T04:02+00:00",
   "BOP-SE-2026-240001": "2026-12-15T04:02+00:00",
-  "BOP-SE-2026-240016": "2026-12-15T04:02+00:00",
-  "BOP-SE-2026-240017": "2026-12-15T04:02+00:00",
-  "BOP-SE-2026-240018": "2026-12-15T04:02+00:00",
-  "BOP-SE-2026-240019": "2026-12-15T04:02+00:00",
-  "BOP-SE-2026-240020": "2026-12-15T04:02+00:00",
-  "BOP-SE-2026-240021": "2026-12-15T04:02+00:00",
-  "BOP-SE-2026-240022": "2026-12-15T04:02+00:00",
   "BOP-SE-2026-241009": "2026-12-16T18:22+00:00",
   "BOP-SE-2026-241015": "2026-12-16T18:22+00:00",
   "BOP-SE-2026-242007": "2026-12-17T01:02+00:00",
@@ -190,7 +191,13 @@
   "BOP-SE-2026-248027": "2026-12-28T18:10+00:00",
   "BOP-SE-2026-249007": "2026-12-29T02:36+00:00",
   "BOP-SE-2026-249030": "2026-12-29T02:36+00:00",
-  "BOP-SE-2026-250004": "2026-12-30T00:57+00:00"
+  "BOP-SE-2026-250004": "2026-12-30T00:57+00:00",
+  "BOP-SE-2026-251013": "2026-12-31T15:43+00:00",
+  "BOP-SE-2026-251020": "2026-12-31T15:43+00:00",
+  "BOP-SE-2026-251021": "2026-12-31T15:43+00:00",
+  "BOP-SE-2026-251022": "2026-12-31T15:43+00:00",
+  "BOP-SE-2026-251023": "2026-12-31T15:43+00:00",
+  "BOP-SE-2026-251024": "2026-12-31T15:43+00:00"
  },
  "altas_iniciadas": true,
  "aperturas": {
@@ -244,7 +251,6 @@
  },
  "boe": {
   "procesados": [
-   "2025-12-30",
    "2025-12-31",
    "2026-01-01",
    "2026-01-02",
@@ -609,7 +615,8 @@
    "2026-12-27",
    "2026-12-28",
    "2026-12-29",
-   "2026-12-30"
+   "2026-12-30",
+   "2026-12-31"
   ]
  },
  "boe_scan": 2,
@@ -674,7 +681,21 @@
   "BOE-A-2026-27572": "2026-12-30",
   "BOE-A-2026-27573": "2026-12-30",
   "BOE-A-2026-27574": "2026-12-30",
-  "BOE-A-2026-27575": "2026-12-30"
+  "BOE-A-2026-27575": "2026-12-30",
+  "BOE-A-2026-27627": "2026-12-31",
+  "BOE-A-2026-27628": "2026-12-31",
+  "BOE-A-2026-27629": "2026-12-31",
+  "BOE-A-2026-27630": "2026-12-31",
+  "BOE-A-2026-27631": "2026-12-31",
+  "BOE-A-2026-27632": "2026-12-31",
+  "BOE-A-2026-27633": "2026-12-31",
+  "BOE-A-2026-27634": "2026-12-31",
+  "BOE-A-2026-27635": "2026-12-31",
+  "BOE-A-2026-27636": "2026-12-31",
+  "BOE-A-2026-27637": "2026-12-31",
+  "BOE-A-2026-27639": "2026-12-31",
+  "BOE-A-2026-27640": "2026-12-31",
+  "BOE-A-2026-27641": "2026-12-31"
  },
  "boja": {
   "inicio_2026_2026-06": 120,
@@ -826,11 +847,12 @@
   "https://www.juntadeandalucia.es/boja/2026/248/13": "2026-12-28",
   "https://www.juntadeandalucia.es/boja/2026/248/14": "2026-12-28",
   "https://www.juntadeandalucia.es/boja/2026/250/19": "2026-12-30",
-  "https://www.juntadeandalucia.es/boja/2026/250/20": "2026-12-30"
+  "https://www.juntadeandalucia.es/boja/2026/250/20": "2026-12-30",
+  "https://www.juntadeandalucia.es/boja/2026/251/30": "2026-12-31",
+  "https://www.juntadeandalucia.es/boja/2026/251/31": "2026-12-31"
  },
  "bop": {
   "procesados": [
-   "2025-12-30",
    "2025-12-31",
    "2026-01-01",
    "2026-01-02",
@@ -1195,31 +1217,11 @@
    "2026-12-27",
    "2026-12-28",
    "2026-12-29",
-   "2026-12-30"
+   "2026-12-30",
+   "2026-12-31"
   ]
  },
  "bop_descartes": {
-  "BOP-SE-2026-231006": {
-   "anunciante": "Castilleja de la Cuesta",
-   "fecha": "2026-11-30",
-   "motivo": "No es una convocatoria con plazo de solicitud",
-   "titulo": "Aprobación de la masa salarial del personal laboral para 2027",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Aprobacion-de-la-masa-salarial-del-personal-laboral-para-2027/"
-  },
-  "BOP-SE-2026-231009": {
-   "anunciante": "Coria del Rio",
-   "fecha": "2026-11-30",
-   "motivo": "Nombramiento o contratación de las personas aprobadas",
-   "titulo": "Nombramiento de funcionaria de carrera en la categoría de Arquitecto Superior",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-funcionaria-de-carrera-en-la-categoria-de-Arquitecto-Superior-00003/"
-  },
-  "BOP-SE-2026-231011": {
-   "anunciante": "Ecija",
-   "fecha": "2026-11-30",
-   "motivo": "Nombramiento o contratación de las personas aprobadas",
-   "titulo": "Nombramiento de funcionaria de carrera en la categoría de Técnico de Administración Especial Asesor Jurídico (Centro de Información a la Mujer)",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-funcionaria-de-carrera-en-la-categoria-de-Tecnico-de-Administracion-Especial-Asesor-Juridico-Centro-de-Informacion-a-la-Mujer/"
-  },
   "BOP-SE-2026-232001": {
    "anunciante": "Área del Empleado Público",
    "fecha": "2026-12-01",
@@ -1912,6 +1914,48 @@
    "motivo": "No es una convocatoria con plazo de solicitud",
    "titulo": "Anuncio de concurso público para la enajenación, a cuerpo cierto, de una parcela municipal, de carácter patrimonial e integrante del patrimonio público de suelo, consignada como RP4 del plan parcial del sector SUS1",
    "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Anuncio-de-concurso-publico-para-la-enajenacion-a-cuerpo-cierto-de-una-parcela-municipal-de-caracter-patrimonial-e-integrante-del-patrimonio-publico-de-suelo-consignada-como-RP4-del-plan-parcial-d/"
+  },
+  "BOP-SE-2026-251001": {
+   "anunciante": "Área del Empleado Público",
+   "fecha": "2026-12-31",
+   "motivo": "Lista de admitidos, excluidos o aprobados",
+   "titulo": "Determinación de la aplicación de la relación de personas funcionarias de carrera designadas para ejercer las funciones de secretaría a la totalidad de los procesos selectivos y de provisión vigentes",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Determinacion-de-la-aplicacion-de-la-relacion-de-personas-funcionarias-de-carrera-designadas-para-ejercer-las-funciones-de-secretaria-a-la-totalidad-de-los-procesos-selectivos-y-de-provision-vigentes/"
+  },
+  "BOP-SE-2026-251007": {
+   "anunciante": "La Algaba",
+   "fecha": "2026-12-31",
+   "motivo": "Lista de admitidos, excluidos o aprobados",
+   "titulo": "Lista definitiva de calificaciones y nombramiento de funcionario en prácticas de las personas que se citan en la categoría de Policía Local",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Lista-definitiva-de-calificaciones-y-nombramiento-de-funcionario-en-practicas-de-las-personas-que-se-citan-en-la-categoria-de-Policia-Local/"
+  },
+  "BOP-SE-2026-251008": {
+   "anunciante": "Desarrollo Económico y Social de Arahal S.L.",
+   "fecha": "2026-12-31",
+   "motivo": "Oferta de empleo público (todavía no es la convocatoria)",
+   "titulo": "Oferta de empleo público 2026",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Oferta-de-empleo-publico-2026-00072/"
+  },
+  "BOP-SE-2026-251018": {
+   "anunciante": "Lebrija",
+   "fecha": "2026-12-31",
+   "motivo": "Oferta de empleo público (todavía no es la convocatoria)",
+   "titulo": "Oferta de empleo público 2026",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Oferta-de-empleo-publico-2026-00071/"
+  },
+  "BOP-SE-2026-251019": {
+   "anunciante": "Mairena del Aljarafe",
+   "fecha": "2026-12-31",
+   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
+   "titulo": "Bases de la convocatoria para la provisión, por libre designación, del puesto de Jefe de la Policía Local",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-provision-por-libre-designacion-del-puesto-de-Jefe-de-la-Policia-Local-00001/"
+  },
+  "BOP-SE-2026-251025": {
+   "anunciante": "Marchena",
+   "fecha": "2026-12-31",
+   "motivo": "Nombramiento o contratación de las personas aprobadas",
+   "titulo": "Nombramiento de funcionario en prácticas de las personas que se citan en la categoría de Policía Local",
+   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Nombramiento-de-funcionario-en-practicas-de-las-personas-que-se-citan-en-la-categoria-de-Policia-Local/"
   }
  },
  "bop_descartes_v": 3,
@@ -1935,1019 +1979,17 @@
   "BOP-SE-2026-248027": "2026-12-28",
   "BOP-SE-2026-249007": "2026-12-29",
   "BOP-SE-2026-249030": "2026-12-29",
-  "BOP-SE-2026-250004": "2026-12-30"
+  "BOP-SE-2026-250004": "2026-12-30",
+  "BOP-SE-2026-251013": "2026-12-31",
+  "BOP-SE-2026-251020": "2026-12-31",
+  "BOP-SE-2026-251021": "2026-12-31",
+  "BOP-SE-2026-251022": "2026-12-31",
+  "BOP-SE-2026-251023": "2026-12-31",
+  "BOP-SE-2026-251024": "2026-12-31"
  },
  "comprobacion": {
-  "coinciden": 3,
+  "coinciden": 2,
   "excluidas": [
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25210",
-    "coincide_con": null,
-    "denominacion": "AUXILIAR DE FUNCIÓN ADMINISTRATIVA",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "17 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-25210",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25210"
-    },
-    "ref": "223549",
-    "titulacion": "TÉCNICO/A EN FORMACIÓN PROFESIONAL GRADO MEDIO, O GRADUADO EN EDUCACIÓN SECUNDARIA OBLIGATORIA, O EQUIVALENTE.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223549&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
-    "coincide_con": null,
-    "denominacion": "AUXILIAR DE FUNCIÓN ADMINISTRATIVA",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "19 plazas",
-    "publicada": {
-     "texto": "BOE-A-2025-26886",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26886"
-    },
-    "ref": "223538",
-    "titulacion": "TÉCNICO/A EN FORMACIÓN PROFESIONAL GRADO MEDIO, O GRADUADO EN EDUCACIÓN SECUNDARIA OBLIGATORIA, O EQUIVALENTE.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223538&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
-    "coincide_con": null,
-    "denominacion": "CALEFACTOR",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "2 plazas",
-    "publicada": {
-     "texto": "BOE-A-2025-26886",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26886"
-    },
-    "ref": "223534",
-    "titulacion": "TÉCNICO/A EN FORMACIÓN PROFESIONAL GRADO MEDIO, O GRADUADO EN EDUCACIÓN SECUNDARIA OBLIGATORIA, O EQUIVALENTE",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223534&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
-    "coincide_con": null,
-    "denominacion": "CARPINTERO/A",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "BOE-A-2025-26886",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26886"
-    },
-    "ref": "223535",
-    "titulacion": "TÉCNICO/A EN FORMACIÓN PROFESIONAL GRADO MEDIO, O GRADUADO EN EDUCACIÓN SECUNDARIA OBLIGATORIA, O EQUIVALENTE.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223535&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
-    "coincide_con": null,
-    "denominacion": "CELADOR",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "106 plazas",
-    "publicada": {
-     "texto": "BOE-A-2025-26886",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26886"
-    },
-    "ref": "223543",
-    "titulacion": "CERTIFICADO DE ESCOLARIDAD O EQUIVALENTE.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223543&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
-    "coincide_con": null,
-    "denominacion": "COCINERO",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "4 plazas",
-    "publicada": {
-     "texto": "BOE-A-2025-26886",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26886"
-    },
-    "ref": "223527",
-    "titulacion": "Técnico/a en Formación Profesional Grado Superior, o Bachiller, o equivalente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223527&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
-    "coincide_con": null,
-    "denominacion": "CONTROLADOR/A DE SUMINISTROS",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "2 plazas",
-    "publicada": {
-     "texto": "BOE-A-2025-26886",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26886"
-    },
-    "ref": "223528",
-    "titulacion": "Técnico/a en Formación Profesional Grado Superior, o Bachiller, o equivalente.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223528&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25207",
-    "coincide_con": null,
-    "denominacion": "DIETISTA Y NUTRICIONISTA",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "2 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-25207",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25207"
-    },
-    "ref": "223517",
-    "titulacion": "Diplomado Universitario o Grado en Dietista-Nutricionista.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223517&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
-    "coincide_con": null,
-    "denominacion": "ELECTRICISTA",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "2 plazas",
-    "publicada": {
-     "texto": "BOE-A-2025-26886",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26886"
-    },
-    "ref": "223536",
-    "titulacion": "TÉCNICO/A EN FORMACIÓN PROFESIONAL GRADO MEDIO, O GRADUADO EN EDUCACIÓN SECUNDARIA OBLIGATORIA, O EQUIVALENTE.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223536&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25212",
-    "coincide_con": null,
-    "denominacion": "ENFERMERA/O ESPECIALIDAD MATRONA",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "BOE-A-2026-25212",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25212"
-    },
-    "ref": "223559",
-    "titulacion": "Diplomado Universitario o Grado en Enfermería o equivalente, junto al título correspondiente de especialización en Obstetricia y Ginecología (Matrona)",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223559&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25207",
-    "coincide_con": null,
-    "denominacion": "ENFERMERA/O ESPECIALIDAD MATRONA",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "2 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-25207",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25207"
-    },
-    "ref": "223516",
-    "titulacion": "Diplomado Universitario o Grado en Enfermería o equivalente, junto al título de especialización en Obstetricia y Ginecología (Matrona)",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223516&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25212",
-    "coincide_con": null,
-    "denominacion": "ENFERMERO ESPECIALISTA",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "2 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-25212",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25212"
-    },
-    "ref": "223560",
-    "titulacion": "Diplomado Universitario o Grado en Enfermería o equivalente, junto al título correspondiente de especialización en Enfermería Pediátrica",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223560&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25212",
-    "coincide_con": null,
-    "denominacion": "ENFERMERO/A",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "BOE-A-2026-25212",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25212"
-    },
-    "ref": "223558",
-    "titulacion": "Diplomado Universitario o Grado en Enfermería o equivalente para la categoría de Enfermero/a",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223558&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25207",
-    "coincide_con": null,
-    "denominacion": "ENFERMERO/A",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "69 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-25207",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25207"
-    },
-    "ref": "223515",
-    "titulacion": "Diplomado Universitario o Grado en Enfermería o equivalente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223515&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25212",
-    "coincide_con": null,
-    "denominacion": "ENFERMERO/A ESPECIALISTA DEL TRABAJO",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "BOE-A-2026-25212",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25212"
-    },
-    "ref": "223561",
-    "titulacion": "Diplomado Universitario o Grado en Enfermería o equivalente, junto al título correspondiente de especialización en Enfermería del Trabajo",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223561&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25212",
-    "coincide_con": null,
-    "denominacion": "ENFERMERÍA DE SALUD MENTAL",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "BOE-A-2026-25212",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25212"
-    },
-    "ref": "223562",
-    "titulacion": "Diplomado Universitario o Grado en Enfermería o equivalente, junto al título correspondiente de especialización en Enfermería de Salud Mental",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223562&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25212",
-    "coincide_con": null,
-    "denominacion": "FISIOTERAPEUTA",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "BOE-A-2026-25212",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25212"
-    },
-    "ref": "223563",
-    "titulacion": "Diplomado Universitario o Grado en Fisioterapia, o equivalente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223563&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
-    "coincide_con": null,
-    "denominacion": "FONTANERO/A",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "2 plazas",
-    "publicada": {
-     "texto": "BOE-A-2025-26886",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26886"
-    },
-    "ref": "223537",
-    "titulacion": "TÉCNICO/A EN FORMACIÓN PROFESIONAL GRADO MEDIO, O GRADUADO EN EDUCACIÓN SECUNDARIA OBLIGATORIA, O EQUIVALENTE.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223537&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25210",
-    "coincide_con": null,
-    "denominacion": "LAVANDERO/A",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "17 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-25210",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25210"
-    },
-    "ref": "223551",
-    "titulacion": "Certificado de Escolaridad o Equivalente.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223551&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
-    "coincide_con": null,
-    "denominacion": "LAVANDERO/A",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "14 plazas",
-    "publicada": {
-     "texto": "BOE-A-2025-26886",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26886"
-    },
-    "ref": "223544",
-    "titulacion": "CERTIFICADO DE ESCOLARIDAD O EQUIVALENTE.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223544&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25210",
-    "coincide_con": null,
-    "denominacion": "LIMPIADOR/A",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "14 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-25210",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25210"
-    },
-    "ref": "223552",
-    "titulacion": "Certificado de Escolaridad o Equivalente.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223552&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
-    "coincide_con": null,
-    "denominacion": "LIMPIADOR/A",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "10 plazas",
-    "publicada": {
-     "texto": "BOE-A-2025-26886",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26886"
-    },
-    "ref": "223545",
-    "titulacion": "CERTIFICADO DE ESCOLARIDAD O EQUIVALENTE.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223545&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25212",
-    "coincide_con": null,
-    "denominacion": "LOGOPEDA",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "BOE-A-2026-25212",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25212"
-    },
-    "ref": "223564",
-    "titulacion": "Diplomado Universitario o Grado en Logopedia, o equivalente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223564&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25207",
-    "coincide_con": null,
-    "denominacion": "LOGOPEDA",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "2 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-25207",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25207"
-    },
-    "ref": "223519",
-    "titulacion": "Diplomado Universitario o Grado en Logopedia, o equivalente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223519&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25210",
-    "coincide_con": null,
-    "denominacion": "PEÓN",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "22 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-25210",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25210"
-    },
-    "ref": "223554",
-    "titulacion": "Certificado de Escolaridad o Equivalente.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223554&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
-    "coincide_con": null,
-    "denominacion": "PEÓN",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "11 plazas",
-    "publicada": {
-     "texto": "BOE-A-2025-26886",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26886"
-    },
-    "ref": "223546",
-    "titulacion": "CERTIFICADO DE ESCOLARIDAD O EQUIVALENTE.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223546&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25210",
-    "coincide_con": null,
-    "denominacion": "PINCHE",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "12 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-25210",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25210"
-    },
-    "ref": "223555",
-    "titulacion": "Certificado de Escolaridad o Equivalente.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223555&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
-    "coincide_con": null,
-    "denominacion": "PINCHE",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "18 plazas",
-    "publicada": {
-     "texto": "BOE-A-2025-26886",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26886"
-    },
-    "ref": "223547",
-    "titulacion": "CERTIFICADO DE ESCOLARIDAD O EQUIVALENTE.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223547&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
-    "coincide_con": null,
-    "denominacion": "PINTOR/A",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "BOE-A-2025-26886",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26886"
-    },
-    "ref": "223539",
-    "titulacion": "TÉCNICO/A EN FORMACIÓN PROFESIONAL GRADO MEDIO, O GRADUADO EN EDUCACIÓN SECUNDARIA OBLIGATORIA, O EQUIVALENTE.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223539&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25210",
-    "coincide_con": null,
-    "denominacion": "PLANCHADOR/A",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "17 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-25210",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25210"
-    },
-    "ref": "223553",
-    "titulacion": "Certificado de Escolaridad o Equivalente.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223553&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
-    "coincide_con": null,
-    "denominacion": "PLANCHADOR/A",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "11 plazas",
-    "publicada": {
-     "texto": "BOE-A-2025-26886",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26886"
-    },
-    "ref": "223548",
-    "titulacion": "CERTIFICADO DE ESCOLARIDAD O EQUIVALENTE.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223548&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25212",
-    "coincide_con": null,
-    "denominacion": "PODÓLOGO",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "BOE-A-2026-25212",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25212"
-    },
-    "ref": "223565",
-    "titulacion": "Diplomado Universitario o Grado en Podología, o equivalente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223565&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25207",
-    "coincide_con": null,
-    "denominacion": "PODÓLOGO",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "BOE-A-2026-25207",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25207"
-    },
-    "ref": "223520",
-    "titulacion": "Diplomado Universitario o Grado en Podología, o equivalente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223520&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25210",
-    "coincide_con": null,
-    "denominacion": "TECNICO/A AUXILIAR DE SISTEMAS Y TECNOLOGÍAS DE LA INFORMACIÓN",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "5 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-25210",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25210"
-    },
-    "ref": "223550",
-    "titulacion": "Técnico/a en Formación Profesional de Grado Medio, o Graduado en Educación Secundaria Obligatoria, o equivalente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223550&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
-    "coincide_con": null,
-    "denominacion": "TECNICO/A AUXILIAR DE SISTEMAS Y TECNOLOGÍAS DE LA INFORMACIÓN",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "4 plazas",
-    "publicada": {
-     "texto": "BOE-A-2025-26886",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26886"
-    },
-    "ref": "223540",
-    "titulacion": "TÉCNICO/A EN FORMACIÓN PROFESIONAL GRADO MEDIO, O GRADUADO EN EDUCACIÓN SECUNDARIA OBLIGATORIA, O EQUIVALENTE.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223540&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
-    "coincide_con": null,
-    "denominacion": "TELEFONISTA",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "2 plazas",
-    "publicada": {
-     "texto": "BOE-A-2025-26886",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26886"
-    },
-    "ref": "223542",
-    "titulacion": "TÉCNICO/A EN FORMACIÓN PROFESIONAL GRADO MEDIO, O GRADUADO EN EDUCACIÓN SECUNDARIA OBLIGATORIA, O EQUIVALENTE.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223542&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25207",
-    "coincide_con": null,
-    "denominacion": "TERAPEUTA OCUPACIONAL",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "6 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-25207",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25207"
-    },
-    "ref": "223521",
-    "titulacion": "Diplomado Universitario o Grado en Terapia Ocupacional, o equivalente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223521&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25207",
-    "coincide_con": null,
-    "denominacion": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD - Especialidad: ANATOMIA PATOLOGICA. 3 ANESTESIOLOGIA Y REANIMACION. 1 APARATO DIGESTIVO. 4 CARDIOLOGIA. 4 CIRUGIA GENERAL Y DEL APARATO DIGESTIVO. 5 CIRUGIA ORAL Y MAXILOFACIAL. 1 CIRUGIA ORTOPEDICA Y TRAUMATOLOGIA. 3 DERMATOLOGIA MEDICO QUIRURGICA Y VENEREOLOGIA. 1 ENDOCRINOLOGIA Y NUTRICION. 4 FARMACIA HOSPITALARIA. 2 FARMACOLOGIA CLINICA. 2 GERIATRIA. 1 HEMATOLOGIA Y HEMOTERAPIA. 2 MEDICINA DE URGENCIAS Y EMERGENCIAS. 4 MEDICINA FAMILIAR Y COMUNITARIA. 2 MEDICINA FISICA Y REHABILITACION. 3 MEDICINA INTENSIVA. 3 MEDICINA INTERNA. 8 MEDICINA NUCLEAR. 1 MEDICINA PREVENTIVA Y SALUD PÚBLICA. 1 MICROBIOLOGIA Y PARASITOLOGIA. 2 NEFROLOGIA. 1 NEUMOLOGIA. 3 NEUROCIRUGIA. 2 NEUROFISIOLOGIA CLINICA. 1 NEUROLOGIA. 2 OBSTETRICIA Y GINECOLOGIA. 3 OFTALMOLOGIA. 2 ONCOLOGIA MEDICA. 2 ONCOLOGIA RADIOTERAPICA. 3 OTORRINOLARINGOLOGIA. 3 PEDIATRIA Y SUS AREAS ESPECIFICAS. 1 PSICOLOGIA CLINICA. 2 PSIQUIATRIA. 2 RADIODIAGNOSTICO. 3 RADIOFISICA HOSPITALARIA. 1 UROLOGIA. 2",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "90 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-25207",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25207"
-    },
-    "ref": "223510",
-    "titulacion": "Facultativo/a Especialista o equivalente, de la especialidad a la que se presente en la categoría de Titulado/a Especialista en Ciencias de la Salud",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223510&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25207",
-    "coincide_con": null,
-    "denominacion": "TITULADO SANITARIO - Especialidades: Médico de admisión y documentación clínica. 3 Odontología. 1",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "4 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-25207",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25207"
-    },
-    "ref": "223513",
-    "titulacion": "Facultativo/a Especialista o equivalente, de la especialidad a la que se presente en la categoría de Titulado/a Especialista en Ciencias de la Salud",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223513&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25211",
-    "coincide_con": null,
-    "denominacion": "TITULADO/A ADMINISTRATIVO/A DE ADMINISTRACIÓN SANITARIA",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en Santa Cruz de Tenerife, ninguna en la provincia de Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "39 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-25211",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25211"
-    },
-    "ref": "223557",
-    "titulacion": "Técnico/a en Formación Profesional de Grado Superior, o Bachiller o equivalente.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223557&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
-    "coincide_con": null,
-    "denominacion": "TITULADO/A ADMINISTRATIVO/A DE ADMINISTRACIÓN SANITARIA",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "29 plazas",
-    "publicada": {
-     "texto": "BOE-A-2025-26886",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26886"
-    },
-    "ref": "223533",
-    "titulacion": "Técnico/a en Formación Profesional Grado Superior, o Bachiller, o equivalente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223533&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25211",
-    "coincide_con": null,
-    "denominacion": "TRABAJADOR SOCIAL",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en Santa Cruz de Tenerife, ninguna en la provincia de Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "BOE-A-2026-25211",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25211"
-    },
-    "ref": "223556",
-    "titulacion": "Diplomado/a Universitario en Trabajo Social, Grado en Trabajo Social o equivalente en Trabajo Social.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223556&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
-    "coincide_con": null,
-    "denominacion": "TÉCNICO EN ALOJAMIENTO",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "BOE-A-2025-26886",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26886"
-    },
-    "ref": "223541",
-    "titulacion": "TÉCNICO/A EN FORMACIÓN PROFESIONAL GRADO MEDIO, O GRADUADO EN EDUCACIÓN SECUNDARIA OBLIGATORIA, O EQUIVALENTE.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223541&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
-    "coincide_con": null,
-    "denominacion": "TÉCNICO ESPECIALISTA DE SISTEMAS Y TECNOLOGÍAS DE LA INFORMACIÓN",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "2 plazas",
-    "publicada": {
-     "texto": "BOE-A-2025-26886",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26886"
-    },
-    "ref": "223529",
-    "titulacion": "Técnico/a en Formación Profesional Grado Superior, o Bachiller, o equivalente.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223529&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25213",
-    "coincide_con": null,
-    "denominacion": "TÉCNICO MEDIO SANITARIO - Cuidados auxiliares de enfermería.",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "164 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-25213",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25213"
-    },
-    "ref": "223568",
-    "titulacion": "Técnico de Grado Medio en Cuidados Auxiliares de Enfermería o titulación equivalente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223568&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25212",
-    "coincide_con": null,
-    "denominacion": "TÉCNICO MEDIO SANITARIO - Cuidados auxiliares de enfermería.",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "24 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-25212",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25212"
-    },
-    "ref": "223566",
-    "titulacion": "Técnico de Grado Medio en Cuidados Auxiliares de Enfermería o titulación equivalente.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223566&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25213",
-    "coincide_con": null,
-    "denominacion": "TÉCNICO MEDIO SANITARIO - Farmacia.",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "6 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-25213",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25213"
-    },
-    "ref": "223569",
-    "titulacion": "Técnico de Grado Medio en Farmacia y Parafarmacia o equivalente.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223569&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25207",
-    "coincide_con": null,
-    "denominacion": "TÉCNICO/A DE SALUD PÚBLICA",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "7 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-25207",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25207"
-    },
-    "ref": "223512",
-    "titulacion": "Facultativo/a Especialista o equivalente, de la especialidad a la que se presente en la categoría de Titulado/a Especialista en Ciencias de la Salud",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223512&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
-    "coincide_con": null,
-    "denominacion": "TÉCNICO/A SUPERIOR - De oficios",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "BOE-A-2025-26886",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26886"
-    },
-    "ref": "223530",
-    "titulacion": "Técnico/a en Formación Profesional Grado Superior, o Bachiller, o equivalente.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223530&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
-    "coincide_con": null,
-    "denominacion": "TÉCNICO/A SUPERIOR - De oficios (Electricista)",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "4 plazas",
-    "publicada": {
-     "texto": "BOE-A-2025-26886",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26886"
-    },
-    "ref": "223531",
-    "titulacion": "Técnico/a en Formación Profesional Grado Superior, o Bachiller, o equivalente.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223531&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
-    "coincide_con": null,
-    "denominacion": "TÉCNICO/A SUPERIOR - De oficios (Técnico/a Instalación Climatización.)",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "4 plazas",
-    "publicada": {
-     "texto": "BOE-A-2025-26886",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26886"
-    },
-    "ref": "223532",
-    "titulacion": "Técnico/a en Formación Profesional Grado Superior, o Bachiller, o equivalente.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223532&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25213",
-    "coincide_con": null,
-    "denominacion": "TÉCNICO/A SUPERIOR - Especialidades: Anatomía patológica y citodiagnóstico. 3 Dietética y nutrición. 4 Documentación y administración sanitaria. 2 Laboratorio de diagnostico clínico y biomédico. 14 Imagen para el diagnóstico y medicina nuclear. 15 Radioterapia y dosimetría. 2",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "40 plazas",
-    "publicada": {
-     "texto": "BOE-A-2026-25213",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25213"
-    },
-    "ref": "223567",
-    "titulacion": "Formación Profesional de Grado Superior o equivalente de la especialidad a la que se opta correspondiente a la categoría de Técnico/a Superior",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223567&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
-    "coincide_con": null,
-    "denominacion": "TÉCNICO/A TITULADO/A MEDIO",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "BOE-A-2025-26886",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26886"
-    },
-    "ref": "223525",
-    "titulacion": "Diplomado/a Universitario, Grado o equivalente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223525&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
-    "coincide_con": null,
-    "denominacion": "TÉCNICO/A TITULADO/A MEDIO - INFORMÁTICA",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "1 plaza",
-    "publicada": {
-     "texto": "BOE-A-2025-26886",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26886"
-    },
-    "ref": "223522",
-    "titulacion": "DIPLOMADO/A UNIVERSITARIO, GRADO O EQUIVALENTE",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223522&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
-    "coincide_con": null,
-    "denominacion": "TÉCNICO/A TITULADO/A MEDIO - Prevención RR.LL. Nivel Superior.",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "4 plazas",
-    "publicada": {
-     "texto": "BOE-A-2025-26886",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26886"
-    },
-    "ref": "223524",
-    "titulacion": "Diplomado/a Universitario, Grado o equivalente, con titulación requerida para el desempeño de las funciones de nivel superior de acuerdo con lo previsto en el Real Decreto 39/1997.",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223524&selectorServicio=bolsa_empleo"
-   },
-   {
-    "ambito": "Estado (ámbito nacional)",
-    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
-    "coincide_con": null,
-    "denominacion": "TÉCNICO/A TITULADO/A MEDIO - Trabajador/a Social.",
-    "fin": "30/12/2026",
-    "motivo": "Plazas en otras provincias (Madrid, Zaragoza), ninguna en Sevilla",
-    "organo": "Ministerio de Defensa",
-    "plazas": "2 plazas",
-    "publicada": {
-     "texto": "BOE-A-2025-26886",
-     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26886"
-    },
-    "ref": "223526",
-    "titulacion": "Diplomado/a Universitario, Grado o equivalente",
-    "ubicacion": "NACIONAL",
-    "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223526&selectorServicio=bolsa_empleo"
-   },
    {
     "ambito": "Estado (ámbito nacional)",
     "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25207",
@@ -2967,15 +2009,15 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223518&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-12-30T21:39+00:00",
+  "fecha": "2026-12-31T15:43+00:00",
   "ok": true,
   "por_ambito": {
-   "Estado (ámbito nacional)": 59,
+   "Estado (ámbito nacional)": 3,
    "Junta de Andalucía (ámbito autonómico)": 0,
-   "Provincia de Sevilla (ámbito local)": 1
+   "Provincia de Sevilla (ámbito local)": 0
   },
   "posibles_omisiones": [],
-  "total": 60
+  "total": 3
  },
  "descartes": {
   "BOE-A-2025-26886": {
@@ -2987,94 +2029,6 @@
    "titulo": "Resolución 430/38551/2025, de 9 de diciembre, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, a la condición de personal estatutario fijo en plazas de la categoría de Ingeniero/a Superior, Técnico/a Titulado Superior, Ingeniero/a Técnico, Técnico/a Titulado Medio, Cocinero/a, Delineante, Técnico/a Especialista de Sistemas y Tecnologías de la Información, Técnico/a Nivel Intermedio Prevención Riesgos Laborales, Técnico/a Superior Oficios y Titulado/a Administrativo Administración Sanitaria, en la Red Sanitaria Militar.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
    "visto": "2026-12-02"
-  },
-  "BOE-A-2026-18371": {
-   "departamento": "CONSEJO GENERAL DEL PODER JUDICIAL",
-   "fecha": "2026-09-01",
-   "id": "BOE-A-2026-18371",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Acuerdo de 28 de julio de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se convoca concurso para la provisión de puesto de trabajo en la Escuela Judicial.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18371"
-  },
-  "BOE-A-2026-18372": {
-   "departamento": "CONSEJO GENERAL DEL PODER JUDICIAL",
-   "fecha": "2026-09-01",
-   "id": "BOE-A-2026-18372",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Acuerdo de 28 de julio de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se convoca concurso para la provisión de puesto de trabajo en la Escuela Judicial.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18372"
-  },
-  "BOE-A-2026-18373": {
-   "departamento": "CONSEJO GENERAL DEL PODER JUDICIAL",
-   "fecha": "2026-09-01",
-   "id": "BOE-A-2026-18373",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Acuerdo de 28 de julio de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se convoca concurso para la provisión de puesto de trabajo en el Servicio de Formación Continua en la Escuela Judicial.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18373"
-  },
-  "BOE-A-2026-18375": {
-   "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
-   "fecha": "2026-09-01",
-   "id": "BOE-A-2026-18375",
-   "motivo": "Plazas en otras provincias (Illes Balears, Madrid), ninguna en Sevilla",
-   "titulo": "Orden PJC/908/2026, de 25 de agosto, por la que se convocan para su provisión destinos vacantes en la Carrera Fiscal.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18375"
-  },
-  "BOE-A-2026-18376": {
-   "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
-   "fecha": "2026-09-01",
-   "id": "BOE-A-2026-18376",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Resolución de 24 de agosto de 2026, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18376"
-  },
-  "BOE-A-2026-18378": {
-   "departamento": "MINISTERIO DE HACIENDA",
-   "fecha": "2026-09-01",
-   "id": "BOE-A-2026-18378",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Resolución de 30 de julio de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18378"
-  },
-  "BOE-A-2026-18379": {
-   "departamento": "MINISTERIO DE HACIENDA",
-   "fecha": "2026-09-01",
-   "id": "BOE-A-2026-18379",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Resolución de 21 de agosto de 2026, de la Presidencia de la Agencia Estatal de Administración Tributaria, por la que se convoca la provisión de puestos de trabajo por el sistema de libre designación.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18379"
-  },
-  "BOE-A-2026-18380": {
-   "departamento": "MINISTERIO DE HACIENDA",
-   "fecha": "2026-09-01",
-   "id": "BOE-A-2026-18380",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Resolución de 25 de agosto de 2026, de la Subsecretaría, por la que se convoca la provisión de puestos de trabajo por el sistema de libre designación.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18380"
-  },
-  "BOE-A-2026-18382": {
-   "departamento": "MINISTERIO DEL INTERIOR",
-   "fecha": "2026-09-01",
-   "id": "BOE-A-2026-18382",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Resolución de 21 de agosto de 2026, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo en la Dirección General de la Guardia Civil.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18382"
-  },
-  "BOE-A-2026-18383": {
-   "departamento": "MINISTERIO DEL INTERIOR",
-   "fecha": "2026-09-01",
-   "id": "BOE-A-2026-18383",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Resolución de 21 de agosto de 2026, de la Subsecretaría, por la que se convoca concurso general para la provisión de puestos de trabajo en la Dirección General de la Guardia Civil.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18383"
-  },
-  "BOE-A-2026-18386": {
-   "departamento": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
-   "fecha": "2026-09-01",
-   "id": "BOE-A-2026-18386",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Resolución de 25 de agosto de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18386"
   },
   "BOE-A-2026-18454": {
    "departamento": "CONSEJO GENERAL DEL PODER JUDICIAL",
@@ -6316,7 +5270,7 @@
    "tipo": "lugar",
    "titulo": "Resolución de 22 de diciembre de 2026, de la Delegación Especial del Estado en el Consorcio de la Zona Franca de Barcelona, por la que se convoca proceso selectivo para la provisión de plazas de personal laboral.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27352",
-   "visto": "2026-12-30"
+   "visto": "2026-12-31"
   },
   "BOE-A-2026-27359": {
    "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
@@ -6376,7 +5330,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 18 de diciembre de 2026, de la Dirección General de la Función Pública, por la que se publica la convocatoria para la provisión de puesto de trabajo reservado al personal funcionario de administración local con habilitación de carácter nacional, por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27369",
-   "visto": "2026-12-30"
+   "visto": "2026-12-31"
   },
   "BOE-A-2026-27436": {
    "departamento": "MINISTERIO DEL INTERIOR",
@@ -6386,7 +5340,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 16 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27436",
-   "visto": "2026-12-30"
+   "visto": "2026-12-31"
   },
   "BOE-A-2026-27553": {
    "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
@@ -6487,6 +5441,66 @@
    "titulo": "Resolución de 21 de diciembre de 2026, de la Presidencia del Tribunal de Cuentas, por la que se convocan pruebas selectivas, por el sistema de concurso-oposición, para provisión de plazas de personal laboral fijo, por promoción interna, en la categoría profesional de Oficial de Gestión y Servicios Comunes.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27575",
    "visto": "2026-12-30"
+  },
+  "BOE-A-2026-27627": {
+   "departamento": "MINISTERIO DE HACIENDA",
+   "fecha": "2026-12-31",
+   "id": "BOE-A-2026-27627",
+   "motivo": "Plazas en Barcelona, Illes Balears y Las Palmas, ninguna en la provincia de Sevilla",
+   "tipo": "lugar",
+   "titulo": "Resolución de 28 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo Superior de Gestión Catastral.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27627",
+   "visto": "2026-12-31"
+  },
+  "BOE-A-2026-27630": {
+   "departamento": "MINISTERIO DE HACIENDA",
+   "fecha": "2026-12-31",
+   "id": "BOE-A-2026-27630",
+   "motivo": "Plazas en Barcelona, Illes Balears y Las Palmas, ninguna en la provincia de Sevilla",
+   "tipo": "lugar",
+   "titulo": "Resolución de 28 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo Técnico de Gestión Catastral.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27630",
+   "visto": "2026-12-31"
+  },
+  "BOE-A-2026-27632": {
+   "departamento": "MINISTERIO DE HACIENDA",
+   "fecha": "2026-12-31",
+   "id": "BOE-A-2026-27632",
+   "motivo": "Plazas en otras provincias (Las Palmas, Santa Cruz De Tenerife, Tenerife), ninguna en Sevilla",
+   "tipo": "lugar",
+   "titulo": "Resolución de 28 de diciembre de 2026, del Consorcio de la Zona Especial Canaria, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plaza de Técnico Superior, nivel 2.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27632",
+   "visto": "2026-12-31"
+  },
+  "BOE-A-2026-27639": {
+   "departamento": "COMISIÓN NACIONAL DE LOS MERCADOS Y LA COMPETENCIA",
+   "fecha": "2026-12-31",
+   "id": "BOE-A-2026-27639",
+   "motivo": "Plazas en otras provincias (Barcelona, Madrid), ninguna en Sevilla",
+   "tipo": "lugar",
+   "titulo": "Resolución de 22 de diciembre de 2026, de la Comisión Nacional de los Mercados y la Competencia, por la que se convoca proceso selectivo para la provisión de plazas de personal laboral.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27639",
+   "visto": "2026-12-31"
+  },
+  "BOE-A-2026-27640": {
+   "departamento": "COMISIÓN NACIONAL DE LOS MERCADOS Y LA COMPETENCIA",
+   "fecha": "2026-12-31",
+   "id": "BOE-A-2026-27640",
+   "motivo": "Plazas en otras provincias (Barcelona, Madrid), ninguna en Sevilla",
+   "tipo": "lugar",
+   "titulo": "Resolución de 22 de diciembre de 2026, de la Comisión Nacional de los Mercados y la Competencia, por la que se convoca proceso selectivo para la provisión de plazas de personal laboral.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27640",
+   "visto": "2026-12-31"
+  },
+  "BOE-A-2026-27641": {
+   "departamento": "COMISIÓN NACIONAL DE LOS MERCADOS Y LA COMPETENCIA",
+   "fecha": "2026-12-31",
+   "id": "BOE-A-2026-27641",
+   "motivo": "Plazas en otras provincias (Barcelona, Madrid), ninguna en Sevilla",
+   "tipo": "lugar",
+   "titulo": "Resolución de 22 de diciembre de 2026, de la Comisión Nacional de los Mercados y la Competencia, por la que se convoca proceso selectivo, por promoción interna, para la provisión de plazas de personal laboral.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27641",
+   "visto": "2026-12-31"
   },
   "BOJA-2026-127-27": {
    "departamento": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
@@ -6979,13 +5993,20 @@
   "BOE-A-2026-27562": "abierto",
   "BOE-A-2026-27568": "abierto",
   "BOE-A-2026-27569": "abierto",
+  "BOE-A-2026-27628": "abierto",
+  "BOE-A-2026-27629": "abierto",
+  "BOE-A-2026-27631": "sin_determinar",
+  "BOE-A-2026-27633": "abierto",
+  "BOE-A-2026-27634": "sin_determinar",
+  "BOE-A-2026-27635": "abierto",
+  "BOE-A-2026-27636": "abierto",
+  "BOE-A-2026-27637": "abierto",
   "BOJA-2026-127-35": "pendiente",
   "BOJA-2026-147-31": "pendiente",
   "BOJA-2026-192-42": "abierto",
   "BOJA-2026-227-24": "sin_determinar",
   "BOJA-2026-227-25": "sin_determinar",
   "BOJA-2026-229-31": "sin_determinar",
-  "BOJA-2026-231-35": "abierto",
   "BOJA-2026-232-23": "sin_determinar",
   "BOJA-2026-235-26": "sin_determinar",
   "BOJA-2026-238-23": "abierto",
@@ -7009,6 +6030,8 @@
   "BOJA-2026-248-14": "sin_determinar",
   "BOJA-2026-250-19": "sin_determinar",
   "BOJA-2026-250-20": "sin_determinar",
+  "BOJA-2026-251-30": "abierto",
+  "BOJA-2026-251-31": "abierto",
   "BOP-SE-2026-062006": "pendiente",
   "BOP-SE-2026-072017": "pendiente",
   "BOP-SE-2026-079001": "pendiente",
@@ -7030,7 +6053,6 @@
   "BOP-SE-2026-176010": "pendiente",
   "BOP-SE-2026-184023": "pendiente",
   "BOP-SE-2026-194035": "pendiente",
-  "BOP-SE-2026-203012": "abierto",
   "BOP-SE-2026-203031": "pendiente",
   "BOP-SE-2026-203032": "pendiente",
   "BOP-SE-2026-206004": "abierto",
@@ -7069,13 +6091,6 @@
   "BOP-SE-2026-239012": "abierto",
   "BOP-SE-2026-239013": "pendiente",
   "BOP-SE-2026-240001": "pendiente",
-  "BOP-SE-2026-240016": "abierto",
-  "BOP-SE-2026-240017": "abierto",
-  "BOP-SE-2026-240018": "abierto",
-  "BOP-SE-2026-240019": "abierto",
-  "BOP-SE-2026-240020": "abierto",
-  "BOP-SE-2026-240021": "abierto",
-  "BOP-SE-2026-240022": "abierto",
   "BOP-SE-2026-241009": "pendiente",
   "BOP-SE-2026-241015": "pendiente",
   "BOP-SE-2026-242007": "pendiente",
@@ -7110,138 +6125,35 @@
   "BOP-SE-2026-248027": "pendiente_sin_plazo",
   "BOP-SE-2026-249007": "pendiente",
   "BOP-SE-2026-249030": "abierto",
-  "BOP-SE-2026-250004": "sin_determinar"
+  "BOP-SE-2026-250004": "sin_determinar",
+  "BOP-SE-2026-251013": "abierto",
+  "BOP-SE-2026-251020": "pendiente",
+  "BOP-SE-2026-251021": "pendiente",
+  "BOP-SE-2026-251022": "pendiente_sin_plazo",
+  "BOP-SE-2026-251023": "pendiente",
+  "BOP-SE-2026-251024": "pendiente_sin_plazo"
  },
  "fuentes": {
   "BOE": {
-   "fecha": "2026-12-30T21:39+00:00",
-   "nuevos": 0,
+   "fecha": "2026-12-31T15:43+00:00",
+   "nuevos": 8,
    "ok": true,
-   "segundos": 3
+   "segundos": 16
   },
   "BOJA": {
-   "fecha": "2026-12-30T21:39+00:00",
-   "nuevos": 0,
+   "fecha": "2026-12-31T15:43+00:00",
+   "nuevos": 2,
    "ok": true,
-   "segundos": 7
+   "segundos": 14
   },
   "BOP": {
-   "fecha": "2026-12-30T21:39+00:00",
-   "nuevos": 1,
+   "fecha": "2026-12-31T15:43+00:00",
+   "nuevos": 7,
    "ok": true,
-   "segundos": 8
+   "segundos": 24
   }
  },
  "pag_detalles": {
-  "223490": {
-   "boe": [],
-   "boja": [
-    [
-     "2026",
-     "231"
-    ]
-   ],
-   "bop": false,
-   "campos": {
-    "Provincia": "SEVILLA",
-    "Tipo de personal": "PERSONAL LABORAL",
-    "Tipo de vía": "CONTRATACIÓN TEMPORAL",
-    "Titulación": "Ver titulación en las bases",
-    "Ámbito geográfico": "LOCAL",
-    "Órgano convocante": "Consejería de Inteligencia Artificial, Desarrollo Digital y Administración Pública"
-   },
-   "web": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/administracion-general/ofertas-empleo-publico.html"
-  },
-  "223510": {
-   "boe": [
-    "BOE-A-2026-25207"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Facultativo/a Especialista o equivalente, de la especialidad a la que se presente en la categoría de Titulado/a Especialista en Ciencias de la Salud",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/"
-  },
-  "223512": {
-   "boe": [
-    "BOE-A-2026-25207"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Facultativo/a Especialista o equivalente, de la especialidad a la que se presente en la categoría de Titulado/a Especialista en Ciencias de la Salud",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/"
-  },
-  "223513": {
-   "boe": [
-    "BOE-A-2026-25207"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Facultativo/a Especialista o equivalente, de la especialidad a la que se presente en la categoría de Titulado/a Especialista en Ciencias de la Salud",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/"
-  },
-  "223515": {
-   "boe": [
-    "BOE-A-2026-25207"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Diplomado Universitario o Grado en Enfermería o equivalente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/"
-  },
-  "223516": {
-   "boe": [
-    "BOE-A-2026-25207"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Diplomado Universitario o Grado en Enfermería o equivalente, junto al título de especialización en Obstetricia y Ginecología (Matrona)",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/"
-  },
-  "223517": {
-   "boe": [
-    "BOE-A-2026-25207"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Diplomado Universitario o Grado en Dietista-Nutricionista.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/"
-  },
   "223518": {
    "boe": [
     "BOE-A-2026-25207"
@@ -7256,834 +6168,6 @@
     "Órgano convocante": "Ministerio de Defensa"
    },
    "web": "https://www.defensa.gob.es/portalservicios/"
-  },
-  "223519": {
-   "boe": [
-    "BOE-A-2026-25207"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Diplomado Universitario o Grado en Logopedia, o equivalente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/"
-  },
-  "223520": {
-   "boe": [
-    "BOE-A-2026-25207"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Diplomado Universitario o Grado en Podología, o equivalente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/"
-  },
-  "223521": {
-   "boe": [
-    "BOE-A-2026-25207"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Diplomado Universitario o Grado en Terapia Ocupacional, o equivalente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/"
-  },
-  "223522": {
-   "boe": [
-    "BOE-A-2025-26886",
-    "BOE-A-2026-1412",
-    "BOE-A-2026-25208",
-    "BOE-A-2026-4545"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "DIPLOMADO/A UNIVERSITARIO, GRADO O EQUIVALENTE",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223524": {
-   "boe": [
-    "BOE-A-2025-26886",
-    "BOE-A-2026-1412",
-    "BOE-A-2026-25208",
-    "BOE-A-2026-4545"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Diplomado/a Universitario, Grado o equivalente, con titulación requerida para el desempeño de las funciones de nivel superior de acuerdo con lo previsto en el Real Decreto 39/1997.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223525": {
-   "boe": [
-    "BOE-A-2025-26886",
-    "BOE-A-2026-1412",
-    "BOE-A-2026-25208",
-    "BOE-A-2026-4545"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Diplomado/a Universitario, Grado o equivalente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223526": {
-   "boe": [
-    "BOE-A-2025-26886",
-    "BOE-A-2026-1412",
-    "BOE-A-2026-25208",
-    "BOE-A-2026-4545"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Diplomado/a Universitario, Grado o equivalente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223527": {
-   "boe": [
-    "BOE-A-2025-26886",
-    "BOE-A-2026-1412",
-    "BOE-A-2026-25208",
-    "BOE-A-2026-4545"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Técnico/a en Formación Profesional Grado Superior, o Bachiller, o equivalente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223528": {
-   "boe": [
-    "BOE-A-2025-26886",
-    "BOE-A-2026-1412",
-    "BOE-A-2026-25208",
-    "BOE-A-2026-4545"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Técnico/a en Formación Profesional Grado Superior, o Bachiller, o equivalente.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223529": {
-   "boe": [
-    "BOE-A-2025-26886",
-    "BOE-A-2026-1412",
-    "BOE-A-2026-25208",
-    "BOE-A-2026-4545"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Técnico/a en Formación Profesional Grado Superior, o Bachiller, o equivalente.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223530": {
-   "boe": [
-    "BOE-A-2025-26886",
-    "BOE-A-2026-1412",
-    "BOE-A-2026-25208",
-    "BOE-A-2026-4545"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Técnico/a en Formación Profesional Grado Superior, o Bachiller, o equivalente.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223531": {
-   "boe": [
-    "BOE-A-2025-26886",
-    "BOE-A-2026-1412",
-    "BOE-A-2026-25208",
-    "BOE-A-2026-4545"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Técnico/a en Formación Profesional Grado Superior, o Bachiller, o equivalente.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223532": {
-   "boe": [
-    "BOE-A-2025-26886",
-    "BOE-A-2026-1412",
-    "BOE-A-2026-25208",
-    "BOE-A-2026-4545"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Técnico/a en Formación Profesional Grado Superior, o Bachiller, o equivalente.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223533": {
-   "boe": [
-    "BOE-A-2025-26886",
-    "BOE-A-2026-1412",
-    "BOE-A-2026-25208",
-    "BOE-A-2026-4545"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Técnico/a en Formación Profesional Grado Superior, o Bachiller, o equivalente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223534": {
-   "boe": [
-    "BOE-A-2025-26886",
-    "BOE-A-2026-1412",
-    "BOE-A-2026-25209",
-    "BOE-A-2026-4545"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "TÉCNICO/A EN FORMACIÓN PROFESIONAL GRADO MEDIO, O GRADUADO EN EDUCACIÓN SECUNDARIA OBLIGATORIA, O EQUIVALENTE",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223535": {
-   "boe": [
-    "BOE-A-2025-26886",
-    "BOE-A-2026-1412",
-    "BOE-A-2026-25209",
-    "BOE-A-2026-4545"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "TÉCNICO/A EN FORMACIÓN PROFESIONAL GRADO MEDIO, O GRADUADO EN EDUCACIÓN SECUNDARIA OBLIGATORIA, O EQUIVALENTE.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223536": {
-   "boe": [
-    "BOE-A-2025-26886",
-    "BOE-A-2026-1412",
-    "BOE-A-2026-25209",
-    "BOE-A-2026-4545"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "TÉCNICO/A EN FORMACIÓN PROFESIONAL GRADO MEDIO, O GRADUADO EN EDUCACIÓN SECUNDARIA OBLIGATORIA, O EQUIVALENTE.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223537": {
-   "boe": [
-    "BOE-A-2025-26886",
-    "BOE-A-2026-1412",
-    "BOE-A-2026-25209",
-    "BOE-A-2026-4545"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "TÉCNICO/A EN FORMACIÓN PROFESIONAL GRADO MEDIO, O GRADUADO EN EDUCACIÓN SECUNDARIA OBLIGATORIA, O EQUIVALENTE.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223538": {
-   "boe": [
-    "BOE-A-2025-26886",
-    "BOE-A-2026-1412",
-    "BOE-A-2026-25209",
-    "BOE-A-2026-4545"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "TÉCNICO/A EN FORMACIÓN PROFESIONAL GRADO MEDIO, O GRADUADO EN EDUCACIÓN SECUNDARIA OBLIGATORIA, O EQUIVALENTE.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223539": {
-   "boe": [
-    "BOE-A-2025-26886",
-    "BOE-A-2026-1412",
-    "BOE-A-2026-25209",
-    "BOE-A-2026-4545"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "TÉCNICO/A EN FORMACIÓN PROFESIONAL GRADO MEDIO, O GRADUADO EN EDUCACIÓN SECUNDARIA OBLIGATORIA, O EQUIVALENTE.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223540": {
-   "boe": [
-    "BOE-A-2025-26886",
-    "BOE-A-2026-1412",
-    "BOE-A-2026-25209",
-    "BOE-A-2026-4545"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "TÉCNICO/A EN FORMACIÓN PROFESIONAL GRADO MEDIO, O GRADUADO EN EDUCACIÓN SECUNDARIA OBLIGATORIA, O EQUIVALENTE.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223541": {
-   "boe": [
-    "BOE-A-2025-26886",
-    "BOE-A-2026-1412",
-    "BOE-A-2026-25209",
-    "BOE-A-2026-4545"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "TÉCNICO/A EN FORMACIÓN PROFESIONAL GRADO MEDIO, O GRADUADO EN EDUCACIÓN SECUNDARIA OBLIGATORIA, O EQUIVALENTE.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223542": {
-   "boe": [
-    "BOE-A-2025-26886",
-    "BOE-A-2026-1412",
-    "BOE-A-2026-25209",
-    "BOE-A-2026-4545"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "TÉCNICO/A EN FORMACIÓN PROFESIONAL GRADO MEDIO, O GRADUADO EN EDUCACIÓN SECUNDARIA OBLIGATORIA, O EQUIVALENTE.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223543": {
-   "boe": [
-    "BOE-A-2025-26886",
-    "BOE-A-2026-1412",
-    "BOE-A-2026-25209",
-    "BOE-A-2026-4545"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "CERTIFICADO DE ESCOLARIDAD O EQUIVALENTE.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223544": {
-   "boe": [
-    "BOE-A-2025-26886",
-    "BOE-A-2026-1412",
-    "BOE-A-2026-25209",
-    "BOE-A-2026-4545"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "CERTIFICADO DE ESCOLARIDAD O EQUIVALENTE.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223545": {
-   "boe": [
-    "BOE-A-2025-26886",
-    "BOE-A-2026-1412",
-    "BOE-A-2026-25209",
-    "BOE-A-2026-4545"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "CERTIFICADO DE ESCOLARIDAD O EQUIVALENTE.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223546": {
-   "boe": [
-    "BOE-A-2025-26886",
-    "BOE-A-2026-1412",
-    "BOE-A-2026-25209",
-    "BOE-A-2026-4545"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "CERTIFICADO DE ESCOLARIDAD O EQUIVALENTE.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223547": {
-   "boe": [
-    "BOE-A-2025-26886",
-    "BOE-A-2026-1412",
-    "BOE-A-2026-25209",
-    "BOE-A-2026-4545"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "CERTIFICADO DE ESCOLARIDAD O EQUIVALENTE.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223548": {
-   "boe": [
-    "BOE-A-2025-26886",
-    "BOE-A-2026-1412",
-    "BOE-A-2026-25209",
-    "BOE-A-2026-4545"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "CERTIFICADO DE ESCOLARIDAD O EQUIVALENTE.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223549": {
-   "boe": [
-    "BOE-A-2026-25210"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "PROMOCIÓN INTERNA",
-    "Titulación": "TÉCNICO/A EN FORMACIÓN PROFESIONAL GRADO MEDIO, O GRADUADO EN EDUCACIÓN SECUNDARIA OBLIGATORIA, O EQUIVALENTE.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223550": {
-   "boe": [
-    "BOE-A-2026-25210"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "PROMOCIÓN INTERNA",
-    "Titulación": "Técnico/a en Formación Profesional de Grado Medio, o Graduado en Educación Secundaria Obligatoria, o equivalente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223551": {
-   "boe": [
-    "BOE-A-2026-25210"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "PROMOCIÓN INTERNA",
-    "Titulación": "Certificado de Escolaridad o Equivalente.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223552": {
-   "boe": [
-    "BOE-A-2026-25210"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "PROMOCIÓN INTERNA",
-    "Titulación": "Certificado de Escolaridad o Equivalente.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223553": {
-   "boe": [
-    "BOE-A-2026-25210"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "PROMOCIÓN INTERNA",
-    "Titulación": "Certificado de Escolaridad o Equivalente.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223554": {
-   "boe": [
-    "BOE-A-2026-25210"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "PROMOCIÓN INTERNA",
-    "Titulación": "Certificado de Escolaridad o Equivalente.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223555": {
-   "boe": [
-    "BOE-A-2026-25210"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "PROMOCIÓN INTERNA",
-    "Titulación": "Certificado de Escolaridad o Equivalente.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223556": {
-   "boe": [
-    "BOE-A-2026-25211"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "PROMOCIÓN INTERNA",
-    "Titulación": "Diplomado/a Universitario en Trabajo Social, Grado en Trabajo Social o equivalente en Trabajo Social.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223557": {
-   "boe": [
-    "BOE-A-2026-25211"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "PROMOCIÓN INTERNA",
-    "Titulación": "Técnico/a en Formación Profesional de Grado Superior, o Bachiller o equivalente.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223558": {
-   "boe": [
-    "BOE-A-2026-25212"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "PROMOCIÓN INTERNA",
-    "Titulación": "Diplomado Universitario o Grado en Enfermería o equivalente para la categoría de Enfermero/a",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223559": {
-   "boe": [
-    "BOE-A-2026-25212"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "PROMOCIÓN INTERNA",
-    "Titulación": "Diplomado Universitario o Grado en Enfermería o equivalente, junto al título correspondiente de especialización en Obstetricia y Ginecología (Matrona)",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223560": {
-   "boe": [
-    "BOE-A-2026-25212"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "PROMOCIÓN INTERNA",
-    "Titulación": "Diplomado Universitario o Grado en Enfermería o equivalente, junto al título correspondiente de especialización en Enfermería Pediátrica",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223561": {
-   "boe": [
-    "BOE-A-2026-25212"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "PROMOCIÓN INTERNA",
-    "Titulación": "Diplomado Universitario o Grado en Enfermería o equivalente, junto al título correspondiente de especialización en Enfermería del Trabajo",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223562": {
-   "boe": [
-    "BOE-A-2026-25212"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "PROMOCIÓN INTERNA",
-    "Titulación": "Diplomado Universitario o Grado en Enfermería o equivalente, junto al título correspondiente de especialización en Enfermería de Salud Mental",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223563": {
-   "boe": [
-    "BOE-A-2026-25212"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "PROMOCIÓN INTERNA",
-    "Titulación": "Diplomado Universitario o Grado en Fisioterapia, o equivalente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223564": {
-   "boe": [
-    "BOE-A-2026-25212"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "PROMOCIÓN INTERNA",
-    "Titulación": "Diplomado Universitario o Grado en Logopedia, o equivalente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223565": {
-   "boe": [
-    "BOE-A-2026-25212"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "PROMOCIÓN INTERNA",
-    "Titulación": "Diplomado Universitario o Grado en Podología, o equivalente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223566": {
-   "boe": [
-    "BOE-A-2026-25212"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "PROMOCIÓN INTERNA",
-    "Titulación": "Técnico de Grado Medio en Cuidados Auxiliares de Enfermería o titulación equivalente.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223567": {
-   "boe": [
-    "BOE-A-2026-25213"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Formación Profesional de Grado Superior o equivalente de la especialidad a la que se opta correspondiente a la categoría de Técnico/a Superior",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223568": {
-   "boe": [
-    "BOE-A-2026-25213"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Técnico de Grado Medio en Cuidados Auxiliares de Enfermería o titulación equivalente",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
-  },
-  "223569": {
-   "boe": [
-    "BOE-A-2026-25213"
-   ],
-   "boja": [],
-   "bop": false,
-   "campos": {
-    "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
-    "Tipo de vía": "ESTATUTARIA",
-    "Titulación": "Técnico de Grado Medio en Farmacia y Parafarmacia o equivalente.",
-    "Ámbito geográfico": "NACIONAL",
-    "Órgano convocante": "Ministerio de Defensa"
-   },
-   "web": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
   },
   "223570": {
    "boe": [
