@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T15:43+00:00",
+ "actualizado": "2027-01-01T00:56+00:00",
  "comprobacion": {
   "coinciden": 2,
   "excluidas": [
@@ -22,7 +22,7 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223518&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-12-31T15:43+00:00",
+  "fecha": "2027-01-01T00:56+00:00",
   "ok": true,
   "por_ambito": {
    "Estado (ámbito nacional)": 3,
@@ -3920,41 +3920,6 @@
   },
   {
    "abre_plazo": null,
-   "alta": "2026-12-16T03:38+00:00",
-   "ambito": "Provincia de Sevilla",
-   "denominacion": "Contratos laborales en el marco de proyectos específicos de I+D+F",
-   "departamento": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
-   "en_boe": false,
-   "estado": "abierto",
-   "fecha_boe": null,
-   "fecha_publicacion": "2026-12-16",
-   "fin_estimado": false,
-   "fin_oficial": null,
-   "fin_plazo": "2026-12-31",
-   "fin_plazo_max": null,
-   "fuente": "BOJA",
-   "grupo": "Sin determinar",
-   "id": "BOJA-2026-241-39",
-   "localidad": "Alcalá del Río",
-   "lugares_texto": "Alcalá del Río",
-   "ocr": false,
-   "organismo": "Instituto Andaluz de Investigación y Formación Agraria, Pesquera, Alimentaria y de la Producción Ecológica",
-   "personal": "Laboral",
-   "plazas": null,
-   "plazo_texto": "plazo de presentación de solicitudes será de diez días hábiles contado desde el día hábil siguiente al de la fecha de publicación en el Boletín Oficial de la Junta de Andalucía de esta resolución de convocatoria, comenzando dicho plazo a las 00:00 horas del primer día y finalizando a las 24:00 horas del último día.",
-   "requisitos": "Además de los requisitos específicos anteriormente mencionados, la persona solicitante deberá reunir los siguientes requisitos generales:\na) Tener nacionalidad española o ser nacional de otro Estado en los términos del artículo 57 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el Texto Refundido de la Ley del Estatuto Básico del Empleado Público.\nb) Poseer la capacidad funcional para el desempeño de las tareas.\nc) No haber sido separado mediante expediente disciplinario del servicio de cualquiera de las Administraciones Públicas o de los órganos constitucionales o estatutarios de las Comunidades Autónomas, ni hallarse en inhabilitación absoluta o especial para empleos o cargos públicos por resolución judicial, o para ejercer funciones similares a las que desempeñaban en el caso del personal laboral, en el que hubiese sido separado o inhabilitado. En el caso de ser nacional de otro Estado, no hallarse inhabilitado o en situación equivalente ni haber sido sometido a sanción disciplinaria o equivalente que impida, en su Estado, en los mismos términos el acceso al empleo público.\nd) Tener cumplidos la edad de dieciocho años y no haber cumplido la edad de jubilación legalmente establecida.\ne) No padecer enfermedad ni estar afectado/a por limitación física o psíquica que sea incompatible con el desempeño de las correspondientes funciones.\nf) Las personas aspirantes que no posean la nacionalidad española deberán acreditar un conocimiento adecuado del castellano.\nLos requisitos de participación exigidos deberán mantenerse a lo largo del proceso selectivo y hasta el momento de la toma de posesión en el puesto adjudicado.\nSegundo. Solicitudes, plazo de presentación y documentación.\n1. La solicitud deberá ajustarse a lo indicado en el portal web IFAPA, en el apartado «Oficina Virtual/ Empleo Público», en la siguiente dirección:\n2. Las solicitudes, se presentarán única y exclusivamente de forma telemática, preferentemente en la Ventanilla Electrónica indicada en la anterior dirección web, de conformidad con lo dispuesto en el artículo único punto 3 del Decreto-ley 27/2020, de 22 de octubre.\nLas incidencias técnicas relativas al proceso de presentación de solicitudes serán atendidas en el correo electrónico contacta.ifapa@juntadeandalucia.es\n3. Finalizado el plazo de presentación de solicitudes, los aspirantes quedan sujetos a los datos proporcionados en su solicitud y a la documentación adjunta, sin posibilidad de modificar la puntuación declarada en el autobaremo. No obstante, se permitirá la subsanación de los requisitos de participación y méritos que hayan sido previamente declarados en el autobaremo.\n4. El plazo de presentación de solicitudes será de diez días hábiles contado desde el día hábil siguiente al de la fecha de publicación en el Boletín Oficial de la Junta de Andalucía de esta resolución de convocatoria, comenzando dicho plazo a las 00:00 horas del primer día y finalizando a las 24:00 horas del último día. A estos efectos y de conformidad con la Ley 39/2015, de 1 de octubre, los sábados no se consideran hábiles.\n5. La no presentación de la solicitud en tiempo y forma así como del autobaremo generado por la aplicación REME supondrá la exclusión definitiva de la persona solicitante.\n6. La no presentación de la documentación acreditativa de los requisitos exigidos, supondrá la exclusión de la persona solicitante.\n7. A la solicitud deberá acompañarse la siguiente documentación que se indique a continuación en copia digitalizada. En el caso de que alguno de los documentos conste de contenido en ambas caras, deberá presentarla por ambas:\na) Acreditación de la nacionalidad en caso de que no sea española, o bien en caso de que siendo española, la persona solicitante no consienta expresamente su consulta a través del sistema de verificación de identidad.\nb) Documentación acreditativa en vigor de los requisitos específicos que se detallan en el Anexo I:\nTitulación o titulaciones académica; o […]",
-   "requisitos_generales": null,
-   "sistema": "Sin determinar",
-   "tipo": "Acceso libre",
-   "tipo_organismo": "Junta de Andalucía",
-   "titulacion": null,
-   "titulo_oficial": "Resolución de 2 de diciembre de 2026, de la Presidencia del Instituto Andaluz de Investigación y Formación Agraria, Pesquera, Alimentaria y de la Producción Ecológica, por la que se efectúa la convocatoria de contratos laborales en el marco de proyectos específicos de I+D+F.",
-   "url_bases": "https://www.juntadeandalucia.es/boja/2026/241/39",
-   "url_boe": null,
-   "url_pdf": null
-  },
-  {
-   "abre_plazo": null,
    "alta": "2026-12-15T04:02+00:00",
    "ambito": "Provincia de Sevilla",
    "denominacion": "Bases generales de las convocatorias para la provisión, por turno libre y por turno de reserva a discapacidad, de plazas vacantes en las plantillas de personal ",
@@ -5036,41 +5001,6 @@
    "titulo_oficial": "Resolución de 24 de noviembre de 2026, de la Dirección General de Formación Profesional y Educación Permanente, por la que se convocan las pruebas de acceso a los Ciclos Formativos de Grado Medio y Grado Superior de Formación Profesional en el curso escolar 2026/2027.",
    "url_bases": "https://www.juntadeandalucia.es/boja/2026/232/23",
    "url_boe": null,
-   "url_pdf": null
-  },
-  {
-   "abre_plazo": null,
-   "alta": "2026-11-30T00:00+00:00",
-   "ambito": "Provincia de Sevilla",
-   "denominacion": "Técnico/a Administración General",
-   "departamento": "Administración Local",
-   "en_boe": true,
-   "estado": "abierto",
-   "fecha_boe": "2026-11-30",
-   "fecha_publicacion": "2026-11-30",
-   "fin_estimado": true,
-   "fin_oficial": null,
-   "fin_plazo": "2026-12-31",
-   "fin_plazo_max": null,
-   "fuente": "BOE",
-   "grupo": "A1",
-   "id": "BOE-A-2026-25148",
-   "localidad": "El Viso del Alcor",
-   "lugares_texto": null,
-   "ocr": false,
-   "organismo": "Ayuntamiento de El Viso del Alcor (Sevilla)",
-   "personal": "Funcionario / Laboral",
-   "plazas": 2,
-   "plazo_texto": "plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
-   "requisitos": null,
-   "requisitos_generales": null,
-   "sistema": "Oposición",
-   "tipo": "Acceso libre",
-   "tipo_organismo": "Ayuntamiento",
-   "titulacion": null,
-   "titulo_oficial": "Resolución de 24 de noviembre de 2026, del Ayuntamiento de El Viso del Alcor (Sevilla), referente a la convocatoria para proveer varias plazas.",
-   "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25148",
-   "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25148",
    "url_pdf": null
   },
   {
@@ -7409,41 +7339,6 @@
    "motivo": "Tribunal",
    "titulo": "Modificación de la composición del tribunal de la convocatoria del proceso de selección para la contratación laboral temporal en la categoría de Peón de Cabalgata de Reyes Magos",
    "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Modificacion-de-la-composicion-del-tribunal-de-la-convocatoria-del-proceso-de-seleccion-para-la-contratacion-laboral-temporal-en-la-categoria-de-Peon-de-Cabalgata-de-Reyes-Magos/"
-  },
-  {
-   "anunciante": "Área del Empleado Público",
-   "fecha": "2026-12-01",
-   "motivo": "Lista de admitidos, excluidos o aprobados",
-   "titulo": "Lista definitiva de personas admitidas y excluidas, composición del tribunal y fecha de comienzo de las pruebas de la convocatoria para la provisión de diecisiete plazas (quince en turno libre, una en reserva a discapacidad psíquica y una en reserva a discapacidad física o sensorial) de Personal de ...",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Lista-definitiva-de-personas-admitidas-y-excluidas-composicion-del-tribunal-y-fecha-de-comienzo-de-las-pruebas-de-la-convocatoria-para-la-provision-de-diecisiete-plazas-quince-en-turno-libre-una-en/"
-  },
-  {
-   "anunciante": "Salteras",
-   "fecha": "2026-12-01",
-   "motivo": "Oferta de empleo público (todavía no es la convocatoria)",
-   "titulo": "Oferta de empleo público 2026",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Oferta-de-empleo-publico-2026-00047/"
-  },
-  {
-   "anunciante": "Moron de la Frontera",
-   "fecha": "2026-12-01",
-   "motivo": "Corrección de errores",
-   "titulo": "Corrección de errores del anuncio del nombramiento de funcionario de carrera en una plaza de Policía Local del año 2001",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Correccion-de-errores-del-anuncio-del-nombramiento-de-funcionario-de-carrera-en-una-plaza-de-Policia-Local-del-ano-2001/"
-  },
-  {
-   "anunciante": "Lora del Rio",
-   "fecha": "2026-12-01",
-   "motivo": "No es una convocatoria con plazo de solicitud",
-   "titulo": "Aprobación inicial de la masa salarial del personal laboral para 2027",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Aprobacion-inicial-de-la-masa-salarial-del-personal-laboral-para-2027/"
-  },
-  {
-   "anunciante": "Huevar del Aljarafe",
-   "fecha": "2026-12-01",
-   "motivo": "Lista de admitidos, excluidos o aprobados",
-   "titulo": "Lista definitiva de personas admitidas y excluidas, modificación de la composición del tribunal y fecha de comienzo de las pruebas de la convocatoria del proceso de selección para la contratación laboral temporal en la categoría de Peón de Cabalgata de Reyes Magos",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Lista-definitiva-de-personas-admitidas-y-excluidas-modificacion-de-la-composicion-del-tribunal-y-fecha-de-comienzo-de-las-pruebas-de-la-convocatoria-del-proceso-de-seleccion-para-la-contratacion-labo/"
   }
  ],
  "descartes_lugar": [
@@ -8128,26 +8023,26 @@
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886"
   }
  ],
- "fecha_referencia": "2026-12-31",
+ "fecha_referencia": "2027-01-01",
  "fuentes": {
   "BOE": {
-   "fecha": "2026-12-31T15:43+00:00",
-   "nuevos": 8,
+   "fecha": "2027-01-01T00:55+00:00",
+   "nuevos": 0,
    "ok": true,
-   "segundos": 16
+   "segundos": 5
   },
   "BOJA": {
-   "fecha": "2026-12-31T15:43+00:00",
-   "nuevos": 2,
+   "fecha": "2027-01-01T00:55+00:00",
+   "nuevos": 0,
    "ok": true,
-   "segundos": 14
+   "segundos": 19
   },
   "BOP": {
-   "fecha": "2026-12-31T15:43+00:00",
-   "nuevos": 7,
+   "fecha": "2027-01-01T00:56+00:00",
+   "nuevos": 0,
    "ok": true,
-   "segundos": 24
+   "segundos": 8
   }
  },
- "total": 190
+ "total": 188
 }

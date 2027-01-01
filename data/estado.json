@@ -78,7 +78,6 @@
   "BOJA-2026-238-23": "2026-12-11T00:39+00:00",
   "BOJA-2026-238-46": "2026-12-11T00:39+00:00",
   "BOJA-2026-239-11": "2026-12-13T23:07+00:00",
-  "BOJA-2026-241-39": "2026-12-16T03:38+00:00",
   "BOJA-2026-242-34": "2026-12-17T01:02+00:00",
   "BOJA-2026-243-27": "2026-12-18T14:24+00:00",
   "BOJA-2026-244-30": "2026-12-21T17:12+00:00",
@@ -251,7 +250,6 @@
  },
  "boe": {
   "procesados": [
-   "2025-12-31",
    "2026-01-01",
    "2026-01-02",
    "2026-01-03",
@@ -621,11 +619,6 @@
  },
  "boe_scan": 2,
  "boe_vistos": {
-  "BOE-A-2026-26696": "2026-12-21",
-  "BOE-A-2026-26698": "2026-12-21",
-  "BOE-A-2026-26699": "2026-12-21",
-  "BOE-A-2026-26700": "2026-12-21",
-  "BOE-A-2026-26723": "2026-12-21",
   "BOE-A-2026-26804": "2026-12-22",
   "BOE-A-2026-26807": "2026-12-22",
   "BOE-A-2026-26809": "2026-12-22",
@@ -701,6 +694,7 @@
   "inicio_2026_2026-06": 120,
   "inicio_2026_2026-07": 122,
   "inicio_2026_2026-08": 145,
+  "inicio_2027_2026-08": 1,
   "numeros": {
    "2026": [
     120,
@@ -829,12 +823,11 @@
     245,
     246,
     247
-   ]
+   ],
+   "2027": []
   }
  },
  "boja_vistos": {
-  "https://www.juntadeandalucia.es/boja/2026/244/30": "2026-12-21",
-  "https://www.juntadeandalucia.es/boja/2026/244/31": "2026-12-21",
   "https://www.juntadeandalucia.es/boja/2026/245/28": "2026-12-22",
   "https://www.juntadeandalucia.es/boja/2026/246/28": "2026-12-23",
   "https://www.juntadeandalucia.es/boja/2026/246/29": "2026-12-23",
@@ -853,7 +846,6 @@
  },
  "bop": {
   "procesados": [
-   "2025-12-31",
    "2026-01-01",
    "2026-01-02",
    "2026-01-03",
@@ -1222,41 +1214,6 @@
   ]
  },
  "bop_descartes": {
-  "BOP-SE-2026-232001": {
-   "anunciante": "Área del Empleado Público",
-   "fecha": "2026-12-01",
-   "motivo": "Lista de admitidos, excluidos o aprobados",
-   "titulo": "Lista definitiva de personas admitidas y excluidas, composición del tribunal y fecha de comienzo de las pruebas de la convocatoria para la provisión de diecisiete plazas (quince en turno libre, una en reserva a discapacidad psíquica y una en reserva a discapacidad física o sensorial) de Personal de ...",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Lista-definitiva-de-personas-admitidas-y-excluidas-composicion-del-tribunal-y-fecha-de-comienzo-de-las-pruebas-de-la-convocatoria-para-la-provision-de-diecisiete-plazas-quince-en-turno-libre-una-en/"
-  },
-  "BOP-SE-2026-232016": {
-   "anunciante": "Huevar del Aljarafe",
-   "fecha": "2026-12-01",
-   "motivo": "Lista de admitidos, excluidos o aprobados",
-   "titulo": "Lista definitiva de personas admitidas y excluidas, modificación de la composición del tribunal y fecha de comienzo de las pruebas de la convocatoria del proceso de selección para la contratación laboral temporal en la categoría de Peón de Cabalgata de Reyes Magos",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Lista-definitiva-de-personas-admitidas-y-excluidas-modificacion-de-la-composicion-del-tribunal-y-fecha-de-comienzo-de-las-pruebas-de-la-convocatoria-del-proceso-de-seleccion-para-la-contratacion-labo/"
-  },
-  "BOP-SE-2026-232021": {
-   "anunciante": "Lora del Rio",
-   "fecha": "2026-12-01",
-   "motivo": "No es una convocatoria con plazo de solicitud",
-   "titulo": "Aprobación inicial de la masa salarial del personal laboral para 2027",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Aprobacion-inicial-de-la-masa-salarial-del-personal-laboral-para-2027/"
-  },
-  "BOP-SE-2026-232025": {
-   "anunciante": "Moron de la Frontera",
-   "fecha": "2026-12-01",
-   "motivo": "Corrección de errores",
-   "titulo": "Corrección de errores del anuncio del nombramiento de funcionario de carrera en una plaza de Policía Local del año 2001",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Correccion-de-errores-del-anuncio-del-nombramiento-de-funcionario-de-carrera-en-una-plaza-de-Policia-Local-del-ano-2001/"
-  },
-  "BOP-SE-2026-232033": {
-   "anunciante": "Salteras",
-   "fecha": "2026-12-01",
-   "motivo": "Oferta de empleo público (todavía no es la convocatoria)",
-   "titulo": "Oferta de empleo público 2026",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Oferta-de-empleo-publico-2026-00047/"
-  },
   "BOP-SE-2026-233008": {
    "anunciante": "Huevar del Aljarafe",
    "fecha": "2026-12-02",
@@ -1960,7 +1917,6 @@
  },
  "bop_descartes_v": 3,
  "bop_vistos": {
-  "BOP-SE-2026-244009": "2026-12-21",
   "BOP-SE-2026-245013": "2026-12-22",
   "BOP-SE-2026-245021": "2026-12-22",
   "BOP-SE-2026-245025": "2026-12-22",
@@ -2009,7 +1965,7 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223518&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2026-12-31T15:43+00:00",
+  "fecha": "2027-01-01T00:56+00:00",
   "ok": true,
   "por_ambito": {
    "Estado (ámbito nacional)": 3,
@@ -2029,30 +1985,6 @@
    "titulo": "Resolución 430/38551/2025, de 9 de diciembre, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, a la condición de personal estatutario fijo en plazas de la categoría de Ingeniero/a Superior, Técnico/a Titulado Superior, Ingeniero/a Técnico, Técnico/a Titulado Medio, Cocinero/a, Delineante, Técnico/a Especialista de Sistemas y Tecnologías de la Información, Técnico/a Nivel Intermedio Prevención Riesgos Laborales, Técnico/a Superior Oficios y Titulado/a Administrativo Administración Sanitaria, en la Red Sanitaria Militar.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
    "visto": "2026-12-02"
-  },
-  "BOE-A-2026-18454": {
-   "departamento": "CONSEJO GENERAL DEL PODER JUDICIAL",
-   "fecha": "2026-09-02",
-   "id": "BOE-A-2026-18454",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Acuerdo de 18 de agosto de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se convoca concurso para la provisión de puestos de trabajo en la Escuela Judicial.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18454"
-  },
-  "BOE-A-2026-18455": {
-   "departamento": "CONSEJO GENERAL DEL PODER JUDICIAL",
-   "fecha": "2026-09-02",
-   "id": "BOE-A-2026-18455",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Acuerdo de 18 de agosto de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se convoca concurso para la provisión de puesto de trabajo en el Centro de Documentación Judicial.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18455"
-  },
-  "BOE-A-2026-18458": {
-   "departamento": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
-   "fecha": "2026-09-02",
-   "id": "BOE-A-2026-18458",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Resolución de 26 de agosto de 2026, de la Dirección General de la Función Pública, por la que se publica la convocatoria para la provisión de puesto de trabajo reservado al personal funcionario de administración local con habilitación de carácter nacional, por el sistema de libre designación.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18458"
   },
   "BOE-A-2026-18522": {
    "departamento": "MINISTERIO DE DEFENSA",
@@ -5340,7 +5272,7 @@
    "tipo": "provision",
    "titulo": "Resolución de 16 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27436",
-   "visto": "2026-12-31"
+   "visto": "2027-01-01"
   },
   "BOE-A-2026-27553": {
    "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
@@ -6012,7 +5944,6 @@
   "BOJA-2026-238-23": "abierto",
   "BOJA-2026-238-46": "abierto",
   "BOJA-2026-239-11": "abierto",
-  "BOJA-2026-241-39": "abierto",
   "BOJA-2026-242-34": "sin_determinar",
   "BOJA-2026-243-27": "abierto",
   "BOJA-2026-244-30": "abierto",
@@ -6135,22 +6066,22 @@
  },
  "fuentes": {
   "BOE": {
-   "fecha": "2026-12-31T15:43+00:00",
-   "nuevos": 8,
+   "fecha": "2027-01-01T00:55+00:00",
+   "nuevos": 0,
    "ok": true,
-   "segundos": 16
+   "segundos": 5
   },
   "BOJA": {
-   "fecha": "2026-12-31T15:43+00:00",
-   "nuevos": 2,
+   "fecha": "2027-01-01T00:55+00:00",
+   "nuevos": 0,
    "ok": true,
-   "segundos": 14
+   "segundos": 19
   },
   "BOP": {
-   "fecha": "2026-12-31T15:43+00:00",
-   "nuevos": 7,
+   "fecha": "2027-01-01T00:56+00:00",
+   "nuevos": 0,
    "ok": true,
-   "segundos": 24
+   "segundos": 8
   }
  },
  "pag_detalles": {
