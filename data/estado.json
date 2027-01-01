@@ -614,7 +614,8 @@
    "2026-12-28",
    "2026-12-29",
    "2026-12-30",
-   "2026-12-31"
+   "2026-12-31",
+   "2027-01-01"
   ]
  },
  "boe_scan": 2,
@@ -1965,7 +1966,7 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223518&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2027-01-01T00:56+00:00",
+  "fecha": "2027-01-01T16:02+00:00",
   "ok": true,
   "por_ambito": {
    "Estado (ámbito nacional)": 3,
@@ -6066,19 +6067,19 @@
  },
  "fuentes": {
   "BOE": {
-   "fecha": "2027-01-01T00:55+00:00",
+   "fecha": "2027-01-01T16:01+00:00",
    "nuevos": 0,
    "ok": true,
    "segundos": 5
   },
   "BOJA": {
-   "fecha": "2027-01-01T00:55+00:00",
+   "fecha": "2027-01-01T16:02+00:00",
    "nuevos": 0,
    "ok": true,
-   "segundos": 19
+   "segundos": 11
   },
   "BOP": {
-   "fecha": "2027-01-01T00:56+00:00",
+   "fecha": "2027-01-01T16:02+00:00",
    "nuevos": 0,
    "ok": true,
    "segundos": 8

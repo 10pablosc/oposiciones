@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T00:56+00:00",
+ "actualizado": "2027-01-01T16:02+00:00",
  "comprobacion": {
   "coinciden": 2,
   "excluidas": [
@@ -22,7 +22,7 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223518&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2027-01-01T00:56+00:00",
+  "fecha": "2027-01-01T16:02+00:00",
   "ok": true,
   "por_ambito": {
    "Estado (ámbito nacional)": 3,
@@ -8026,19 +8026,19 @@
  "fecha_referencia": "2027-01-01",
  "fuentes": {
   "BOE": {
-   "fecha": "2027-01-01T00:55+00:00",
+   "fecha": "2027-01-01T16:01+00:00",
    "nuevos": 0,
    "ok": true,
    "segundos": 5
   },
   "BOJA": {
-   "fecha": "2027-01-01T00:55+00:00",
+   "fecha": "2027-01-01T16:02+00:00",
    "nuevos": 0,
    "ok": true,
-   "segundos": 19
+   "segundos": 11
   },
   "BOP": {
-   "fecha": "2027-01-01T00:56+00:00",
+   "fecha": "2027-01-01T16:02+00:00",
    "nuevos": 0,
    "ok": true,
    "segundos": 8
