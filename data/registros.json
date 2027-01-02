@@ -1,92 +1,4 @@
 {
- "BOE-A-2025-26749": {
-  "categoria": "local",
-  "denominacion": "Administrativo/a",
-  "fecha_boe": "2025-12-27",
-  "fecha_publicacion": "2025-12-27",
-  "fuente": "BOE",
-  "grupo": "C1",
-  "id": "BOE-A-2025-26749",
-  "localidad": "Gelves",
-  "lugares_texto": null,
-  "organismo": "Ayuntamiento de Gelves (Sevilla)",
-  "orig": {
-   "departamento": "ADMINISTRACIÓN LOCAL",
-   "epigrafe": "",
-   "fecha": "2025-12-27",
-   "id": "BOE-A-2025-26749",
-   "titulo": "Resolución de 16 de diciembre de 2025, del Ayuntamiento de Gelves (Sevilla), referente a la convocatoria para proveer una plaza.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26749"
-  },
-  "personal": null,
-  "plazas": 1,
-  "plazo": {
-   "boletin": "BOE",
-   "frase": "plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
-   "n": 20,
-   "tipo": "habiles"
-  },
-  "refs_bop": [
-   {
-    "fecha": "2025-10-01",
-    "num": 189
-   }
-  ],
-  "requisitos": null,
-  "sevilla_en_texto": true,
-  "sistema": "Oposición",
-  "tipo": "Acceso libre",
-  "titulacion": null,
-  "titulo_oficial": "Resolución de 16 de diciembre de 2025, del Ayuntamiento de Gelves (Sevilla), referente a la convocatoria para proveer una plaza.",
-  "unido_a": [],
-  "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26749",
-  "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26749",
-  "v": 10
- },
- "BOE-A-2025-26753": {
-  "categoria": "local",
-  "denominacion": "Oficial polivalente de mantenimiento; Oficial distintos servicios de la construcción",
-  "fecha_boe": "2025-12-27",
-  "fecha_publicacion": "2025-12-27",
-  "fuente": "BOE",
-  "grupo": null,
-  "id": "BOE-A-2025-26753",
-  "localidad": "Olivares",
-  "lugares_texto": null,
-  "organismo": "Ayuntamiento de Olivares (Sevilla)",
-  "orig": {
-   "departamento": "ADMINISTRACIÓN LOCAL",
-   "epigrafe": "",
-   "fecha": "2025-12-27",
-   "id": "BOE-A-2025-26753",
-   "titulo": "Resolución de 17 de diciembre de 2025, del Ayuntamiento de Olivares (Sevilla), referente a la convocatoria para proveer varias plazas.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26753"
-  },
-  "personal": "Laboral",
-  "plazas": 3,
-  "plazo": {
-   "boletin": "BOE",
-   "frase": "plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
-   "n": 20,
-   "tipo": "habiles"
-  },
-  "refs_bop": [
-   {
-    "fecha": "2025-10-30",
-    "num": 209
-   }
-  ],
-  "requisitos": null,
-  "sevilla_en_texto": true,
-  "sistema": "Concurso-oposición",
-  "tipo": "Acceso libre",
-  "titulacion": null,
-  "titulo_oficial": "Resolución de 17 de diciembre de 2025, del Ayuntamiento de Olivares (Sevilla), referente a la convocatoria para proveer varias plazas.",
-  "unido_a": [],
-  "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26753",
-  "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26753",
-  "v": 10
- },
  "BOE-A-2025-27190": {
   "categoria": "local",
   "denominacion": "Auxiliar Administrativo/a, Ordenanza-Notificador/a",
@@ -4862,44 +4774,6 @@
   "unido_a": [],
   "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-2380",
   "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-2380",
-  "v": 10
- },
- "BOE-A-2026-24025": {
-  "categoria": "estado",
-  "denominacion": "Cuerpo de Ingenieros Geógrafos",
-  "fecha_boe": "2026-11-17",
-  "fecha_publicacion": "2026-11-17",
-  "fin_oficial": "2026-12-17",
-  "fuente": "BOE",
-  "grupo": "A1",
-  "id": "BOE-A-2026-24025",
-  "lugares_texto": null,
-  "organismo": "Ministerio de Transportes y Movilidad Sostenible",
-  "orig": {
-   "departamento": "",
-   "epigrafe": "",
-   "fecha": "2026-11-17",
-   "id": "BOE-A-2026-24025",
-   "titulo": "Resolución de 10 de noviembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo de Ingenieros Geógrafos.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24025"
-  },
-  "personal": null,
-  "plazas": null,
-  "plazo": {
-   "boletin": "BOE",
-   "frase": "plazo de presentación de solicitudes de veinte días hábiles contados a partir del día siguiente al de la fecha de publicación de esta convocatoria en el «Boletín Oficial del Estado».",
-   "n": 20,
-   "tipo": "habiles"
-  },
-  "refs_bop": [],
-  "requisitos": "3. Requisitos de las personas aspirantes\n3.1 Las personas aspirantes deberán poseer en el día de finalización del plazo de presentación de solicitudes y mantener hasta el momento de la toma de posesión como personal funcionario de carrera los requisitos exigidos.\nRequisitos generales de participación\n3.2 Nacionalidad: Las personas aspirantes deberán tener la nacionalidad española.\nTambién podrán participar, como personal funcionario, en igualdad de condiciones que los españoles, con excepción de aquellos empleos públicos que directa o indirectamente impliquen una participación en el ejercicio del poder público o en la salvaguardia de los intereses generales del Estado y de las Administraciones Públicas:\na. Las personas nacionales de los Estados Miembros de la Unión Europea.\nb. La persona cónyuge de los españoles y de los nacionales de otros Estados miembros de la Unión Europea, cualquiera que sea su nacionalidad, siempre que no estén separados de derecho. Asimismo, con las mismas condiciones, podrán participar sus descendientes menores de veintiún años o mayores de dicha edad que sean dependientes.\nc. Las personas incluidas en el ámbito de aplicación de los Tratados Internacionales celebrados por la Unión Europea y ratificados por España en los que sea de aplicación la libre circulación de trabajadores.\nLas personas aspirantes no residentes en España incluidas en el apartado b), así como las personas extranjeras incluidas en el apartado c), deberán acompañar a su solicitud, documento que acredite las condiciones que se alegan. Todo ello en aplicación de lo dispuesto en el Real Decreto 543/2001, de 18 de mayo, sobre acceso al empleo público de la Administración General del Estado y sus Organismos públicos de nacionales de otros Estados a los que es de aplicación el derecho a la libre circulación de trabajadores.\n3.3 Capacidad: Poseer la capacidad funcional para el desempeño de las tareas.\n3.4 Edad: Tener cumplidos dieciséis años y no exceder, en su caso, de la edad máxima de jubilación forzosa.\n3.5 Habilitación: No haber sido separado mediante expediente disciplinario del servicio de cualquiera de las Administraciones Públicas o de los Organismos Constitucionales o Estatutarios de las Comunidades Autónomas, ni hallarse en inhabilitación absoluta o especial para empleos o cargos públicos por resolución judicial, para el acceso a cuerpos o escalas de personal funcionario de carrera, ni pertenecer al mismo cuerpo o escala al que se presenta. En el caso de las pruebas limitadas al acceso a una especialidad de un cuerpo o escala, no tener previamente reconocida la misma.\nEn caso de ser nacional de otro Estado, no hallarse inhabilitado o en situación equivalente ni haber sido sometido a sanción disciplinaria o equivalente que impida, en su Estado, en los mismos términos el acceso al empleo público.\n3.6 El personal funcionario español de Organismos Internacionales podrá acceder al empleo público siempre que posea la titulación requerida y supere los correspondientes procesos selectivos.\nEste personal tiene derecho a solicitar a la Comisión Permanente de Homologación la exención de la realización de pruebas encaminadas a acreditar conocimientos ya exigidos para el desempeño de sus puestos de origen. Esta petición deberá efectuarse con anterioridad al último día del plazo de presentación de solicitudes para participar en el proceso correspondiente y se acompañará de la acreditación de convocatorias, programas y pruebas superadas, así como de la correspondiente certificación expedida por el Organismo Internacional en cuestión. A estos efectos, se tendrá en cuenta lo establecido en el Real Decreto 182/1993, de 5 de febrero, sobre el acceso de funcionarios de nacionalidad española de Organismos internacionales a los cuerpos y escalas de la Administración General del Estado.\nTitulación\n3.7 Las personas aspirantes deberán estar en posesión o en condiciones de obtener, a la fecha de fin del plazo de presentación de solicitudes, el título de […]",
-  "sevilla_en_texto": false,
-  "sistema": null,
-  "tipo": "Acceso libre",
-  "titulacion": null,
-  "titulo_oficial": "Resolución de 10 de noviembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo de Ingenieros Geógrafos.",
-  "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24025",
-  "url_boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24025",
   "v": 10
  },
  "BOE-A-2026-24081": {
@@ -12858,39 +12732,6 @@
   "titulo_oficial": "Bases de la convocatoria para la provisión, en turno libre, de una plaza de Auxiliar Administrativo, vacante en la plantilla de personal funcionario (OEP 2025)",
   "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-provision-en-turno-libre-de-una-plaza-de-Auxiliar-Administrativo-vacante-en-la-plantilla-de-personal-funcionario-OEP-2025/",
   "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1794355236454-final-58ea11d7.pdf",
-  "v": 10
- },
- "BOP-SE-2026-222008": {
-  "ambito": "Provincia de Sevilla",
-  "bop_num": 222,
-  "categoria": "ayuntamiento",
-  "denominacion": "Categoría de Administrativo",
-  "fecha_publicacion": "2026-11-17",
-  "fuente": "BOP",
-  "grupo": null,
-  "id": "BOP-SE-2026-222008",
-  "localidad": "El Coronil",
-  "ocr": false,
-  "organismo": "Ayuntamiento de El Coronil",
-  "orig": {
-   "anunciante": "El Coronil",
-   "cve": "BOP-SE-2026-222008",
-   "fecha": "2026-11-17",
-   "titulo": "Bases de la convocatoria del proceso de selección para el nombramiento como funcionario interino en la categoría de Administrativo, mediante oferta genérica al SAE",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-del-proceso-de-seleccion-para-el-nombramiento-como-funcionario-interino-en-la-categoria-de-Administrativo-mediante-oferta-generica-al-SAE-00001/"
-  },
-  "personal": "Funcionario",
-  "plazas": null,
-  "plazo": null,
-  "requisitos": null,
-  "requisitos_generales": null,
-  "sin_texto": false,
-  "sistema": null,
-  "tipo": "Bolsa o empleo temporal",
-  "titulacion": null,
-  "titulo_oficial": "Bases de la convocatoria del proceso de selección para el nombramiento como funcionario interino en la categoría de Administrativo, mediante oferta genérica al SAE",
-  "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-del-proceso-de-seleccion-para-el-nombramiento-como-funcionario-interino-en-la-categoria-de-Administrativo-mediante-oferta-generica-al-SAE-00001/",
-  "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1794873622481-final-396f4dd0.pdf",
   "v": 10
  },
  "BOP-SE-2026-225016": {

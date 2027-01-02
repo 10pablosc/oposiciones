@@ -1,7 +1,6 @@
 {
  "altas": {
   "BOE-A-2026-22947": "2026-11-02T00:00+00:00",
-  "BOE-A-2026-24025": "2026-11-17T00:00+00:00",
   "BOE-A-2026-24137": "2026-11-18T00:00+00:00",
   "BOE-A-2026-24217": "2026-11-19T00:00+00:00",
   "BOE-A-2026-24331": "2026-11-20T00:00+00:00",
@@ -127,7 +126,6 @@
   "BOP-SE-2026-215019": "2026-11-06T00:00+00:00",
   "BOP-SE-2026-216017": "2026-11-09T00:00+00:00",
   "BOP-SE-2026-218013": "2026-11-11T00:00+00:00",
-  "BOP-SE-2026-222008": "2026-11-17T00:00+00:00",
   "BOP-SE-2026-225016": "2026-11-20T00:00+00:00",
   "BOP-SE-2026-226004": "2026-11-23T00:00+00:00",
   "BOP-SE-2026-226007": "2026-11-23T00:00+00:00",
@@ -250,7 +248,6 @@
  },
  "boe": {
   "procesados": [
-   "2026-01-01",
    "2026-01-02",
    "2026-01-03",
    "2026-01-04",
@@ -620,9 +617,6 @@
  },
  "boe_scan": 2,
  "boe_vistos": {
-  "BOE-A-2026-26804": "2026-12-22",
-  "BOE-A-2026-26807": "2026-12-22",
-  "BOE-A-2026-26809": "2026-12-22",
   "BOE-A-2026-26949": "2026-12-23",
   "BOE-A-2026-26950": "2026-12-23",
   "BOE-A-2026-26951": "2026-12-23",
@@ -823,13 +817,13 @@
     244,
     245,
     246,
-    247
+    247,
+    248
    ],
    "2027": []
   }
  },
  "boja_vistos": {
-  "https://www.juntadeandalucia.es/boja/2026/245/28": "2026-12-22",
   "https://www.juntadeandalucia.es/boja/2026/246/28": "2026-12-23",
   "https://www.juntadeandalucia.es/boja/2026/246/29": "2026-12-23",
   "https://www.juntadeandalucia.es/boja/2026/246/30": "2026-12-23",
@@ -847,7 +841,6 @@
  },
  "bop": {
   "procesados": [
-   "2026-01-01",
    "2026-01-02",
    "2026-01-03",
    "2026-01-04",
@@ -1211,17 +1204,11 @@
    "2026-12-28",
    "2026-12-29",
    "2026-12-30",
-   "2026-12-31"
+   "2026-12-31",
+   "2027-01-02"
   ]
  },
  "bop_descartes": {
-  "BOP-SE-2026-233008": {
-   "anunciante": "Huevar del Aljarafe",
-   "fecha": "2026-12-02",
-   "motivo": "Tribunal",
-   "titulo": "Modificación de la composición del tribunal de la convocatoria del proceso de selección para la contratación laboral temporal en la categoría de Peón de Cabalgata de Reyes Magos",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Modificacion-de-la-composicion-del-tribunal-de-la-convocatoria-del-proceso-de-seleccion-para-la-contratacion-laboral-temporal-en-la-categoria-de-Peon-de-Cabalgata-de-Reyes-Magos/"
-  },
   "BOP-SE-2026-234005": {
    "anunciante": "La Campana",
    "fecha": "2026-12-03",
@@ -1918,10 +1905,6 @@
  },
  "bop_descartes_v": 3,
  "bop_vistos": {
-  "BOP-SE-2026-245013": "2026-12-22",
-  "BOP-SE-2026-245021": "2026-12-22",
-  "BOP-SE-2026-245025": "2026-12-22",
-  "BOP-SE-2026-245033": "2026-12-22",
   "BOP-SE-2026-246004": "2026-12-23",
   "BOP-SE-2026-246005": "2026-12-23",
   "BOP-SE-2026-246006": "2026-12-23",
@@ -1966,7 +1949,7 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223518&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2027-01-01T16:02+00:00",
+  "fecha": "2027-01-02T00:56+00:00",
   "ok": true,
   "por_ambito": {
    "Estado (ámbito nacional)": 3,
@@ -1986,46 +1969,6 @@
    "titulo": "Resolución 430/38551/2025, de 9 de diciembre, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, a la condición de personal estatutario fijo en plazas de la categoría de Ingeniero/a Superior, Técnico/a Titulado Superior, Ingeniero/a Técnico, Técnico/a Titulado Medio, Cocinero/a, Delineante, Técnico/a Especialista de Sistemas y Tecnologías de la Información, Técnico/a Nivel Intermedio Prevención Riesgos Laborales, Técnico/a Superior Oficios y Titulado/a Administrativo Administración Sanitaria, en la Red Sanitaria Militar.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886",
    "visto": "2026-12-02"
-  },
-  "BOE-A-2026-18522": {
-   "departamento": "MINISTERIO DE DEFENSA",
-   "fecha": "2026-09-03",
-   "id": "BOE-A-2026-18522",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Resolución 430/38371/2026, de 5 de agosto, de la Secretaría de Estado de Defensa, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18522"
-  },
-  "BOE-A-2026-18523": {
-   "departamento": "MINISTERIO DE DEFENSA",
-   "fecha": "2026-09-03",
-   "id": "BOE-A-2026-18523",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Resolución 430/38372/2026, de 5 de agosto, de la Secretaría de Estado de Defensa, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18523"
-  },
-  "BOE-A-2026-18526": {
-   "departamento": "MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
-   "fecha": "2026-09-03",
-   "id": "BOE-A-2026-18526",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Resolución de 27 de agosto de 2026, de la Subsecretaría, por la que se convoca la provisión de puestos de trabajo por el sistema de libre designación.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18526"
-  },
-  "BOE-A-2026-18527": {
-   "departamento": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
-   "fecha": "2026-09-03",
-   "id": "BOE-A-2026-18527",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Resolución de 26 de agosto de 2026, de la Dirección General de la Función Pública, por la que se publica la convocatoria para la provisión de puesto de trabajo reservado al personal funcionario de administración local con habilitación de carácter nacional, por el sistema de libre designación.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18527"
-  },
-  "BOE-A-2026-18528": {
-   "departamento": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
-   "fecha": "2026-09-03",
-   "id": "BOE-A-2026-18528",
-   "motivo": "Provisión de puestos (solo para quien ya es funcionario)",
-   "titulo": "Resolución de 26 de agosto de 2026, de la Dirección General de la Función Pública, por la que se publica la convocatoria para la provisión de puesto de trabajo reservado al personal funcionario de administración local con habilitación de carácter nacional, por el sistema de libre designación.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18528"
   },
   "BOE-A-2026-18646": {
    "departamento": "MINISTERIO DEL INTERIOR",
@@ -5868,7 +5811,6 @@
  },
  "estado_previo": {
   "BOE-A-2026-22947": "abierto",
-  "BOE-A-2026-24025": "abierto",
   "BOE-A-2026-24137": "abierto",
   "BOE-A-2026-24217": "abierto",
   "BOE-A-2026-24331": "abierto",
@@ -5994,7 +5936,6 @@
   "BOP-SE-2026-215019": "abierto",
   "BOP-SE-2026-216017": "pendiente",
   "BOP-SE-2026-218013": "abierto",
-  "BOP-SE-2026-222008": "sin_determinar",
   "BOP-SE-2026-225016": "abierto",
   "BOP-SE-2026-226004": "pendiente",
   "BOP-SE-2026-226007": "pendiente",
@@ -6067,22 +6008,22 @@
  },
  "fuentes": {
   "BOE": {
-   "fecha": "2027-01-01T16:01+00:00",
+   "fecha": "2027-01-02T00:55+00:00",
    "nuevos": 0,
    "ok": true,
-   "segundos": 5
+   "segundos": 4
   },
   "BOJA": {
-   "fecha": "2027-01-01T16:02+00:00",
+   "fecha": "2027-01-02T00:55+00:00",
    "nuevos": 0,
    "ok": true,
-   "segundos": 11
+   "segundos": 18
   },
   "BOP": {
-   "fecha": "2027-01-01T16:02+00:00",
+   "fecha": "2027-01-02T00:56+00:00",
    "nuevos": 0,
    "ok": true,
-   "segundos": 8
+   "segundos": 6
   }
  },
  "pag_detalles": {

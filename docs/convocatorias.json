@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T16:02+00:00",
+ "actualizado": "2027-01-02T00:56+00:00",
  "comprobacion": {
   "coinciden": 2,
   "excluidas": [
@@ -22,7 +22,7 @@
     "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo?selectorget=223518&selectorServicio=bolsa_empleo"
    }
   ],
-  "fecha": "2027-01-01T16:02+00:00",
+  "fecha": "2027-01-02T00:56+00:00",
   "ok": true,
   "por_ambito": {
    "Estado (ámbito nacional)": 3,
@@ -5424,41 +5424,6 @@
    "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795132844312-final-3349869.pdf"
   },
   {
-   "abre_plazo": null,
-   "alta": "2026-11-17T00:00+00:00",
-   "ambito": "Provincia de Sevilla",
-   "denominacion": "Categoría de Administrativo",
-   "departamento": "",
-   "en_boe": false,
-   "estado": "sin_determinar",
-   "fecha_boe": null,
-   "fecha_publicacion": "2026-11-17",
-   "fin_estimado": false,
-   "fin_oficial": null,
-   "fin_plazo": null,
-   "fin_plazo_max": null,
-   "fuente": "BOP",
-   "grupo": "Sin determinar",
-   "id": "BOP-SE-2026-222008",
-   "localidad": "El Coronil",
-   "lugares_texto": null,
-   "ocr": false,
-   "organismo": "Ayuntamiento de El Coronil",
-   "personal": "Funcionario",
-   "plazas": null,
-   "plazo_texto": null,
-   "requisitos": null,
-   "requisitos_generales": null,
-   "sistema": "Sin determinar",
-   "tipo": "Bolsa o empleo temporal",
-   "tipo_organismo": "Ayuntamiento",
-   "titulacion": null,
-   "titulo_oficial": "Bases de la convocatoria del proceso de selección para el nombramiento como funcionario interino en la categoría de Administrativo, mediante oferta genérica al SAE",
-   "url_bases": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-del-proceso-de-seleccion-para-el-nombramiento-como-funcionario-interino-en-la-categoria-de-Administrativo-mediante-oferta-generica-al-SAE-00001/",
-   "url_boe": null,
-   "url_pdf": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1794873622481-final-396f4dd0.pdf"
-  },
-  {
    "abre_plazo": "2026-12-16T03:38+00:00",
    "alta": "2026-11-11T00:00+00:00",
    "ambito": "Provincia de Sevilla",
@@ -7332,13 +7297,6 @@
    "motivo": "Nombramiento o contratación de las personas aprobadas",
    "titulo": "Expediente de revisión de oficio de nombramiento de funcionario de carrera en la categoría de Policía Local",
    "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Expediente-de-revision-de-oficio-de-nombramiento-de-funcionario-de-carrera-en-la-categoria-de-Policia-Local/"
-  },
-  {
-   "anunciante": "Huevar del Aljarafe",
-   "fecha": "2026-12-02",
-   "motivo": "Tribunal",
-   "titulo": "Modificación de la composición del tribunal de la convocatoria del proceso de selección para la contratación laboral temporal en la categoría de Peón de Cabalgata de Reyes Magos",
-   "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Modificacion-de-la-composicion-del-tribunal-de-la-convocatoria-del-proceso-de-seleccion-para-la-contratacion-laboral-temporal-en-la-categoria-de-Peon-de-Cabalgata-de-Reyes-Magos/"
   }
  ],
  "descartes_lugar": [
@@ -8023,26 +7981,26 @@
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26886"
   }
  ],
- "fecha_referencia": "2027-01-01",
+ "fecha_referencia": "2027-01-02",
  "fuentes": {
   "BOE": {
-   "fecha": "2027-01-01T16:01+00:00",
+   "fecha": "2027-01-02T00:55+00:00",
    "nuevos": 0,
    "ok": true,
-   "segundos": 5
+   "segundos": 4
   },
   "BOJA": {
-   "fecha": "2027-01-01T16:02+00:00",
+   "fecha": "2027-01-02T00:55+00:00",
    "nuevos": 0,
    "ok": true,
-   "segundos": 11
+   "segundos": 18
   },
   "BOP": {
-   "fecha": "2027-01-01T16:02+00:00",
+   "fecha": "2027-01-02T00:56+00:00",
    "nuevos": 0,
    "ok": true,
-   "segundos": 8
+   "segundos": 6
   }
  },
- "total": 188
+ "total": 187
 }
